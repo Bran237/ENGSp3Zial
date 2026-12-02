@@ -1,0 +1,5502 @@
+[
+  {
+    "id": "food-01-001",
+    "english": "I have experience with food preparation.",
+    "spanish": "Tengo experiencia en preparación de alimentos.",
+    "example": "I have experience with food preparation.",
+    "exampleSpanish": "Tengo experiencia en preparación de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I have experience with food preparation."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-002",
+    "english": "I have experience with customer service.",
+    "spanish": "Tengo experiencia en servicio al cliente.",
+    "example": "I have experience with customer service.",
+    "exampleSpanish": "Tengo experiencia en servicio al cliente.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I have experience with customer service."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-003",
+    "english": "I have experience with cash handling.",
+    "spanish": "Tengo experiencia en manejo de efectivo.",
+    "example": "I have experience with cash handling.",
+    "exampleSpanish": "Tengo experiencia en manejo de efectivo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I have experience with cash handling."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-004",
+    "english": "I have experience with cleaning.",
+    "spanish": "Tengo experiencia en limpieza.",
+    "example": "I have experience with cleaning.",
+    "exampleSpanish": "Tengo experiencia en limpieza.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I have experience with cleaning."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-005",
+    "english": "I have experience with inventory.",
+    "spanish": "Tengo experiencia en inventario.",
+    "example": "I have experience with inventory.",
+    "exampleSpanish": "Tengo experiencia en inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I have experience with inventory."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-006",
+    "english": "I'm learning about food preparation.",
+    "spanish": "Estoy aprendiendo sobre preparación de alimentos.",
+    "example": "I'm learning about food preparation.",
+    "exampleSpanish": "Estoy aprendiendo sobre preparación de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm learning about food preparation."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-007",
+    "english": "I'm learning about customer service.",
+    "spanish": "Estoy aprendiendo sobre servicio al cliente.",
+    "example": "I'm learning about customer service.",
+    "exampleSpanish": "Estoy aprendiendo sobre servicio al cliente.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm learning about customer service."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-008",
+    "english": "I'm learning about cash handling.",
+    "spanish": "Estoy aprendiendo sobre manejo de efectivo.",
+    "example": "I'm learning about cash handling.",
+    "exampleSpanish": "Estoy aprendiendo sobre manejo de efectivo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm learning about cash handling."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-009",
+    "english": "I'm learning about cleaning.",
+    "spanish": "Estoy aprendiendo sobre limpieza.",
+    "example": "I'm learning about cleaning.",
+    "exampleSpanish": "Estoy aprendiendo sobre limpieza.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm learning about cleaning."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-010",
+    "english": "I'm learning about inventory.",
+    "spanish": "Estoy aprendiendo sobre inventario.",
+    "example": "I'm learning about inventory.",
+    "exampleSpanish": "Estoy aprendiendo sobre inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm learning about inventory."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-011",
+    "english": "I'm comfortable with food preparation.",
+    "spanish": "Me siento cómodo con preparación de alimentos.",
+    "example": "I'm comfortable with food preparation.",
+    "exampleSpanish": "Me siento cómodo con preparación de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm comfortable with food preparation."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-012",
+    "english": "I'm comfortable with customer service.",
+    "spanish": "Me siento cómodo con servicio al cliente.",
+    "example": "I'm comfortable with customer service.",
+    "exampleSpanish": "Me siento cómodo con servicio al cliente.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm comfortable with customer service."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-013",
+    "english": "I'm comfortable with cash handling.",
+    "spanish": "Me siento cómodo con manejo de efectivo.",
+    "example": "I'm comfortable with cash handling.",
+    "exampleSpanish": "Me siento cómodo con manejo de efectivo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm comfortable with cash handling."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-014",
+    "english": "I'm comfortable with cleaning.",
+    "spanish": "Me siento cómodo con limpieza.",
+    "example": "I'm comfortable with cleaning.",
+    "exampleSpanish": "Me siento cómodo con limpieza.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm comfortable with cleaning."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-015",
+    "english": "I'm comfortable with inventory.",
+    "spanish": "Me siento cómodo con inventario.",
+    "example": "I'm comfortable with inventory.",
+    "exampleSpanish": "Me siento cómodo con inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'm comfortable with inventory."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-016",
+    "english": "I can help with food preparation.",
+    "spanish": "Puedo ayudar con preparación de alimentos.",
+    "example": "I can help with food preparation.",
+    "exampleSpanish": "Puedo ayudar con preparación de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I can help with food preparation."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "food-01-017",
+    "english": "I can help with customer service.",
+    "spanish": "Puedo ayudar con servicio al cliente.",
+    "example": "I can help with customer service.",
+    "exampleSpanish": "Puedo ayudar con servicio al cliente.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I can help with customer service."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "food-01-018",
+    "english": "I can help with cash handling.",
+    "spanish": "Puedo ayudar con manejo de efectivo.",
+    "example": "I can help with cash handling.",
+    "exampleSpanish": "Puedo ayudar con manejo de efectivo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I can help with cash handling."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "food-01-019",
+    "english": "I can help with cleaning.",
+    "spanish": "Puedo ayudar con limpieza.",
+    "example": "I can help with cleaning.",
+    "exampleSpanish": "Puedo ayudar con limpieza.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I can help with cleaning."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "food-01-020",
+    "english": "I can help with inventory.",
+    "spanish": "Puedo ayudar con inventario.",
+    "example": "I can help with inventory.",
+    "exampleSpanish": "Puedo ayudar con inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I can help with inventory."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "food-01-021",
+    "english": "I'd like training in food preparation.",
+    "spanish": "Quisiera capacitación en preparación de alimentos.",
+    "example": "I'd like training in food preparation.",
+    "exampleSpanish": "Quisiera capacitación en preparación de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'd like training in food preparation."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-022",
+    "english": "I'd like training in customer service.",
+    "spanish": "Quisiera capacitación en servicio al cliente.",
+    "example": "I'd like training in customer service.",
+    "exampleSpanish": "Quisiera capacitación en servicio al cliente.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'd like training in customer service."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-023",
+    "english": "I'd like training in cash handling.",
+    "spanish": "Quisiera capacitación en manejo de efectivo.",
+    "example": "I'd like training in cash handling.",
+    "exampleSpanish": "Quisiera capacitación en manejo de efectivo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'd like training in cash handling."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-024",
+    "english": "I'd like training in cleaning.",
+    "spanish": "Quisiera capacitación en limpieza.",
+    "example": "I'd like training in cleaning.",
+    "exampleSpanish": "Quisiera capacitación en limpieza.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'd like training in cleaning."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-01-025",
+    "english": "I'd like training in inventory.",
+    "spanish": "Quisiera capacitación en inventario.",
+    "example": "I'd like training in inventory.",
+    "exampleSpanish": "Quisiera capacitación en inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 1,
+    "unitTitle": "Job interviews",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "🤝",
+    "tags": [
+      "job-interviews"
+    ],
+    "acceptedAnswers": [
+      "I'd like training in inventory."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-02-001",
+    "english": "I'm working at the register.",
+    "spanish": "Estoy trabajando en la caja.",
+    "example": "I'm working at the register.",
+    "exampleSpanish": "Estoy trabajando en la caja.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I'm working at the register."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-002",
+    "english": "I'm working at the grill station.",
+    "spanish": "Estoy trabajando en la estación de parrilla.",
+    "example": "I'm working at the grill station.",
+    "exampleSpanish": "Estoy trabajando en la estación de parrilla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I'm working at the grill station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-003",
+    "english": "I'm working at the fryer station.",
+    "spanish": "Estoy trabajando en la estación de freidoras.",
+    "example": "I'm working at the fryer station.",
+    "exampleSpanish": "Estoy trabajando en la estación de freidoras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I'm working at the fryer station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-004",
+    "english": "I'm working at the prep station.",
+    "spanish": "Estoy trabajando en la estación de preparación.",
+    "example": "I'm working at the prep station.",
+    "exampleSpanish": "Estoy trabajando en la estación de preparación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I'm working at the prep station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-005",
+    "english": "I'm working at the drive-through.",
+    "spanish": "Estoy trabajando en el autoservicio.",
+    "example": "I'm working at the drive-through.",
+    "exampleSpanish": "Estoy trabajando en el autoservicio.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I'm working at the drive-through."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-006",
+    "english": "Who is assigned to the register?",
+    "spanish": "¿Quién está asignado a la caja?",
+    "example": "Who is assigned to the register?",
+    "exampleSpanish": "¿Quién está asignado a la caja?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Who is assigned to the register?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-007",
+    "english": "Who is assigned to the grill station?",
+    "spanish": "¿Quién está asignado a la estación de parrilla?",
+    "example": "Who is assigned to the grill station?",
+    "exampleSpanish": "¿Quién está asignado a la estación de parrilla?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Who is assigned to the grill station?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-008",
+    "english": "Who is assigned to the fryer station?",
+    "spanish": "¿Quién está asignado a la estación de freidoras?",
+    "example": "Who is assigned to the fryer station?",
+    "exampleSpanish": "¿Quién está asignado a la estación de freidoras?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Who is assigned to the fryer station?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-009",
+    "english": "Who is assigned to the prep station?",
+    "spanish": "¿Quién está asignado a la estación de preparación?",
+    "example": "Who is assigned to the prep station?",
+    "exampleSpanish": "¿Quién está asignado a la estación de preparación?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Who is assigned to the prep station?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-010",
+    "english": "Who is assigned to the drive-through?",
+    "spanish": "¿Quién está asignado a el autoservicio?",
+    "example": "Who is assigned to the drive-through?",
+    "exampleSpanish": "¿Quién está asignado a el autoservicio?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Who is assigned to the drive-through?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-011",
+    "english": "Please cover the register.",
+    "spanish": "Por favor cubre la caja.",
+    "example": "Please cover the register.",
+    "exampleSpanish": "Por favor cubre la caja.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Please cover the register."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-012",
+    "english": "Please cover the grill station.",
+    "spanish": "Por favor cubre la estación de parrilla.",
+    "example": "Please cover the grill station.",
+    "exampleSpanish": "Por favor cubre la estación de parrilla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Please cover the grill station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-013",
+    "english": "Please cover the fryer station.",
+    "spanish": "Por favor cubre la estación de freidoras.",
+    "example": "Please cover the fryer station.",
+    "exampleSpanish": "Por favor cubre la estación de freidoras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Please cover the fryer station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-014",
+    "english": "Please cover the prep station.",
+    "spanish": "Por favor cubre la estación de preparación.",
+    "example": "Please cover the prep station.",
+    "exampleSpanish": "Por favor cubre la estación de preparación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Please cover the prep station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-015",
+    "english": "Please cover the drive-through.",
+    "spanish": "Por favor cubre el autoservicio.",
+    "example": "Please cover the drive-through.",
+    "exampleSpanish": "Por favor cubre el autoservicio.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Please cover the drive-through."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-016",
+    "english": "I need help at the register.",
+    "spanish": "Necesito ayuda en la caja.",
+    "example": "I need help at the register.",
+    "exampleSpanish": "Necesito ayuda en la caja.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I need help at the register."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-017",
+    "english": "I need help at the grill station.",
+    "spanish": "Necesito ayuda en la estación de parrilla.",
+    "example": "I need help at the grill station.",
+    "exampleSpanish": "Necesito ayuda en la estación de parrilla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I need help at the grill station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-018",
+    "english": "I need help at the fryer station.",
+    "spanish": "Necesito ayuda en la estación de freidoras.",
+    "example": "I need help at the fryer station.",
+    "exampleSpanish": "Necesito ayuda en la estación de freidoras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I need help at the fryer station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-019",
+    "english": "I need help at the prep station.",
+    "spanish": "Necesito ayuda en la estación de preparación.",
+    "example": "I need help at the prep station.",
+    "exampleSpanish": "Necesito ayuda en la estación de preparación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I need help at the prep station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-020",
+    "english": "I need help at the drive-through.",
+    "spanish": "Necesito ayuda en el autoservicio.",
+    "example": "I need help at the drive-through.",
+    "exampleSpanish": "Necesito ayuda en el autoservicio.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "I need help at the drive-through."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-021",
+    "english": "Go to the register.",
+    "spanish": "Ve a la caja.",
+    "example": "Go to the register.",
+    "exampleSpanish": "Ve a la caja.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Go to the register."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-02-022",
+    "english": "Go to the grill station.",
+    "spanish": "Ve a la estación de parrilla.",
+    "example": "Go to the grill station.",
+    "exampleSpanish": "Ve a la estación de parrilla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Go to the grill station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-023",
+    "english": "Go to the fryer station.",
+    "spanish": "Ve a la estación de freidoras.",
+    "example": "Go to the fryer station.",
+    "exampleSpanish": "Ve a la estación de freidoras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Go to the fryer station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-024",
+    "english": "Go to the prep station.",
+    "spanish": "Ve a la estación de preparación.",
+    "example": "Go to the prep station.",
+    "exampleSpanish": "Ve a la estación de preparación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Go to the prep station."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "food-02-025",
+    "english": "Go to the drive-through.",
+    "spanish": "Ve a el autoservicio.",
+    "example": "Go to the drive-through.",
+    "exampleSpanish": "Ve a el autoservicio.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 2,
+    "unitTitle": "Restaurant positions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "👨‍🍳",
+    "tags": [
+      "restaurant-positions"
+    ],
+    "acceptedAnswers": [
+      "Go to the drive-through."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-03-001",
+    "english": "Anything else?",
+    "spanish": "¿Algo más?",
+    "example": "Anything else?",
+    "exampleSpanish": "¿Algo más?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Anything else?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-002",
+    "english": "For here or to go?",
+    "spanish": "¿Para comer aquí o para llevar?",
+    "example": "For here or to go?",
+    "exampleSpanish": "¿Para comer aquí o para llevar?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "For here or to go?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-003",
+    "english": "May I take your order?",
+    "spanish": "¿Puedo tomar su pedido?",
+    "example": "May I take your order?",
+    "exampleSpanish": "¿Puedo tomar su pedido?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "May I take your order?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-004",
+    "english": "Your total is ten dollars.",
+    "spanish": "Su total es de diez dólares.",
+    "example": "Your total is ten dollars.",
+    "exampleSpanish": "Su total es de diez dólares.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your total is ten dollars."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-005",
+    "english": "Here is your receipt.",
+    "spanish": "Aquí tiene su recibo.",
+    "example": "Here is your receipt.",
+    "exampleSpanish": "Aquí tiene su recibo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Here is your receipt."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-006",
+    "english": "Did you order fries?",
+    "spanish": "¿Pidió papas fritas?",
+    "example": "Did you order fries?",
+    "exampleSpanish": "¿Pidió papas fritas?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Did you order fries?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-007",
+    "english": "Did you order a drink?",
+    "spanish": "¿Pidió una bebida?",
+    "example": "Did you order a drink?",
+    "exampleSpanish": "¿Pidió una bebida?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Did you order a drink?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-008",
+    "english": "Did you order extra sauce?",
+    "spanish": "¿Pidió salsa extra?",
+    "example": "Did you order extra sauce?",
+    "exampleSpanish": "¿Pidió salsa extra?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Did you order extra sauce?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-009",
+    "english": "Did you order a side salad?",
+    "spanish": "¿Pidió una ensalada de acompañamiento?",
+    "example": "Did you order a side salad?",
+    "exampleSpanish": "¿Pidió una ensalada de acompañamiento?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Did you order a side salad?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-010",
+    "english": "Did you order a chicken sandwich?",
+    "spanish": "¿Pidió un sándwich de pollo?",
+    "example": "Did you order a chicken sandwich?",
+    "exampleSpanish": "¿Pidió un sándwich de pollo?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Did you order a chicken sandwich?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-011",
+    "english": "Your order includes fries.",
+    "spanish": "Su pedido incluye papas fritas.",
+    "example": "Your order includes fries.",
+    "exampleSpanish": "Su pedido incluye papas fritas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your order includes fries."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-012",
+    "english": "Your order includes a drink.",
+    "spanish": "Su pedido incluye una bebida.",
+    "example": "Your order includes a drink.",
+    "exampleSpanish": "Su pedido incluye una bebida.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your order includes a drink."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-013",
+    "english": "Your order includes extra sauce.",
+    "spanish": "Su pedido incluye salsa extra.",
+    "example": "Your order includes extra sauce.",
+    "exampleSpanish": "Su pedido incluye salsa extra.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your order includes extra sauce."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-014",
+    "english": "Your order includes a side salad.",
+    "spanish": "Su pedido incluye una ensalada de acompañamiento.",
+    "example": "Your order includes a side salad.",
+    "exampleSpanish": "Su pedido incluye una ensalada de acompañamiento.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your order includes a side salad."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-015",
+    "english": "Your order includes a chicken sandwich.",
+    "spanish": "Su pedido incluye un sándwich de pollo.",
+    "example": "Your order includes a chicken sandwich.",
+    "exampleSpanish": "Su pedido incluye un sándwich de pollo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "Your order includes a chicken sandwich."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-016",
+    "english": "We are out of fries.",
+    "spanish": "Se nos acabó papas fritas.",
+    "example": "We are out of fries.",
+    "exampleSpanish": "Se nos acabó papas fritas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "We are out of fries."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-017",
+    "english": "We are out of a drink.",
+    "spanish": "Se nos acabó una bebida.",
+    "example": "We are out of a drink.",
+    "exampleSpanish": "Se nos acabó una bebida.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "We are out of a drink."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-018",
+    "english": "We are out of extra sauce.",
+    "spanish": "Se nos acabó salsa extra.",
+    "example": "We are out of extra sauce.",
+    "exampleSpanish": "Se nos acabó salsa extra.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "We are out of extra sauce."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-019",
+    "english": "We are out of a side salad.",
+    "spanish": "Se nos acabó una ensalada de acompañamiento.",
+    "example": "We are out of a side salad.",
+    "exampleSpanish": "Se nos acabó una ensalada de acompañamiento.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "We are out of a side salad."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-020",
+    "english": "We are out of a chicken sandwich.",
+    "spanish": "Se nos acabó un sándwich de pollo.",
+    "example": "We are out of a chicken sandwich.",
+    "exampleSpanish": "Se nos acabó un sándwich de pollo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "We are out of a chicken sandwich."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-021",
+    "english": "I'll add fries to your order.",
+    "spanish": "Agregaré papas fritas a su pedido.",
+    "example": "I'll add fries to your order.",
+    "exampleSpanish": "Agregaré papas fritas a su pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "I'll add fries to your order."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-022",
+    "english": "I'll add a drink to your order.",
+    "spanish": "Agregaré una bebida a su pedido.",
+    "example": "I'll add a drink to your order.",
+    "exampleSpanish": "Agregaré una bebida a su pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "I'll add a drink to your order."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-023",
+    "english": "I'll add extra sauce to your order.",
+    "spanish": "Agregaré salsa extra a su pedido.",
+    "example": "I'll add extra sauce to your order.",
+    "exampleSpanish": "Agregaré salsa extra a su pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "I'll add extra sauce to your order."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-024",
+    "english": "I'll add a side salad to your order.",
+    "spanish": "Agregaré una ensalada de acompañamiento a su pedido.",
+    "example": "I'll add a side salad to your order.",
+    "exampleSpanish": "Agregaré una ensalada de acompañamiento a su pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "I'll add a side salad to your order."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-03-025",
+    "english": "I'll add a chicken sandwich to your order.",
+    "spanish": "Agregaré un sándwich de pollo a su pedido.",
+    "example": "I'll add a chicken sandwich to your order.",
+    "exampleSpanish": "Agregaré un sándwich de pollo a su pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 3,
+    "unitTitle": "Taking customer orders",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧾",
+    "tags": [
+      "taking-customer-orders"
+    ],
+    "acceptedAnswers": [
+      "I'll add a chicken sandwich to your order."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-001",
+    "english": "Can I get it without onions?",
+    "spanish": "¿Me lo puede dar sin cebolla?",
+    "example": "Can I get it without onions?",
+    "exampleSpanish": "¿Me lo puede dar sin cebolla?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Can I get it without onions?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-002",
+    "english": "Can I get it without cheese?",
+    "spanish": "¿Me lo puede dar sin queso?",
+    "example": "Can I get it without cheese?",
+    "exampleSpanish": "¿Me lo puede dar sin queso?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Can I get it without cheese?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-003",
+    "english": "Can I get it without pickles?",
+    "spanish": "¿Me lo puede dar sin pepinillos?",
+    "example": "Can I get it without pickles?",
+    "exampleSpanish": "¿Me lo puede dar sin pepinillos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Can I get it without pickles?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-004",
+    "english": "Can I get it without lettuce?",
+    "spanish": "¿Me lo puede dar sin lechuga?",
+    "example": "Can I get it without lettuce?",
+    "exampleSpanish": "¿Me lo puede dar sin lechuga?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Can I get it without lettuce?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-005",
+    "english": "Can I get it without mayonnaise?",
+    "spanish": "¿Me lo puede dar sin mayonesa?",
+    "example": "Can I get it without mayonnaise?",
+    "exampleSpanish": "¿Me lo puede dar sin mayonesa?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Can I get it without mayonnaise?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-006",
+    "english": "Would you like extra onions?",
+    "spanish": "¿Quiere más cebolla?",
+    "example": "Would you like extra onions?",
+    "exampleSpanish": "¿Quiere más cebolla?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Would you like extra onions?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-007",
+    "english": "Would you like extra cheese?",
+    "spanish": "¿Quiere más queso?",
+    "example": "Would you like extra cheese?",
+    "exampleSpanish": "¿Quiere más queso?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Would you like extra cheese?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-008",
+    "english": "Would you like extra pickles?",
+    "spanish": "¿Quiere más pepinillos?",
+    "example": "Would you like extra pickles?",
+    "exampleSpanish": "¿Quiere más pepinillos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Would you like extra pickles?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-009",
+    "english": "Would you like extra lettuce?",
+    "spanish": "¿Quiere más lechuga?",
+    "example": "Would you like extra lettuce?",
+    "exampleSpanish": "¿Quiere más lechuga?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Would you like extra lettuce?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-010",
+    "english": "Would you like extra mayonnaise?",
+    "spanish": "¿Quiere más mayonesa?",
+    "example": "Would you like extra mayonnaise?",
+    "exampleSpanish": "¿Quiere más mayonesa?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Would you like extra mayonnaise?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-011",
+    "english": "This comes with onions.",
+    "spanish": "Esto viene con cebolla.",
+    "example": "This comes with onions.",
+    "exampleSpanish": "Esto viene con cebolla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "This comes with onions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-04-012",
+    "english": "This comes with cheese.",
+    "spanish": "Esto viene con queso.",
+    "example": "This comes with cheese.",
+    "exampleSpanish": "Esto viene con queso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "This comes with cheese."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-04-013",
+    "english": "This comes with pickles.",
+    "spanish": "Esto viene con pepinillos.",
+    "example": "This comes with pickles.",
+    "exampleSpanish": "Esto viene con pepinillos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "This comes with pickles."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-04-014",
+    "english": "This comes with lettuce.",
+    "spanish": "Esto viene con lechuga.",
+    "example": "This comes with lettuce.",
+    "exampleSpanish": "Esto viene con lechuga.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "This comes with lettuce."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-04-015",
+    "english": "This comes with mayonnaise.",
+    "spanish": "Esto viene con mayonesa.",
+    "example": "This comes with mayonnaise.",
+    "exampleSpanish": "Esto viene con mayonesa.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "This comes with mayonnaise."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-04-016",
+    "english": "Please leave out onions.",
+    "spanish": "Por favor no le pongas cebolla.",
+    "example": "Please leave out onions.",
+    "exampleSpanish": "Por favor no le pongas cebolla.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Please leave out onions."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-017",
+    "english": "Please leave out cheese.",
+    "spanish": "Por favor no le pongas queso.",
+    "example": "Please leave out cheese.",
+    "exampleSpanish": "Por favor no le pongas queso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Please leave out cheese."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-018",
+    "english": "Please leave out pickles.",
+    "spanish": "Por favor no le pongas pepinillos.",
+    "example": "Please leave out pickles.",
+    "exampleSpanish": "Por favor no le pongas pepinillos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Please leave out pickles."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-019",
+    "english": "Please leave out lettuce.",
+    "spanish": "Por favor no le pongas lechuga.",
+    "example": "Please leave out lettuce.",
+    "exampleSpanish": "Por favor no le pongas lechuga.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Please leave out lettuce."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-020",
+    "english": "Please leave out mayonnaise.",
+    "spanish": "Por favor no le pongas mayonesa.",
+    "example": "Please leave out mayonnaise.",
+    "exampleSpanish": "Por favor no le pongas mayonesa.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Please leave out mayonnaise."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-021",
+    "english": "Does it contain onions?",
+    "spanish": "¿Contiene cebolla?",
+    "example": "Does it contain onions?",
+    "exampleSpanish": "¿Contiene cebolla?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Does it contain onions?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-022",
+    "english": "Does it contain cheese?",
+    "spanish": "¿Contiene queso?",
+    "example": "Does it contain cheese?",
+    "exampleSpanish": "¿Contiene queso?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Does it contain cheese?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-023",
+    "english": "Does it contain pickles?",
+    "spanish": "¿Contiene pepinillos?",
+    "example": "Does it contain pickles?",
+    "exampleSpanish": "¿Contiene pepinillos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Does it contain pickles?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-024",
+    "english": "Does it contain lettuce?",
+    "spanish": "¿Contiene lechuga?",
+    "example": "Does it contain lettuce?",
+    "exampleSpanish": "¿Contiene lechuga?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Does it contain lettuce?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-04-025",
+    "english": "Does it contain mayonnaise?",
+    "spanish": "¿Contiene mayonesa?",
+    "example": "Does it contain mayonnaise?",
+    "exampleSpanish": "¿Contiene mayonesa?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 4,
+    "unitTitle": "Menu and modifications",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍔",
+    "tags": [
+      "menu-and-modifications"
+    ],
+    "acceptedAnswers": [
+      "Does it contain mayonnaise?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-05-001",
+    "english": "Where is the blender?",
+    "spanish": "¿Dónde está la licuadora?",
+    "example": "Where is the blender?",
+    "exampleSpanish": "¿Dónde está la licuadora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where is the blender?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-002",
+    "english": "Where is the oven?",
+    "spanish": "¿Dónde está el horno?",
+    "example": "Where is the oven?",
+    "exampleSpanish": "¿Dónde está el horno?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where is the oven?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-003",
+    "english": "Where is the fryer?",
+    "spanish": "¿Dónde está la freidora?",
+    "example": "Where is the fryer?",
+    "exampleSpanish": "¿Dónde está la freidora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where is the fryer?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-004",
+    "english": "Where is the mixer?",
+    "spanish": "¿Dónde está la batidora?",
+    "example": "Where is the mixer?",
+    "exampleSpanish": "¿Dónde está la batidora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where is the mixer?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-005",
+    "english": "Where is the food processor?",
+    "spanish": "¿Dónde está el procesador de alimentos?",
+    "example": "Where is the food processor?",
+    "exampleSpanish": "¿Dónde está el procesador de alimentos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where is the food processor?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-006",
+    "english": "Please clean the blender.",
+    "spanish": "Por favor limpia la licuadora.",
+    "example": "Please clean the blender.",
+    "exampleSpanish": "Por favor limpia la licuadora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Please clean the blender."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-007",
+    "english": "Please clean the oven.",
+    "spanish": "Por favor limpia el horno.",
+    "example": "Please clean the oven.",
+    "exampleSpanish": "Por favor limpia el horno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Please clean the oven."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-008",
+    "english": "Please clean the fryer.",
+    "spanish": "Por favor limpia la freidora.",
+    "example": "Please clean the fryer.",
+    "exampleSpanish": "Por favor limpia la freidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Please clean the fryer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-009",
+    "english": "Please clean the mixer.",
+    "spanish": "Por favor limpia la batidora.",
+    "example": "Please clean the mixer.",
+    "exampleSpanish": "Por favor limpia la batidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Please clean the mixer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-010",
+    "english": "Please clean the food processor.",
+    "spanish": "Por favor limpia el procesador de alimentos.",
+    "example": "Please clean the food processor.",
+    "exampleSpanish": "Por favor limpia el procesador de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Please clean the food processor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-011",
+    "english": "We need to check the blender.",
+    "spanish": "Necesitamos revisar la licuadora.",
+    "example": "We need to check the blender.",
+    "exampleSpanish": "Necesitamos revisar la licuadora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "We need to check the blender."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-012",
+    "english": "We need to check the oven.",
+    "spanish": "Necesitamos revisar el horno.",
+    "example": "We need to check the oven.",
+    "exampleSpanish": "Necesitamos revisar el horno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "We need to check the oven."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-013",
+    "english": "We need to check the fryer.",
+    "spanish": "Necesitamos revisar la freidora.",
+    "example": "We need to check the fryer.",
+    "exampleSpanish": "Necesitamos revisar la freidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "We need to check the fryer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-014",
+    "english": "We need to check the mixer.",
+    "spanish": "Necesitamos revisar la batidora.",
+    "example": "We need to check the mixer.",
+    "exampleSpanish": "Necesitamos revisar la batidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "We need to check the mixer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-015",
+    "english": "We need to check the food processor.",
+    "spanish": "Necesitamos revisar el procesador de alimentos.",
+    "example": "We need to check the food processor.",
+    "exampleSpanish": "Necesitamos revisar el procesador de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "We need to check the food processor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-016",
+    "english": "Don't use the blender yet.",
+    "spanish": "Todavía no uses la licuadora.",
+    "example": "Don't use the blender yet.",
+    "exampleSpanish": "Todavía no uses la licuadora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Don't use the blender yet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-017",
+    "english": "Don't use the oven yet.",
+    "spanish": "Todavía no uses el horno.",
+    "example": "Don't use the oven yet.",
+    "exampleSpanish": "Todavía no uses el horno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Don't use the oven yet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-018",
+    "english": "Don't use the fryer yet.",
+    "spanish": "Todavía no uses la freidora.",
+    "example": "Don't use the fryer yet.",
+    "exampleSpanish": "Todavía no uses la freidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Don't use the fryer yet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-019",
+    "english": "Don't use the mixer yet.",
+    "spanish": "Todavía no uses la batidora.",
+    "example": "Don't use the mixer yet.",
+    "exampleSpanish": "Todavía no uses la batidora.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Don't use the mixer yet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-020",
+    "english": "Don't use the food processor yet.",
+    "spanish": "Todavía no uses el procesador de alimentos.",
+    "example": "Don't use the food processor yet.",
+    "exampleSpanish": "Todavía no uses el procesador de alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Don't use the food processor yet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-021",
+    "english": "Is the blender ready?",
+    "spanish": "¿Está listo la licuadora?",
+    "example": "Is the blender ready?",
+    "exampleSpanish": "¿Está listo la licuadora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Is the blender ready?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-022",
+    "english": "Is the oven ready?",
+    "spanish": "¿Está listo el horno?",
+    "example": "Is the oven ready?",
+    "exampleSpanish": "¿Está listo el horno?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Is the oven ready?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-023",
+    "english": "Is the fryer ready?",
+    "spanish": "¿Está listo la freidora?",
+    "example": "Is the fryer ready?",
+    "exampleSpanish": "¿Está listo la freidora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Is the fryer ready?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-024",
+    "english": "Is the mixer ready?",
+    "spanish": "¿Está listo la batidora?",
+    "example": "Is the mixer ready?",
+    "exampleSpanish": "¿Está listo la batidora?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Is the mixer ready?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-05-025",
+    "english": "Is the food processor ready?",
+    "spanish": "¿Está listo el procesador de alimentos?",
+    "example": "Is the food processor ready?",
+    "exampleSpanish": "¿Está listo el procesador de alimentos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 5,
+    "unitTitle": "Kitchen equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🍳",
+    "tags": [
+      "kitchen-equipment"
+    ],
+    "acceptedAnswers": [
+      "Is the food processor ready?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-001",
+    "english": "Please prepare the vegetables.",
+    "spanish": "Por favor prepara las verduras.",
+    "example": "Please prepare the vegetables.",
+    "exampleSpanish": "Por favor prepara las verduras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Please prepare the vegetables."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-002",
+    "english": "Please prepare the sauce.",
+    "spanish": "Por favor prepara la salsa.",
+    "example": "Please prepare the sauce.",
+    "exampleSpanish": "Por favor prepara la salsa.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Please prepare the sauce."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-003",
+    "english": "Please prepare the chicken.",
+    "spanish": "Por favor prepara el pollo.",
+    "example": "Please prepare the chicken.",
+    "exampleSpanish": "Por favor prepara el pollo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Please prepare the chicken."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-004",
+    "english": "Please prepare the batter.",
+    "spanish": "Por favor prepara la mezcla para empanizar.",
+    "example": "Please prepare the batter.",
+    "exampleSpanish": "Por favor prepara la mezcla para empanizar.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Please prepare the batter."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-005",
+    "english": "Please prepare the salad.",
+    "spanish": "Por favor prepara la ensalada.",
+    "example": "Please prepare the salad.",
+    "exampleSpanish": "Por favor prepara la ensalada.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Please prepare the salad."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-006",
+    "english": "We need more the vegetables.",
+    "spanish": "Necesitamos más las verduras.",
+    "example": "We need more the vegetables.",
+    "exampleSpanish": "Necesitamos más las verduras.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "We need more the vegetables."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-007",
+    "english": "We need more the sauce.",
+    "spanish": "Necesitamos más la salsa.",
+    "example": "We need more the sauce.",
+    "exampleSpanish": "Necesitamos más la salsa.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "We need more the sauce."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-008",
+    "english": "We need more the chicken.",
+    "spanish": "Necesitamos más el pollo.",
+    "example": "We need more the chicken.",
+    "exampleSpanish": "Necesitamos más el pollo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "We need more the chicken."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-009",
+    "english": "We need more the batter.",
+    "spanish": "Necesitamos más la mezcla para empanizar.",
+    "example": "We need more the batter.",
+    "exampleSpanish": "Necesitamos más la mezcla para empanizar.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "We need more the batter."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-010",
+    "english": "We need more the salad.",
+    "spanish": "Necesitamos más la ensalada.",
+    "example": "We need more the salad.",
+    "exampleSpanish": "Necesitamos más la ensalada.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "We need more the salad."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-011",
+    "english": "Have you prepared the vegetables?",
+    "spanish": "¿Ya preparaste las verduras?",
+    "example": "Have you prepared the vegetables?",
+    "exampleSpanish": "¿Ya preparaste las verduras?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Have you prepared the vegetables?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-012",
+    "english": "Have you prepared the sauce?",
+    "spanish": "¿Ya preparaste la salsa?",
+    "example": "Have you prepared the sauce?",
+    "exampleSpanish": "¿Ya preparaste la salsa?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Have you prepared the sauce?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-013",
+    "english": "Have you prepared the chicken?",
+    "spanish": "¿Ya preparaste el pollo?",
+    "example": "Have you prepared the chicken?",
+    "exampleSpanish": "¿Ya preparaste el pollo?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Have you prepared the chicken?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-014",
+    "english": "Have you prepared the batter?",
+    "spanish": "¿Ya preparaste la mezcla para empanizar?",
+    "example": "Have you prepared the batter?",
+    "exampleSpanish": "¿Ya preparaste la mezcla para empanizar?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Have you prepared the batter?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-015",
+    "english": "Have you prepared the salad?",
+    "spanish": "¿Ya preparaste la ensalada?",
+    "example": "Have you prepared the salad?",
+    "exampleSpanish": "¿Ya preparaste la ensalada?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Have you prepared the salad?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-016",
+    "english": "Put the vegetables in the correct container.",
+    "spanish": "Pon las verduras en el recipiente correcto.",
+    "example": "Put the vegetables in the correct container.",
+    "exampleSpanish": "Pon las verduras en el recipiente correcto.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Put the vegetables in the correct container."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-017",
+    "english": "Put the sauce in the correct container.",
+    "spanish": "Pon la salsa en el recipiente correcto.",
+    "example": "Put the sauce in the correct container.",
+    "exampleSpanish": "Pon la salsa en el recipiente correcto.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Put the sauce in the correct container."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-018",
+    "english": "Put the chicken in the correct container.",
+    "spanish": "Pon el pollo en el recipiente correcto.",
+    "example": "Put the chicken in the correct container.",
+    "exampleSpanish": "Pon el pollo en el recipiente correcto.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Put the chicken in the correct container."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-019",
+    "english": "Put the batter in the correct container.",
+    "spanish": "Pon la mezcla para empanizar en el recipiente correcto.",
+    "example": "Put the batter in the correct container.",
+    "exampleSpanish": "Pon la mezcla para empanizar en el recipiente correcto.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Put the batter in the correct container."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-020",
+    "english": "Put the salad in the correct container.",
+    "spanish": "Pon la ensalada en el recipiente correcto.",
+    "example": "Put the salad in the correct container.",
+    "exampleSpanish": "Pon la ensalada en el recipiente correcto.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Put the salad in the correct container."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-021",
+    "english": "Label the vegetables with the date.",
+    "spanish": "Etiqueta las verduras con la fecha.",
+    "example": "Label the vegetables with the date.",
+    "exampleSpanish": "Etiqueta las verduras con la fecha.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Label the vegetables with the date."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-022",
+    "english": "Label the sauce with the date.",
+    "spanish": "Etiqueta la salsa con la fecha.",
+    "example": "Label the sauce with the date.",
+    "exampleSpanish": "Etiqueta la salsa con la fecha.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Label the sauce with the date."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-023",
+    "english": "Label the chicken with the date.",
+    "spanish": "Etiqueta el pollo con la fecha.",
+    "example": "Label the chicken with the date.",
+    "exampleSpanish": "Etiqueta el pollo con la fecha.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Label the chicken with the date."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-024",
+    "english": "Label the batter with the date.",
+    "spanish": "Etiqueta la mezcla para empanizar con la fecha.",
+    "example": "Label the batter with the date.",
+    "exampleSpanish": "Etiqueta la mezcla para empanizar con la fecha.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Label the batter with the date."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-06-025",
+    "english": "Label the salad with the date.",
+    "spanish": "Etiqueta la ensalada con la fecha.",
+    "example": "Label the salad with the date.",
+    "exampleSpanish": "Etiqueta la ensalada con la fecha.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 6,
+    "unitTitle": "Food preparation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔪",
+    "tags": [
+      "food-preparation"
+    ],
+    "acceptedAnswers": [
+      "Label the salad with the date."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-001",
+    "english": "Wash your hands.",
+    "spanish": "Lávate las manos.",
+    "example": "Wash your hands.",
+    "exampleSpanish": "Lávate las manos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Wash your hands."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-002",
+    "english": "Check the food temperature.",
+    "spanish": "Revisa la temperatura de los alimentos.",
+    "example": "Check the food temperature.",
+    "exampleSpanish": "Revisa la temperatura de los alimentos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the food temperature."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-003",
+    "english": "Do not guess about allergens.",
+    "spanish": "No adivines sobre los alérgenos.",
+    "example": "Do not guess about allergens.",
+    "exampleSpanish": "No adivines sobre los alérgenos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Do not guess about allergens."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-004",
+    "english": "Keep raw and cooked food separate.",
+    "spanish": "Mantén separados los alimentos crudos y cocidos.",
+    "example": "Keep raw and cooked food separate.",
+    "exampleSpanish": "Mantén separados los alimentos crudos y cocidos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Keep raw and cooked food separate."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-005",
+    "english": "Ask the manager before answering.",
+    "spanish": "Pregunta al gerente antes de responder.",
+    "example": "Ask the manager before answering.",
+    "exampleSpanish": "Pregunta al gerente antes de responder.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Ask the manager before answering."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-006",
+    "english": "Does this contain peanuts?",
+    "spanish": "¿Esto contiene cacahuates?",
+    "example": "Does this contain peanuts?",
+    "exampleSpanish": "¿Esto contiene cacahuates?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Does this contain peanuts?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-007",
+    "english": "Does this contain milk?",
+    "spanish": "¿Esto contiene leche?",
+    "example": "Does this contain milk?",
+    "exampleSpanish": "¿Esto contiene leche?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Does this contain milk?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-008",
+    "english": "Does this contain eggs?",
+    "spanish": "¿Esto contiene huevo?",
+    "example": "Does this contain eggs?",
+    "exampleSpanish": "¿Esto contiene huevo?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Does this contain eggs?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-009",
+    "english": "Does this contain wheat?",
+    "spanish": "¿Esto contiene trigo?",
+    "example": "Does this contain wheat?",
+    "exampleSpanish": "¿Esto contiene trigo?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Does this contain wheat?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-010",
+    "english": "Does this contain shellfish?",
+    "spanish": "¿Esto contiene mariscos?",
+    "example": "Does this contain shellfish?",
+    "exampleSpanish": "¿Esto contiene mariscos?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Does this contain shellfish?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-011",
+    "english": "Check the label for peanuts.",
+    "spanish": "Revisa la etiqueta para ver si contiene cacahuates.",
+    "example": "Check the label for peanuts.",
+    "exampleSpanish": "Revisa la etiqueta para ver si contiene cacahuates.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the label for peanuts."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-012",
+    "english": "Check the label for milk.",
+    "spanish": "Revisa la etiqueta para ver si contiene leche.",
+    "example": "Check the label for milk.",
+    "exampleSpanish": "Revisa la etiqueta para ver si contiene leche.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the label for milk."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-013",
+    "english": "Check the label for eggs.",
+    "spanish": "Revisa la etiqueta para ver si contiene huevo.",
+    "example": "Check the label for eggs.",
+    "exampleSpanish": "Revisa la etiqueta para ver si contiene huevo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the label for eggs."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-014",
+    "english": "Check the label for wheat.",
+    "spanish": "Revisa la etiqueta para ver si contiene trigo.",
+    "example": "Check the label for wheat.",
+    "exampleSpanish": "Revisa la etiqueta para ver si contiene trigo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the label for wheat."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-015",
+    "english": "Check the label for shellfish.",
+    "spanish": "Revisa la etiqueta para ver si contiene mariscos.",
+    "example": "Check the label for shellfish.",
+    "exampleSpanish": "Revisa la etiqueta para ver si contiene mariscos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Check the label for shellfish."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-016",
+    "english": "Tell the manager about peanuts.",
+    "spanish": "Informa al gerente sobre cacahuates.",
+    "example": "Tell the manager about peanuts.",
+    "exampleSpanish": "Informa al gerente sobre cacahuates.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Tell the manager about peanuts."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-017",
+    "english": "Tell the manager about milk.",
+    "spanish": "Informa al gerente sobre leche.",
+    "example": "Tell the manager about milk.",
+    "exampleSpanish": "Informa al gerente sobre leche.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Tell the manager about milk."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-018",
+    "english": "Tell the manager about eggs.",
+    "spanish": "Informa al gerente sobre huevo.",
+    "example": "Tell the manager about eggs.",
+    "exampleSpanish": "Informa al gerente sobre huevo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Tell the manager about eggs."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-019",
+    "english": "Tell the manager about wheat.",
+    "spanish": "Informa al gerente sobre trigo.",
+    "example": "Tell the manager about wheat.",
+    "exampleSpanish": "Informa al gerente sobre trigo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Tell the manager about wheat."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-020",
+    "english": "Tell the manager about shellfish.",
+    "spanish": "Informa al gerente sobre mariscos.",
+    "example": "Tell the manager about shellfish.",
+    "exampleSpanish": "Informa al gerente sobre mariscos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "Tell the manager about shellfish."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-07-021",
+    "english": "We must prevent cross-contact with peanuts.",
+    "spanish": "Debemos evitar el contacto cruzado con cacahuates.",
+    "example": "We must prevent cross-contact with peanuts.",
+    "exampleSpanish": "Debemos evitar el contacto cruzado con cacahuates.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "We must prevent cross-contact with peanuts."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-022",
+    "english": "We must prevent cross-contact with milk.",
+    "spanish": "Debemos evitar el contacto cruzado con leche.",
+    "example": "We must prevent cross-contact with milk.",
+    "exampleSpanish": "Debemos evitar el contacto cruzado con leche.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "We must prevent cross-contact with milk."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-023",
+    "english": "We must prevent cross-contact with eggs.",
+    "spanish": "Debemos evitar el contacto cruzado con huevo.",
+    "example": "We must prevent cross-contact with eggs.",
+    "exampleSpanish": "Debemos evitar el contacto cruzado con huevo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "We must prevent cross-contact with eggs."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-024",
+    "english": "We must prevent cross-contact with wheat.",
+    "spanish": "Debemos evitar el contacto cruzado con trigo.",
+    "example": "We must prevent cross-contact with wheat.",
+    "exampleSpanish": "Debemos evitar el contacto cruzado con trigo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "We must prevent cross-contact with wheat."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-07-025",
+    "english": "We must prevent cross-contact with shellfish.",
+    "spanish": "Debemos evitar el contacto cruzado con mariscos.",
+    "example": "We must prevent cross-contact with shellfish.",
+    "exampleSpanish": "Debemos evitar el contacto cruzado con mariscos.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 7,
+    "unitTitle": "Food safety and allergies",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "food-safety-and-allergies"
+    ],
+    "acceptedAnswers": [
+      "We must prevent cross-contact with shellfish."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-08-001",
+    "english": "Please wash the cutting board.",
+    "spanish": "Por favor lava la tabla de cortar.",
+    "example": "Please wash the cutting board.",
+    "exampleSpanish": "Por favor lava la tabla de cortar.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Please wash the cutting board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-002",
+    "english": "Please wash the counter.",
+    "spanish": "Por favor lava la mesa de trabajo.",
+    "example": "Please wash the counter.",
+    "exampleSpanish": "Por favor lava la mesa de trabajo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Please wash the counter."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-003",
+    "english": "Please wash the tongs.",
+    "spanish": "Por favor lava las pinzas.",
+    "example": "Please wash the tongs.",
+    "exampleSpanish": "Por favor lava las pinzas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Please wash the tongs."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-004",
+    "english": "Please wash the trays.",
+    "spanish": "Por favor lava las bandejas.",
+    "example": "Please wash the trays.",
+    "exampleSpanish": "Por favor lava las bandejas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Please wash the trays."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-005",
+    "english": "Please wash the utensils.",
+    "spanish": "Por favor lava los utensilios.",
+    "example": "Please wash the utensils.",
+    "exampleSpanish": "Por favor lava los utensilios.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Please wash the utensils."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-006",
+    "english": "Sanitize the cutting board as instructed.",
+    "spanish": "Desinfecta la tabla de cortar según las instrucciones.",
+    "example": "Sanitize the cutting board as instructed.",
+    "exampleSpanish": "Desinfecta la tabla de cortar según las instrucciones.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Sanitize the cutting board as instructed."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-007",
+    "english": "Sanitize the counter as instructed.",
+    "spanish": "Desinfecta la mesa de trabajo según las instrucciones.",
+    "example": "Sanitize the counter as instructed.",
+    "exampleSpanish": "Desinfecta la mesa de trabajo según las instrucciones.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Sanitize the counter as instructed."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-008",
+    "english": "Sanitize the tongs as instructed.",
+    "spanish": "Desinfecta las pinzas según las instrucciones.",
+    "example": "Sanitize the tongs as instructed.",
+    "exampleSpanish": "Desinfecta las pinzas según las instrucciones.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Sanitize the tongs as instructed."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-009",
+    "english": "Sanitize the trays as instructed.",
+    "spanish": "Desinfecta las bandejas según las instrucciones.",
+    "example": "Sanitize the trays as instructed.",
+    "exampleSpanish": "Desinfecta las bandejas según las instrucciones.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Sanitize the trays as instructed."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-010",
+    "english": "Sanitize the utensils as instructed.",
+    "spanish": "Desinfecta los utensilios según las instrucciones.",
+    "example": "Sanitize the utensils as instructed.",
+    "exampleSpanish": "Desinfecta los utensilios según las instrucciones.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Sanitize the utensils as instructed."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-011",
+    "english": "Have you cleaned the cutting board?",
+    "spanish": "¿Ya limpiaste la tabla de cortar?",
+    "example": "Have you cleaned the cutting board?",
+    "exampleSpanish": "¿Ya limpiaste la tabla de cortar?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Have you cleaned the cutting board?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-012",
+    "english": "Have you cleaned the counter?",
+    "spanish": "¿Ya limpiaste la mesa de trabajo?",
+    "example": "Have you cleaned the counter?",
+    "exampleSpanish": "¿Ya limpiaste la mesa de trabajo?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Have you cleaned the counter?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-013",
+    "english": "Have you cleaned the tongs?",
+    "spanish": "¿Ya limpiaste las pinzas?",
+    "example": "Have you cleaned the tongs?",
+    "exampleSpanish": "¿Ya limpiaste las pinzas?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Have you cleaned the tongs?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-014",
+    "english": "Have you cleaned the trays?",
+    "spanish": "¿Ya limpiaste las bandejas?",
+    "example": "Have you cleaned the trays?",
+    "exampleSpanish": "¿Ya limpiaste las bandejas?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Have you cleaned the trays?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-015",
+    "english": "Have you cleaned the utensils?",
+    "spanish": "¿Ya limpiaste los utensilios?",
+    "example": "Have you cleaned the utensils?",
+    "exampleSpanish": "¿Ya limpiaste los utensilios?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Have you cleaned the utensils?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-016",
+    "english": "Keep the cutting board clean.",
+    "spanish": "Mantén limpio lo siguiente: la tabla de cortar.",
+    "example": "Keep the cutting board clean.",
+    "exampleSpanish": "Mantén limpio lo siguiente: la tabla de cortar.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Keep the cutting board clean."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-017",
+    "english": "Keep the counter clean.",
+    "spanish": "Mantén limpio lo siguiente: la mesa de trabajo.",
+    "example": "Keep the counter clean.",
+    "exampleSpanish": "Mantén limpio lo siguiente: la mesa de trabajo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Keep the counter clean."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-018",
+    "english": "Keep the tongs clean.",
+    "spanish": "Mantén limpio lo siguiente: las pinzas.",
+    "example": "Keep the tongs clean.",
+    "exampleSpanish": "Mantén limpio lo siguiente: las pinzas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Keep the tongs clean."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-019",
+    "english": "Keep the trays clean.",
+    "spanish": "Mantén limpio lo siguiente: las bandejas.",
+    "example": "Keep the trays clean.",
+    "exampleSpanish": "Mantén limpio lo siguiente: las bandejas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Keep the trays clean."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-020",
+    "english": "Keep the utensils clean.",
+    "spanish": "Mantén limpio lo siguiente: los utensilios.",
+    "example": "Keep the utensils clean.",
+    "exampleSpanish": "Mantén limpio lo siguiente: los utensilios.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Keep the utensils clean."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-021",
+    "english": "Don't forget to clean the cutting board.",
+    "spanish": "No olvides limpiar la tabla de cortar.",
+    "example": "Don't forget to clean the cutting board.",
+    "exampleSpanish": "No olvides limpiar la tabla de cortar.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Don't forget to clean the cutting board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-022",
+    "english": "Don't forget to clean the counter.",
+    "spanish": "No olvides limpiar la mesa de trabajo.",
+    "example": "Don't forget to clean the counter.",
+    "exampleSpanish": "No olvides limpiar la mesa de trabajo.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Don't forget to clean the counter."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-023",
+    "english": "Don't forget to clean the tongs.",
+    "spanish": "No olvides limpiar las pinzas.",
+    "example": "Don't forget to clean the tongs.",
+    "exampleSpanish": "No olvides limpiar las pinzas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Don't forget to clean the tongs."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-024",
+    "english": "Don't forget to clean the trays.",
+    "spanish": "No olvides limpiar las bandejas.",
+    "example": "Don't forget to clean the trays.",
+    "exampleSpanish": "No olvides limpiar las bandejas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Don't forget to clean the trays."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-08-025",
+    "english": "Don't forget to clean the utensils.",
+    "spanish": "No olvides limpiar los utensilios.",
+    "example": "Don't forget to clean the utensils.",
+    "exampleSpanish": "No olvides limpiar los utensilios.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 8,
+    "unitTitle": "Cleaning and sanitation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧽",
+    "tags": [
+      "cleaning-and-sanitation"
+    ],
+    "acceptedAnswers": [
+      "Don't forget to clean the utensils."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-001",
+    "english": "Please check the inventory.",
+    "spanish": "Por favor revisa el inventario.",
+    "example": "Please check the inventory.",
+    "exampleSpanish": "Por favor revisa el inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please check the inventory."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-002",
+    "english": "Please check the schedule.",
+    "spanish": "Por favor revisa el horario.",
+    "example": "Please check the schedule.",
+    "exampleSpanish": "Por favor revisa el horario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please check the schedule."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-003",
+    "english": "Please check the checklist.",
+    "spanish": "Por favor revisa la lista de verificación.",
+    "example": "Please check the checklist.",
+    "exampleSpanish": "Por favor revisa la lista de verificación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please check the checklist."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-004",
+    "english": "Please check the order.",
+    "spanish": "Por favor revisa el pedido.",
+    "example": "Please check the order.",
+    "exampleSpanish": "Por favor revisa el pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please check the order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-005",
+    "english": "Please check the sales report.",
+    "spanish": "Por favor revisa el reporte de ventas.",
+    "example": "Please check the sales report.",
+    "exampleSpanish": "Por favor revisa el reporte de ventas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please check the sales report."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-006",
+    "english": "Let me know about the inventory.",
+    "spanish": "Avísame sobre el inventario.",
+    "example": "Let me know about the inventory.",
+    "exampleSpanish": "Avísame sobre el inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let me know about the inventory."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-007",
+    "english": "Let me know about the schedule.",
+    "spanish": "Avísame sobre el horario.",
+    "example": "Let me know about the schedule.",
+    "exampleSpanish": "Avísame sobre el horario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let me know about the schedule."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-008",
+    "english": "Let me know about the checklist.",
+    "spanish": "Avísame sobre la lista de verificación.",
+    "example": "Let me know about the checklist.",
+    "exampleSpanish": "Avísame sobre la lista de verificación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let me know about the checklist."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-009",
+    "english": "Let me know about the order.",
+    "spanish": "Avísame sobre el pedido.",
+    "example": "Let me know about the order.",
+    "exampleSpanish": "Avísame sobre el pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let me know about the order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-010",
+    "english": "Let me know about the sales report.",
+    "spanish": "Avísame sobre el reporte de ventas.",
+    "example": "Let me know about the sales report.",
+    "exampleSpanish": "Avísame sobre el reporte de ventas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let me know about the sales report."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-011",
+    "english": "We need to update the inventory.",
+    "spanish": "Necesitamos actualizar el inventario.",
+    "example": "We need to update the inventory.",
+    "exampleSpanish": "Necesitamos actualizar el inventario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "We need to update the inventory."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-012",
+    "english": "We need to update the schedule.",
+    "spanish": "Necesitamos actualizar el horario.",
+    "example": "We need to update the schedule.",
+    "exampleSpanish": "Necesitamos actualizar el horario.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "We need to update the schedule."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-013",
+    "english": "We need to update the checklist.",
+    "spanish": "Necesitamos actualizar la lista de verificación.",
+    "example": "We need to update the checklist.",
+    "exampleSpanish": "Necesitamos actualizar la lista de verificación.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "We need to update the checklist."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-014",
+    "english": "We need to update the order.",
+    "spanish": "Necesitamos actualizar el pedido.",
+    "example": "We need to update the order.",
+    "exampleSpanish": "Necesitamos actualizar el pedido.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "We need to update the order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-015",
+    "english": "We need to update the sales report.",
+    "spanish": "Necesitamos actualizar el reporte de ventas.",
+    "example": "We need to update the sales report.",
+    "exampleSpanish": "Necesitamos actualizar el reporte de ventas.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "We need to update the sales report."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-016",
+    "english": "Who is responsible for the inventory?",
+    "spanish": "¿Quién se encarga de el inventario?",
+    "example": "Who is responsible for the inventory?",
+    "exampleSpanish": "¿Quién se encarga de el inventario?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Who is responsible for the inventory?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-017",
+    "english": "Who is responsible for the schedule?",
+    "spanish": "¿Quién se encarga de el horario?",
+    "example": "Who is responsible for the schedule?",
+    "exampleSpanish": "¿Quién se encarga de el horario?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Who is responsible for the schedule?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-018",
+    "english": "Who is responsible for the checklist?",
+    "spanish": "¿Quién se encarga de la lista de verificación?",
+    "example": "Who is responsible for the checklist?",
+    "exampleSpanish": "¿Quién se encarga de la lista de verificación?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Who is responsible for the checklist?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-019",
+    "english": "Who is responsible for the order?",
+    "spanish": "¿Quién se encarga de el pedido?",
+    "example": "Who is responsible for the order?",
+    "exampleSpanish": "¿Quién se encarga de el pedido?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Who is responsible for the order?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-020",
+    "english": "Who is responsible for the sales report?",
+    "spanish": "¿Quién se encarga de el reporte de ventas?",
+    "example": "Who is responsible for the sales report?",
+    "exampleSpanish": "¿Quién se encarga de el reporte de ventas?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Who is responsible for the sales report?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-021",
+    "english": "Have you finished reviewing the inventory?",
+    "spanish": "¿Terminaste de revisar el inventario?",
+    "example": "Have you finished reviewing the inventory?",
+    "exampleSpanish": "¿Terminaste de revisar el inventario?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Have you finished reviewing the inventory?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-022",
+    "english": "Have you finished reviewing the schedule?",
+    "spanish": "¿Terminaste de revisar el horario?",
+    "example": "Have you finished reviewing the schedule?",
+    "exampleSpanish": "¿Terminaste de revisar el horario?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Have you finished reviewing the schedule?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-023",
+    "english": "Have you finished reviewing the checklist?",
+    "spanish": "¿Terminaste de revisar la lista de verificación?",
+    "example": "Have you finished reviewing the checklist?",
+    "exampleSpanish": "¿Terminaste de revisar la lista de verificación?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Have you finished reviewing the checklist?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-024",
+    "english": "Have you finished reviewing the order?",
+    "spanish": "¿Terminaste de revisar el pedido?",
+    "example": "Have you finished reviewing the order?",
+    "exampleSpanish": "¿Terminaste de revisar el pedido?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Have you finished reviewing the order?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-09-025",
+    "english": "Have you finished reviewing the sales report?",
+    "spanish": "¿Terminaste de revisar el reporte de ventas?",
+    "example": "Have you finished reviewing the sales report?",
+    "exampleSpanish": "¿Terminaste de revisar el reporte de ventas?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 9,
+    "unitTitle": "Manager instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "manager-instructions"
+    ],
+    "acceptedAnswers": [
+      "Have you finished reviewing the sales report?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-001",
+    "english": "I'm calling about my shift.",
+    "spanish": "Llamo por mi turno.",
+    "example": "I'm calling about my shift.",
+    "exampleSpanish": "Llamo por mi turno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'm calling about my shift."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-10-002",
+    "english": "I'm calling about the wait time.",
+    "spanish": "Llamo por el tiempo de espera.",
+    "example": "I'm calling about the wait time.",
+    "exampleSpanish": "Llamo por el tiempo de espera.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'm calling about the wait time."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-003",
+    "english": "I'm calling about the missing item.",
+    "spanish": "Llamo por el artículo faltante.",
+    "example": "I'm calling about the missing item.",
+    "exampleSpanish": "Llamo por el artículo faltante.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'm calling about the missing item."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-004",
+    "english": "I'm calling about the refund.",
+    "spanish": "Llamo por el reembolso.",
+    "example": "I'm calling about the refund.",
+    "exampleSpanish": "Llamo por el reembolso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'm calling about the refund."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-005",
+    "english": "I'm calling about the wrong order.",
+    "spanish": "Llamo por el pedido equivocado.",
+    "example": "I'm calling about the wrong order.",
+    "exampleSpanish": "Llamo por el pedido equivocado.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'm calling about the wrong order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-006",
+    "english": "There's an issue with my shift.",
+    "spanish": "Hay un problema con mi turno.",
+    "example": "There's an issue with my shift.",
+    "exampleSpanish": "Hay un problema con mi turno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "There's an issue with my shift."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-10-007",
+    "english": "There's an issue with the wait time.",
+    "spanish": "Hay un problema con el tiempo de espera.",
+    "example": "There's an issue with the wait time.",
+    "exampleSpanish": "Hay un problema con el tiempo de espera.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "There's an issue with the wait time."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-008",
+    "english": "There's an issue with the missing item.",
+    "spanish": "Hay un problema con el artículo faltante.",
+    "example": "There's an issue with the missing item.",
+    "exampleSpanish": "Hay un problema con el artículo faltante.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "There's an issue with the missing item."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-009",
+    "english": "There's an issue with the refund.",
+    "spanish": "Hay un problema con el reembolso.",
+    "example": "There's an issue with the refund.",
+    "exampleSpanish": "Hay un problema con el reembolso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "There's an issue with the refund."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-010",
+    "english": "There's an issue with the wrong order.",
+    "spanish": "Hay un problema con el pedido equivocado.",
+    "example": "There's an issue with the wrong order.",
+    "exampleSpanish": "Hay un problema con el pedido equivocado.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "There's an issue with the wrong order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-011",
+    "english": "Can we discuss my shift?",
+    "spanish": "¿Podemos hablar de mi turno?",
+    "example": "Can we discuss my shift?",
+    "exampleSpanish": "¿Podemos hablar de mi turno?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Can we discuss my shift?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-10-012",
+    "english": "Can we discuss the wait time?",
+    "spanish": "¿Podemos hablar de el tiempo de espera?",
+    "example": "Can we discuss the wait time?",
+    "exampleSpanish": "¿Podemos hablar de el tiempo de espera?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Can we discuss the wait time?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-013",
+    "english": "Can we discuss the missing item?",
+    "spanish": "¿Podemos hablar de el artículo faltante?",
+    "example": "Can we discuss the missing item?",
+    "exampleSpanish": "¿Podemos hablar de el artículo faltante?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Can we discuss the missing item?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-014",
+    "english": "Can we discuss the refund?",
+    "spanish": "¿Podemos hablar de el reembolso?",
+    "example": "Can we discuss the refund?",
+    "exampleSpanish": "¿Podemos hablar de el reembolso?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Can we discuss the refund?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-015",
+    "english": "Can we discuss the wrong order?",
+    "spanish": "¿Podemos hablar de el pedido equivocado?",
+    "example": "Can we discuss the wrong order?",
+    "exampleSpanish": "¿Podemos hablar de el pedido equivocado?",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Can we discuss the wrong order?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-016",
+    "english": "I'll ask the manager about my shift.",
+    "spanish": "Le preguntaré al gerente sobre mi turno.",
+    "example": "I'll ask the manager about my shift.",
+    "exampleSpanish": "Le preguntaré al gerente sobre mi turno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'll ask the manager about my shift."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-017",
+    "english": "I'll ask the manager about the wait time.",
+    "spanish": "Le preguntaré al gerente sobre el tiempo de espera.",
+    "example": "I'll ask the manager about the wait time.",
+    "exampleSpanish": "Le preguntaré al gerente sobre el tiempo de espera.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'll ask the manager about the wait time."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-018",
+    "english": "I'll ask the manager about the missing item.",
+    "spanish": "Le preguntaré al gerente sobre el artículo faltante.",
+    "example": "I'll ask the manager about the missing item.",
+    "exampleSpanish": "Le preguntaré al gerente sobre el artículo faltante.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'll ask the manager about the missing item."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-019",
+    "english": "I'll ask the manager about the refund.",
+    "spanish": "Le preguntaré al gerente sobre el reembolso.",
+    "example": "I'll ask the manager about the refund.",
+    "exampleSpanish": "Le preguntaré al gerente sobre el reembolso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'll ask the manager about the refund."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-020",
+    "english": "I'll ask the manager about the wrong order.",
+    "spanish": "Le preguntaré al gerente sobre el pedido equivocado.",
+    "example": "I'll ask the manager about the wrong order.",
+    "exampleSpanish": "Le preguntaré al gerente sobre el pedido equivocado.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "I'll ask the manager about the wrong order."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-021",
+    "english": "Thanks for telling me about my shift.",
+    "spanish": "Gracias por avisarme sobre mi turno.",
+    "example": "Thanks for telling me about my shift.",
+    "exampleSpanish": "Gracias por avisarme sobre mi turno.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Thanks for telling me about my shift."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "food-10-022",
+    "english": "Thanks for telling me about the wait time.",
+    "spanish": "Gracias por avisarme sobre el tiempo de espera.",
+    "example": "Thanks for telling me about the wait time.",
+    "exampleSpanish": "Gracias por avisarme sobre el tiempo de espera.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Thanks for telling me about the wait time."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-023",
+    "english": "Thanks for telling me about the missing item.",
+    "spanish": "Gracias por avisarme sobre el artículo faltante.",
+    "example": "Thanks for telling me about the missing item.",
+    "exampleSpanish": "Gracias por avisarme sobre el artículo faltante.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Thanks for telling me about the missing item."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-024",
+    "english": "Thanks for telling me about the refund.",
+    "spanish": "Gracias por avisarme sobre el reembolso.",
+    "example": "Thanks for telling me about the refund.",
+    "exampleSpanish": "Gracias por avisarme sobre el reembolso.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Thanks for telling me about the refund."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "food-10-025",
+    "english": "Thanks for telling me about the wrong order.",
+    "spanish": "Gracias por avisarme sobre el pedido equivocado.",
+    "example": "Thanks for telling me about the wrong order.",
+    "exampleSpanish": "Gracias por avisarme sobre el pedido equivocado.",
+    "exampleContext": "At the restaurant",
+    "exampleContextSpanish": "En el restaurante",
+    "track": "food",
+    "unit": 10,
+    "unitTitle": "Scheduling and customer complaints",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📞",
+    "tags": [
+      "scheduling-and-customer-complaints"
+    ],
+    "acceptedAnswers": [
+      "Thanks for telling me about the wrong order."
+    ],
+    "pronunciationFocus": "th"
+  }
+]

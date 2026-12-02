@@ -1,0 +1,5503 @@
+[
+  {
+    "id": "construction-01-001",
+    "english": "Stop work immediately.",
+    "spanish": "Detén el trabajo de inmediato.",
+    "example": "Stop work immediately.",
+    "exampleSpanish": "Detén el trabajo de inmediato.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Stop work immediately."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "construction-01-002",
+    "english": "Danger!",
+    "spanish": "¡Peligro!",
+    "example": "Danger!",
+    "exampleSpanish": "¡Peligro!",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Danger!"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-01-003",
+    "english": "Do not enter.",
+    "spanish": "No entres.",
+    "example": "Do not enter.",
+    "exampleSpanish": "No entres.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not enter."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-01-004",
+    "english": "Look out!",
+    "spanish": "¡Cuidado!",
+    "example": "Look out!",
+    "exampleSpanish": "¡Cuidado!",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Look out!"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-01-005",
+    "english": "Is it safe to proceed?",
+    "spanish": "¿Es seguro continuar?",
+    "example": "Is it safe to proceed?",
+    "exampleSpanish": "¿Es seguro continuar?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Is it safe to proceed?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-01-006",
+    "english": "Watch out for the exposed wire.",
+    "spanish": "Ten cuidado con el cable expuesto.",
+    "example": "Watch out for the exposed wire.",
+    "exampleSpanish": "Ten cuidado con el cable expuesto.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Watch out for the exposed wire."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-007",
+    "english": "Watch out for the open trench.",
+    "spanish": "Ten cuidado con la zanja abierta.",
+    "example": "Watch out for the open trench.",
+    "exampleSpanish": "Ten cuidado con la zanja abierta.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Watch out for the open trench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-008",
+    "english": "Watch out for the moving equipment.",
+    "spanish": "Ten cuidado con la maquinaria en movimiento.",
+    "example": "Watch out for the moving equipment.",
+    "exampleSpanish": "Ten cuidado con la maquinaria en movimiento.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Watch out for the moving equipment."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-009",
+    "english": "Watch out for the damaged ladder.",
+    "spanish": "Ten cuidado con la escalera dañada.",
+    "example": "Watch out for the damaged ladder.",
+    "exampleSpanish": "Ten cuidado con la escalera dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Watch out for the damaged ladder."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-010",
+    "english": "Watch out for the falling debris.",
+    "spanish": "Ten cuidado con los escombros que caen.",
+    "example": "Watch out for the falling debris.",
+    "exampleSpanish": "Ten cuidado con los escombros que caen.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Watch out for the falling debris."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-011",
+    "english": "Do not touch the exposed wire.",
+    "spanish": "No toques el cable expuesto.",
+    "example": "Do not touch the exposed wire.",
+    "exampleSpanish": "No toques el cable expuesto.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not touch the exposed wire."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-012",
+    "english": "Do not touch the open trench.",
+    "spanish": "No toques la zanja abierta.",
+    "example": "Do not touch the open trench.",
+    "exampleSpanish": "No toques la zanja abierta.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not touch the open trench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-013",
+    "english": "Do not touch the moving equipment.",
+    "spanish": "No toques la maquinaria en movimiento.",
+    "example": "Do not touch the moving equipment.",
+    "exampleSpanish": "No toques la maquinaria en movimiento.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not touch the moving equipment."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-014",
+    "english": "Do not touch the damaged ladder.",
+    "spanish": "No toques la escalera dañada.",
+    "example": "Do not touch the damaged ladder.",
+    "exampleSpanish": "No toques la escalera dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not touch the damaged ladder."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-015",
+    "english": "Do not touch the falling debris.",
+    "spanish": "No toques los escombros que caen.",
+    "example": "Do not touch the falling debris.",
+    "exampleSpanish": "No toques los escombros que caen.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Do not touch the falling debris."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-016",
+    "english": "Report the exposed wire to the supervisor.",
+    "spanish": "Reporta el cable expuesto al supervisor.",
+    "example": "Report the exposed wire to the supervisor.",
+    "exampleSpanish": "Reporta el cable expuesto al supervisor.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Report the exposed wire to the supervisor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-017",
+    "english": "Report the open trench to the supervisor.",
+    "spanish": "Reporta la zanja abierta al supervisor.",
+    "example": "Report the open trench to the supervisor.",
+    "exampleSpanish": "Reporta la zanja abierta al supervisor.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Report the open trench to the supervisor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-018",
+    "english": "Report the moving equipment to the supervisor.",
+    "spanish": "Reporta la maquinaria en movimiento al supervisor.",
+    "example": "Report the moving equipment to the supervisor.",
+    "exampleSpanish": "Reporta la maquinaria en movimiento al supervisor.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Report the moving equipment to the supervisor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-019",
+    "english": "Report the damaged ladder to the supervisor.",
+    "spanish": "Reporta la escalera dañada al supervisor.",
+    "example": "Report the damaged ladder to the supervisor.",
+    "exampleSpanish": "Reporta la escalera dañada al supervisor.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Report the damaged ladder to the supervisor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-020",
+    "english": "Report the falling debris to the supervisor.",
+    "spanish": "Reporta los escombros que caen al supervisor.",
+    "example": "Report the falling debris to the supervisor.",
+    "exampleSpanish": "Reporta los escombros que caen al supervisor.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Report the falling debris to the supervisor."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-021",
+    "english": "Keep everyone away from the exposed wire.",
+    "spanish": "Mantén a todos alejados de el cable expuesto.",
+    "example": "Keep everyone away from the exposed wire.",
+    "exampleSpanish": "Mantén a todos alejados de el cable expuesto.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Keep everyone away from the exposed wire."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-022",
+    "english": "Keep everyone away from the open trench.",
+    "spanish": "Mantén a todos alejados de la zanja abierta.",
+    "example": "Keep everyone away from the open trench.",
+    "exampleSpanish": "Mantén a todos alejados de la zanja abierta.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Keep everyone away from the open trench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-023",
+    "english": "Keep everyone away from the moving equipment.",
+    "spanish": "Mantén a todos alejados de la maquinaria en movimiento.",
+    "example": "Keep everyone away from the moving equipment.",
+    "exampleSpanish": "Mantén a todos alejados de la maquinaria en movimiento.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Keep everyone away from the moving equipment."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-024",
+    "english": "Keep everyone away from the damaged ladder.",
+    "spanish": "Mantén a todos alejados de la escalera dañada.",
+    "example": "Keep everyone away from the damaged ladder.",
+    "exampleSpanish": "Mantén a todos alejados de la escalera dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Keep everyone away from the damaged ladder."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-01-025",
+    "english": "Keep everyone away from the falling debris.",
+    "spanish": "Mantén a todos alejados de los escombros que caen.",
+    "example": "Keep everyone away from the falling debris.",
+    "exampleSpanish": "Mantén a todos alejados de los escombros que caen.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 1,
+    "unitTitle": "Safety warnings and hazards",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⚠️",
+    "tags": [
+      "safety-warnings-and-hazards"
+    ],
+    "acceptedAnswers": [
+      "Keep everyone away from the falling debris."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-02-001",
+    "english": "Call emergency services.",
+    "spanish": "Llama a los servicios de emergencia.",
+    "example": "Call emergency services.",
+    "exampleSpanish": "Llama a los servicios de emergencia.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Call emergency services."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-002",
+    "english": "Someone is injured.",
+    "spanish": "Alguien está herido.",
+    "example": "Someone is injured.",
+    "exampleSpanish": "Alguien está herido.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Someone is injured."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-003",
+    "english": "Where is the emergency exit?",
+    "spanish": "¿Dónde está la salida de emergencia?",
+    "example": "Where is the emergency exit?",
+    "exampleSpanish": "¿Dónde está la salida de emergencia?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "false-friend",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Where is the emergency exit?"
+    ],
+    "pronunciationFocus": "th",
+    "cognateNote": "Exit = salida, no éxito."
+  },
+  {
+    "id": "construction-02-004",
+    "english": "Wear your safety glasses.",
+    "spanish": "Usa tus lentes de seguridad.",
+    "example": "Wear your safety glasses.",
+    "exampleSpanish": "Usa tus lentes de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Wear your safety glasses."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-005",
+    "english": "I need safety training.",
+    "spanish": "Necesito capacitación de seguridad.",
+    "example": "I need safety training.",
+    "exampleSpanish": "Necesito capacitación de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need safety training."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-006",
+    "english": "I need my hard hat.",
+    "spanish": "Necesito mi casco.",
+    "example": "I need my hard hat.",
+    "exampleSpanish": "Necesito mi casco.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need my hard hat."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-007",
+    "english": "I need my safety harness.",
+    "spanish": "Necesito mi arnés de seguridad.",
+    "example": "I need my safety harness.",
+    "exampleSpanish": "Necesito mi arnés de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need my safety harness."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-008",
+    "english": "I need my respirator.",
+    "spanish": "Necesito mi respirador.",
+    "example": "I need my respirator.",
+    "exampleSpanish": "Necesito mi respirador.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need my respirator."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-009",
+    "english": "I need my face shield.",
+    "spanish": "Necesito mi protector facial.",
+    "example": "I need my face shield.",
+    "exampleSpanish": "Necesito mi protector facial.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need my face shield."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-010",
+    "english": "I need my high-visibility vest.",
+    "spanish": "Necesito mi chaleco de alta visibilidad.",
+    "example": "I need my high-visibility vest.",
+    "exampleSpanish": "Necesito mi chaleco de alta visibilidad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "I need my high-visibility vest."
+    ],
+    "pronunciationFocus": "v-b"
+  },
+  {
+    "id": "construction-02-011",
+    "english": "Check my hard hat before use.",
+    "spanish": "Revisa mi casco antes de usarlo.",
+    "example": "Check my hard hat before use.",
+    "exampleSpanish": "Revisa mi casco antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Check my hard hat before use."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-012",
+    "english": "Check my safety harness before use.",
+    "spanish": "Revisa mi arnés de seguridad antes de usarlo.",
+    "example": "Check my safety harness before use.",
+    "exampleSpanish": "Revisa mi arnés de seguridad antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Check my safety harness before use."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-013",
+    "english": "Check my respirator before use.",
+    "spanish": "Revisa mi respirador antes de usarlo.",
+    "example": "Check my respirator before use.",
+    "exampleSpanish": "Revisa mi respirador antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Check my respirator before use."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-014",
+    "english": "Check my face shield before use.",
+    "spanish": "Revisa mi protector facial antes de usarlo.",
+    "example": "Check my face shield before use.",
+    "exampleSpanish": "Revisa mi protector facial antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Check my face shield before use."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-02-015",
+    "english": "Check my high-visibility vest before use.",
+    "spanish": "Revisa mi chaleco de alta visibilidad antes de usarlo.",
+    "example": "Check my high-visibility vest before use.",
+    "exampleSpanish": "Revisa mi chaleco de alta visibilidad antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Check my high-visibility vest before use."
+    ],
+    "pronunciationFocus": "v-b"
+  },
+  {
+    "id": "construction-02-016",
+    "english": "Do not work without my hard hat.",
+    "spanish": "No trabajes sin mi casco.",
+    "example": "Do not work without my hard hat.",
+    "exampleSpanish": "No trabajes sin mi casco.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Do not work without my hard hat."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-017",
+    "english": "Do not work without my safety harness.",
+    "spanish": "No trabajes sin mi arnés de seguridad.",
+    "example": "Do not work without my safety harness.",
+    "exampleSpanish": "No trabajes sin mi arnés de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Do not work without my safety harness."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-018",
+    "english": "Do not work without my respirator.",
+    "spanish": "No trabajes sin mi respirador.",
+    "example": "Do not work without my respirator.",
+    "exampleSpanish": "No trabajes sin mi respirador.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Do not work without my respirator."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-019",
+    "english": "Do not work without my face shield.",
+    "spanish": "No trabajes sin mi protector facial.",
+    "example": "Do not work without my face shield.",
+    "exampleSpanish": "No trabajes sin mi protector facial.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Do not work without my face shield."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-02-020",
+    "english": "Do not work without my high-visibility vest.",
+    "spanish": "No trabajes sin mi chaleco de alta visibilidad.",
+    "example": "Do not work without my high-visibility vest.",
+    "exampleSpanish": "No trabajes sin mi chaleco de alta visibilidad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Do not work without my high-visibility vest."
+    ],
+    "pronunciationFocus": "v-b"
+  },
+  {
+    "id": "construction-02-021",
+    "english": "Ask the supervisor about my hard hat.",
+    "spanish": "Pregunta al supervisor sobre mi casco.",
+    "example": "Ask the supervisor about my hard hat.",
+    "exampleSpanish": "Pregunta al supervisor sobre mi casco.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Ask the supervisor about my hard hat."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-02-022",
+    "english": "Ask the supervisor about my safety harness.",
+    "spanish": "Pregunta al supervisor sobre mi arnés de seguridad.",
+    "example": "Ask the supervisor about my safety harness.",
+    "exampleSpanish": "Pregunta al supervisor sobre mi arnés de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Ask the supervisor about my safety harness."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-02-023",
+    "english": "Ask the supervisor about my respirator.",
+    "spanish": "Pregunta al supervisor sobre mi respirador.",
+    "example": "Ask the supervisor about my respirator.",
+    "exampleSpanish": "Pregunta al supervisor sobre mi respirador.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Ask the supervisor about my respirator."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-02-024",
+    "english": "Ask the supervisor about my face shield.",
+    "spanish": "Pregunta al supervisor sobre mi protector facial.",
+    "example": "Ask the supervisor about my face shield.",
+    "exampleSpanish": "Pregunta al supervisor sobre mi protector facial.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Ask the supervisor about my face shield."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-02-025",
+    "english": "Ask the supervisor about my high-visibility vest.",
+    "spanish": "Pregunta al supervisor sobre mi chaleco de alta visibilidad.",
+    "example": "Ask the supervisor about my high-visibility vest.",
+    "exampleSpanish": "Pregunta al supervisor sobre mi chaleco de alta visibilidad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 2,
+    "unitTitle": "PPE and emergencies",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "⛑️",
+    "tags": [
+      "ppe-and-emergencies"
+    ],
+    "acceptedAnswers": [
+      "Ask the supervisor about my high-visibility vest."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-001",
+    "english": "Bring me the hammer.",
+    "spanish": "Tráeme el martillo.",
+    "example": "Bring me the hammer.",
+    "exampleSpanish": "Tráeme el martillo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Bring me the hammer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-002",
+    "english": "Bring me the wrench.",
+    "spanish": "Tráeme la llave.",
+    "example": "Bring me the wrench.",
+    "exampleSpanish": "Tráeme la llave.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Bring me the wrench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-003",
+    "english": "Bring me the drill.",
+    "spanish": "Tráeme el taladro.",
+    "example": "Bring me the drill.",
+    "exampleSpanish": "Tráeme el taladro.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Bring me the drill."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-004",
+    "english": "Bring me the tape measure.",
+    "spanish": "Tráeme la cinta métrica.",
+    "example": "Bring me the tape measure.",
+    "exampleSpanish": "Tráeme la cinta métrica.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Bring me the tape measure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-005",
+    "english": "Bring me the level.",
+    "spanish": "Tráeme el nivel.",
+    "example": "Bring me the level.",
+    "exampleSpanish": "Tráeme el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Bring me the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-006",
+    "english": "Where did you put the hammer?",
+    "spanish": "¿Dónde pusiste el martillo?",
+    "example": "Where did you put the hammer?",
+    "exampleSpanish": "¿Dónde pusiste el martillo?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where did you put the hammer?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-007",
+    "english": "Where did you put the wrench?",
+    "spanish": "¿Dónde pusiste la llave?",
+    "example": "Where did you put the wrench?",
+    "exampleSpanish": "¿Dónde pusiste la llave?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where did you put the wrench?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-008",
+    "english": "Where did you put the drill?",
+    "spanish": "¿Dónde pusiste el taladro?",
+    "example": "Where did you put the drill?",
+    "exampleSpanish": "¿Dónde pusiste el taladro?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where did you put the drill?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-009",
+    "english": "Where did you put the tape measure?",
+    "spanish": "¿Dónde pusiste la cinta métrica?",
+    "example": "Where did you put the tape measure?",
+    "exampleSpanish": "¿Dónde pusiste la cinta métrica?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where did you put the tape measure?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-010",
+    "english": "Where did you put the level?",
+    "spanish": "¿Dónde pusiste el nivel?",
+    "example": "Where did you put the level?",
+    "exampleSpanish": "¿Dónde pusiste el nivel?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Where did you put the level?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-011",
+    "english": "Inspect the hammer before using it.",
+    "spanish": "Inspecciona el martillo antes de usarlo.",
+    "example": "Inspect the hammer before using it.",
+    "exampleSpanish": "Inspecciona el martillo antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Inspect the hammer before using it."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-012",
+    "english": "Inspect the wrench before using it.",
+    "spanish": "Inspecciona la llave antes de usarlo.",
+    "example": "Inspect the wrench before using it.",
+    "exampleSpanish": "Inspecciona la llave antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Inspect the wrench before using it."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-013",
+    "english": "Inspect the drill before using it.",
+    "spanish": "Inspecciona el taladro antes de usarlo.",
+    "example": "Inspect the drill before using it.",
+    "exampleSpanish": "Inspecciona el taladro antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Inspect the drill before using it."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-014",
+    "english": "Inspect the tape measure before using it.",
+    "spanish": "Inspecciona la cinta métrica antes de usarlo.",
+    "example": "Inspect the tape measure before using it.",
+    "exampleSpanish": "Inspecciona la cinta métrica antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Inspect the tape measure before using it."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-015",
+    "english": "Inspect the level before using it.",
+    "spanish": "Inspecciona el nivel antes de usarlo.",
+    "example": "Inspect the level before using it.",
+    "exampleSpanish": "Inspecciona el nivel antes de usarlo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Inspect the level before using it."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-016",
+    "english": "Put away the hammer.",
+    "spanish": "Guarda el martillo.",
+    "example": "Put away the hammer.",
+    "exampleSpanish": "Guarda el martillo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Put away the hammer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-017",
+    "english": "Put away the wrench.",
+    "spanish": "Guarda la llave.",
+    "example": "Put away the wrench.",
+    "exampleSpanish": "Guarda la llave.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Put away the wrench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-018",
+    "english": "Put away the drill.",
+    "spanish": "Guarda el taladro.",
+    "example": "Put away the drill.",
+    "exampleSpanish": "Guarda el taladro.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Put away the drill."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-019",
+    "english": "Put away the tape measure.",
+    "spanish": "Guarda la cinta métrica.",
+    "example": "Put away the tape measure.",
+    "exampleSpanish": "Guarda la cinta métrica.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Put away the tape measure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-020",
+    "english": "Put away the level.",
+    "spanish": "Guarda el nivel.",
+    "example": "Put away the level.",
+    "exampleSpanish": "Guarda el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "Put away the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-021",
+    "english": "I need to replace the hammer.",
+    "spanish": "Necesito reemplazar el martillo.",
+    "example": "I need to replace the hammer.",
+    "exampleSpanish": "Necesito reemplazar el martillo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "I need to replace the hammer."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-022",
+    "english": "I need to replace the wrench.",
+    "spanish": "Necesito reemplazar la llave.",
+    "example": "I need to replace the wrench.",
+    "exampleSpanish": "Necesito reemplazar la llave.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "I need to replace the wrench."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-023",
+    "english": "I need to replace the drill.",
+    "spanish": "Necesito reemplazar el taladro.",
+    "example": "I need to replace the drill.",
+    "exampleSpanish": "Necesito reemplazar el taladro.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "I need to replace the drill."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-024",
+    "english": "I need to replace the tape measure.",
+    "spanish": "Necesito reemplazar la cinta métrica.",
+    "example": "I need to replace the tape measure.",
+    "exampleSpanish": "Necesito reemplazar la cinta métrica.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "I need to replace the tape measure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-03-025",
+    "english": "I need to replace the level.",
+    "spanish": "Necesito reemplazar el nivel.",
+    "example": "I need to replace the level.",
+    "exampleSpanish": "Necesito reemplazar el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 3,
+    "unitTitle": "Tools and equipment",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🔧",
+    "tags": [
+      "tools-and-equipment"
+    ],
+    "acceptedAnswers": [
+      "I need to replace the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-001",
+    "english": "We need more lumber.",
+    "spanish": "Necesitamos más madera.",
+    "example": "We need more lumber.",
+    "exampleSpanish": "Necesitamos más madera.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "We need more lumber."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-002",
+    "english": "We need more concrete.",
+    "spanish": "Necesitamos más concreto.",
+    "example": "We need more concrete.",
+    "exampleSpanish": "Necesitamos más concreto.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "We need more concrete."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-003",
+    "english": "We need more drywall.",
+    "spanish": "Necesitamos más panel de yeso.",
+    "example": "We need more drywall.",
+    "exampleSpanish": "Necesitamos más panel de yeso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "We need more drywall."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-004",
+    "english": "We need more gravel.",
+    "spanish": "Necesitamos más grava.",
+    "example": "We need more gravel.",
+    "exampleSpanish": "Necesitamos más grava.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "We need more gravel."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-005",
+    "english": "We need more insulation.",
+    "spanish": "Necesitamos más aislamiento.",
+    "example": "We need more insulation.",
+    "exampleSpanish": "Necesitamos más aislamiento.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "We need more insulation."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-006",
+    "english": "Where do we store lumber?",
+    "spanish": "¿Dónde guardamos madera?",
+    "example": "Where do we store lumber?",
+    "exampleSpanish": "¿Dónde guardamos madera?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Where do we store lumber?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-04-007",
+    "english": "Where do we store concrete?",
+    "spanish": "¿Dónde guardamos concreto?",
+    "example": "Where do we store concrete?",
+    "exampleSpanish": "¿Dónde guardamos concreto?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Where do we store concrete?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-04-008",
+    "english": "Where do we store drywall?",
+    "spanish": "¿Dónde guardamos panel de yeso?",
+    "example": "Where do we store drywall?",
+    "exampleSpanish": "¿Dónde guardamos panel de yeso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Where do we store drywall?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-04-009",
+    "english": "Where do we store gravel?",
+    "spanish": "¿Dónde guardamos grava?",
+    "example": "Where do we store gravel?",
+    "exampleSpanish": "¿Dónde guardamos grava?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Where do we store gravel?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-04-010",
+    "english": "Where do we store insulation?",
+    "spanish": "¿Dónde guardamos aislamiento?",
+    "example": "Where do we store insulation?",
+    "exampleSpanish": "¿Dónde guardamos aislamiento?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Where do we store insulation?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-04-011",
+    "english": "Check the delivery of lumber.",
+    "spanish": "Revisa la entrega de madera.",
+    "example": "Check the delivery of lumber.",
+    "exampleSpanish": "Revisa la entrega de madera.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Check the delivery of lumber."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-012",
+    "english": "Check the delivery of concrete.",
+    "spanish": "Revisa la entrega de concreto.",
+    "example": "Check the delivery of concrete.",
+    "exampleSpanish": "Revisa la entrega de concreto.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Check the delivery of concrete."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-013",
+    "english": "Check the delivery of drywall.",
+    "spanish": "Revisa la entrega de panel de yeso.",
+    "example": "Check the delivery of drywall.",
+    "exampleSpanish": "Revisa la entrega de panel de yeso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Check the delivery of drywall."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-014",
+    "english": "Check the delivery of gravel.",
+    "spanish": "Revisa la entrega de grava.",
+    "example": "Check the delivery of gravel.",
+    "exampleSpanish": "Revisa la entrega de grava.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Check the delivery of gravel."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-015",
+    "english": "Check the delivery of insulation.",
+    "spanish": "Revisa la entrega de aislamiento.",
+    "example": "Check the delivery of insulation.",
+    "exampleSpanish": "Revisa la entrega de aislamiento.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Check the delivery of insulation."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-016",
+    "english": "How much lumber do we need?",
+    "spanish": "¿Qué cantidad de madera necesitamos?",
+    "example": "How much lumber do we need?",
+    "exampleSpanish": "¿Qué cantidad de madera necesitamos?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "How much lumber do we need?"
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-017",
+    "english": "How much concrete do we need?",
+    "spanish": "¿Qué cantidad de concreto necesitamos?",
+    "example": "How much concrete do we need?",
+    "exampleSpanish": "¿Qué cantidad de concreto necesitamos?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "How much concrete do we need?"
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-018",
+    "english": "How much drywall do we need?",
+    "spanish": "¿Qué cantidad de panel de yeso necesitamos?",
+    "example": "How much drywall do we need?",
+    "exampleSpanish": "¿Qué cantidad de panel de yeso necesitamos?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "How much drywall do we need?"
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-019",
+    "english": "How much gravel do we need?",
+    "spanish": "¿Qué cantidad de grava necesitamos?",
+    "example": "How much gravel do we need?",
+    "exampleSpanish": "¿Qué cantidad de grava necesitamos?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "How much gravel do we need?"
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-020",
+    "english": "How much insulation do we need?",
+    "spanish": "¿Qué cantidad de aislamiento necesitamos?",
+    "example": "How much insulation do we need?",
+    "exampleSpanish": "¿Qué cantidad de aislamiento necesitamos?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "How much insulation do we need?"
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-04-021",
+    "english": "Keep lumber in the designated area.",
+    "spanish": "Mantén madera en el área designada.",
+    "example": "Keep lumber in the designated area.",
+    "exampleSpanish": "Mantén madera en el área designada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Keep lumber in the designated area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-022",
+    "english": "Keep concrete in the designated area.",
+    "spanish": "Mantén concreto en el área designada.",
+    "example": "Keep concrete in the designated area.",
+    "exampleSpanish": "Mantén concreto en el área designada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Keep concrete in the designated area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-023",
+    "english": "Keep drywall in the designated area.",
+    "spanish": "Mantén panel de yeso en el área designada.",
+    "example": "Keep drywall in the designated area.",
+    "exampleSpanish": "Mantén panel de yeso en el área designada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Keep drywall in the designated area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-024",
+    "english": "Keep gravel in the designated area.",
+    "spanish": "Mantén grava en el área designada.",
+    "example": "Keep gravel in the designated area.",
+    "exampleSpanish": "Mantén grava en el área designada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Keep gravel in the designated area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-04-025",
+    "english": "Keep insulation in the designated area.",
+    "spanish": "Mantén aislamiento en el área designada.",
+    "example": "Keep insulation in the designated area.",
+    "exampleSpanish": "Mantén aislamiento en el área designada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 4,
+    "unitTitle": "Building materials",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🧱",
+    "tags": [
+      "building-materials"
+    ],
+    "acceptedAnswers": [
+      "Keep insulation in the designated area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-001",
+    "english": "It measures half an inch.",
+    "spanish": "Mide media pulgada.",
+    "example": "It measures half an inch.",
+    "exampleSpanish": "Mide media pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "It measures half an inch."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-002",
+    "english": "It measures a quarter inch.",
+    "spanish": "Mide un cuarto de pulgada.",
+    "example": "It measures a quarter inch.",
+    "exampleSpanish": "Mide un cuarto de pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "It measures a quarter inch."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-003",
+    "english": "It measures three inches.",
+    "spanish": "Mide tres pulgadas.",
+    "example": "It measures three inches.",
+    "exampleSpanish": "Mide tres pulgadas.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "It measures three inches."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-004",
+    "english": "It measures two feet.",
+    "spanish": "Mide dos pies.",
+    "example": "It measures two feet.",
+    "exampleSpanish": "Mide dos pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "It measures two feet."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-005",
+    "english": "It measures six feet.",
+    "spanish": "Mide seis pies.",
+    "example": "It measures six feet.",
+    "exampleSpanish": "Mide seis pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "It measures six feet."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-006",
+    "english": "The gap is half an inch.",
+    "spanish": "El espacio mide media pulgada.",
+    "example": "The gap is half an inch.",
+    "exampleSpanish": "El espacio mide media pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "The gap is half an inch."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-007",
+    "english": "The gap is a quarter inch.",
+    "spanish": "El espacio mide un cuarto de pulgada.",
+    "example": "The gap is a quarter inch.",
+    "exampleSpanish": "El espacio mide un cuarto de pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "The gap is a quarter inch."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-008",
+    "english": "The gap is three inches.",
+    "spanish": "El espacio mide tres pulgadas.",
+    "example": "The gap is three inches.",
+    "exampleSpanish": "El espacio mide tres pulgadas.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "The gap is three inches."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-009",
+    "english": "The gap is two feet.",
+    "spanish": "El espacio mide dos pies.",
+    "example": "The gap is two feet.",
+    "exampleSpanish": "El espacio mide dos pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "The gap is two feet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-010",
+    "english": "The gap is six feet.",
+    "spanish": "El espacio mide seis pies.",
+    "example": "The gap is six feet.",
+    "exampleSpanish": "El espacio mide seis pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "The gap is six feet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-011",
+    "english": "We need a piece that is half an inch long.",
+    "spanish": "Necesitamos una pieza de media pulgada de largo.",
+    "example": "We need a piece that is half an inch long.",
+    "exampleSpanish": "Necesitamos una pieza de media pulgada de largo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "We need a piece that is half an inch long."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-012",
+    "english": "We need a piece that is a quarter inch long.",
+    "spanish": "Necesitamos una pieza de un cuarto de pulgada de largo.",
+    "example": "We need a piece that is a quarter inch long.",
+    "exampleSpanish": "Necesitamos una pieza de un cuarto de pulgada de largo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "We need a piece that is a quarter inch long."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-013",
+    "english": "We need a piece that is three inches long.",
+    "spanish": "Necesitamos una pieza de tres pulgadas de largo.",
+    "example": "We need a piece that is three inches long.",
+    "exampleSpanish": "Necesitamos una pieza de tres pulgadas de largo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "We need a piece that is three inches long."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-014",
+    "english": "We need a piece that is two feet long.",
+    "spanish": "Necesitamos una pieza de dos pies de largo.",
+    "example": "We need a piece that is two feet long.",
+    "exampleSpanish": "Necesitamos una pieza de dos pies de largo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "We need a piece that is two feet long."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-015",
+    "english": "We need a piece that is six feet long.",
+    "spanish": "Necesitamos una pieza de seis pies de largo.",
+    "example": "We need a piece that is six feet long.",
+    "exampleSpanish": "Necesitamos una pieza de seis pies de largo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "We need a piece that is six feet long."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-016",
+    "english": "Is it exactly half an inch?",
+    "spanish": "¿Mide exactamente media pulgada?",
+    "example": "Is it exactly half an inch?",
+    "exampleSpanish": "¿Mide exactamente media pulgada?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Is it exactly half an inch?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-017",
+    "english": "Is it exactly a quarter inch?",
+    "spanish": "¿Mide exactamente un cuarto de pulgada?",
+    "example": "Is it exactly a quarter inch?",
+    "exampleSpanish": "¿Mide exactamente un cuarto de pulgada?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Is it exactly a quarter inch?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-018",
+    "english": "Is it exactly three inches?",
+    "spanish": "¿Mide exactamente tres pulgadas?",
+    "example": "Is it exactly three inches?",
+    "exampleSpanish": "¿Mide exactamente tres pulgadas?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Is it exactly three inches?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-019",
+    "english": "Is it exactly two feet?",
+    "spanish": "¿Mide exactamente dos pies?",
+    "example": "Is it exactly two feet?",
+    "exampleSpanish": "¿Mide exactamente dos pies?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Is it exactly two feet?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-020",
+    "english": "Is it exactly six feet?",
+    "spanish": "¿Mide exactamente seis pies?",
+    "example": "Is it exactly six feet?",
+    "exampleSpanish": "¿Mide exactamente seis pies?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Is it exactly six feet?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-021",
+    "english": "Mark a length of half an inch.",
+    "spanish": "Marca una longitud de media pulgada.",
+    "example": "Mark a length of half an inch.",
+    "exampleSpanish": "Marca una longitud de media pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Mark a length of half an inch."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-022",
+    "english": "Mark a length of a quarter inch.",
+    "spanish": "Marca una longitud de un cuarto de pulgada.",
+    "example": "Mark a length of a quarter inch.",
+    "exampleSpanish": "Marca una longitud de un cuarto de pulgada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Mark a length of a quarter inch."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-023",
+    "english": "Mark a length of three inches.",
+    "spanish": "Marca una longitud de tres pulgadas.",
+    "example": "Mark a length of three inches.",
+    "exampleSpanish": "Marca una longitud de tres pulgadas.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Mark a length of three inches."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-05-024",
+    "english": "Mark a length of two feet.",
+    "spanish": "Marca una longitud de dos pies.",
+    "example": "Mark a length of two feet.",
+    "exampleSpanish": "Marca una longitud de dos pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Mark a length of two feet."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-05-025",
+    "english": "Mark a length of six feet.",
+    "spanish": "Marca una longitud de seis pies.",
+    "example": "Mark a length of six feet.",
+    "exampleSpanish": "Marca una longitud de seis pies.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 5,
+    "unitTitle": "Measurements and fractions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📏",
+    "tags": [
+      "measurements-and-fractions"
+    ],
+    "acceptedAnswers": [
+      "Mark a length of six feet."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-06-001",
+    "english": "Please measure the board.",
+    "spanish": "Por favor, mide la tabla.",
+    "example": "Please measure the board.",
+    "exampleSpanish": "Por favor, mide la tabla.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Please measure the board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-002",
+    "english": "Please mark the line.",
+    "spanish": "Por favor, marca la línea.",
+    "example": "Please mark the line.",
+    "exampleSpanish": "Por favor, marca la línea.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Please mark the line."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-003",
+    "english": "Please check the level.",
+    "spanish": "Por favor, revisa el nivel.",
+    "example": "Please check the level.",
+    "exampleSpanish": "Por favor, revisa el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Please check the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-004",
+    "english": "Please move the materials.",
+    "spanish": "Por favor, mueve los materiales.",
+    "example": "Please move the materials.",
+    "exampleSpanish": "Por favor, mueve los materiales.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Please move the materials."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-005",
+    "english": "Please clear the walkway.",
+    "spanish": "Por favor, despeja el paso.",
+    "example": "Please clear the walkway.",
+    "exampleSpanish": "Por favor, despeja el paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Please clear the walkway."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-006",
+    "english": "Can you measure the board?",
+    "spanish": "¿Puedes medir la tabla?",
+    "example": "Can you measure the board?",
+    "exampleSpanish": "¿Puedes medir la tabla?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Can you measure the board?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-007",
+    "english": "Can you mark the line?",
+    "spanish": "¿Puedes marcar la línea?",
+    "example": "Can you mark the line?",
+    "exampleSpanish": "¿Puedes marcar la línea?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Can you mark the line?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-008",
+    "english": "Can you check the level?",
+    "spanish": "¿Puedes revisar el nivel?",
+    "example": "Can you check the level?",
+    "exampleSpanish": "¿Puedes revisar el nivel?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Can you check the level?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-009",
+    "english": "Can you move the materials?",
+    "spanish": "¿Puedes mover los materiales?",
+    "example": "Can you move the materials?",
+    "exampleSpanish": "¿Puedes mover los materiales?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Can you move the materials?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-010",
+    "english": "Can you clear the walkway?",
+    "spanish": "¿Puedes despejar el paso?",
+    "example": "Can you clear the walkway?",
+    "exampleSpanish": "¿Puedes despejar el paso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Can you clear the walkway?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-011",
+    "english": "Show me how to measure the board.",
+    "spanish": "Muéstrame cómo medir la tabla.",
+    "example": "Show me how to measure the board.",
+    "exampleSpanish": "Muéstrame cómo medir la tabla.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Show me how to measure the board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-012",
+    "english": "Show me how to mark the line.",
+    "spanish": "Muéstrame cómo marcar la línea.",
+    "example": "Show me how to mark the line.",
+    "exampleSpanish": "Muéstrame cómo marcar la línea.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Show me how to mark the line."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-013",
+    "english": "Show me how to check the level.",
+    "spanish": "Muéstrame cómo revisar el nivel.",
+    "example": "Show me how to check the level.",
+    "exampleSpanish": "Muéstrame cómo revisar el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Show me how to check the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-014",
+    "english": "Show me how to move the materials.",
+    "spanish": "Muéstrame cómo mover los materiales.",
+    "example": "Show me how to move the materials.",
+    "exampleSpanish": "Muéstrame cómo mover los materiales.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Show me how to move the materials."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-015",
+    "english": "Show me how to clear the walkway.",
+    "spanish": "Muéstrame cómo despejar el paso.",
+    "example": "Show me how to clear the walkway.",
+    "exampleSpanish": "Muéstrame cómo despejar el paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Show me how to clear the walkway."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-016",
+    "english": "I'm ready to measure the board.",
+    "spanish": "Estoy listo para medir la tabla.",
+    "example": "I'm ready to measure the board.",
+    "exampleSpanish": "Estoy listo para medir la tabla.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "I'm ready to measure the board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-017",
+    "english": "I'm ready to mark the line.",
+    "spanish": "Estoy listo para marcar la línea.",
+    "example": "I'm ready to mark the line.",
+    "exampleSpanish": "Estoy listo para marcar la línea.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "I'm ready to mark the line."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-018",
+    "english": "I'm ready to check the level.",
+    "spanish": "Estoy listo para revisar el nivel.",
+    "example": "I'm ready to check the level.",
+    "exampleSpanish": "Estoy listo para revisar el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "I'm ready to check the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-019",
+    "english": "I'm ready to move the materials.",
+    "spanish": "Estoy listo para mover los materiales.",
+    "example": "I'm ready to move the materials.",
+    "exampleSpanish": "Estoy listo para mover los materiales.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "I'm ready to move the materials."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-020",
+    "english": "I'm ready to clear the walkway.",
+    "spanish": "Estoy listo para despejar el paso.",
+    "example": "I'm ready to clear the walkway.",
+    "exampleSpanish": "Estoy listo para despejar el paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "I'm ready to clear the walkway."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-021",
+    "english": "Wait before you try to measure the board.",
+    "spanish": "Espera antes de intentar medir la tabla.",
+    "example": "Wait before you try to measure the board.",
+    "exampleSpanish": "Espera antes de intentar medir la tabla.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Wait before you try to measure the board."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-022",
+    "english": "Wait before you try to mark the line.",
+    "spanish": "Espera antes de intentar marcar la línea.",
+    "example": "Wait before you try to mark the line.",
+    "exampleSpanish": "Espera antes de intentar marcar la línea.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Wait before you try to mark the line."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-023",
+    "english": "Wait before you try to check the level.",
+    "spanish": "Espera antes de intentar revisar el nivel.",
+    "example": "Wait before you try to check the level.",
+    "exampleSpanish": "Espera antes de intentar revisar el nivel.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Wait before you try to check the level."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-024",
+    "english": "Wait before you try to move the materials.",
+    "spanish": "Espera antes de intentar mover los materiales.",
+    "example": "Wait before you try to move the materials.",
+    "exampleSpanish": "Espera antes de intentar mover los materiales.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Wait before you try to move the materials."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-06-025",
+    "english": "Wait before you try to clear the walkway.",
+    "spanish": "Espera antes de intentar despejar el paso.",
+    "example": "Wait before you try to clear the walkway.",
+    "exampleSpanish": "Espera antes de intentar despejar el paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 6,
+    "unitTitle": "Basic construction actions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "🛠️",
+    "tags": [
+      "basic-construction-actions"
+    ],
+    "acceptedAnswers": [
+      "Wait before you try to clear the walkway."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-001",
+    "english": "Please confirm the work plan.",
+    "spanish": "Por favor confirma el plan de trabajo.",
+    "example": "Please confirm the work plan.",
+    "exampleSpanish": "Por favor confirma el plan de trabajo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please confirm the work plan."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-002",
+    "english": "Please confirm the safety procedure.",
+    "spanish": "Por favor confirma el procedimiento de seguridad.",
+    "example": "Please confirm the safety procedure.",
+    "exampleSpanish": "Por favor confirma el procedimiento de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please confirm the safety procedure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-003",
+    "english": "Please confirm the deadline.",
+    "spanish": "Por favor confirma la fecha límite.",
+    "example": "Please confirm the deadline.",
+    "exampleSpanish": "Por favor confirma la fecha límite.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please confirm the deadline."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-004",
+    "english": "Please confirm the next step.",
+    "spanish": "Por favor confirma el siguiente paso.",
+    "example": "Please confirm the next step.",
+    "exampleSpanish": "Por favor confirma el siguiente paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please confirm the next step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-005",
+    "english": "Please confirm the inspection.",
+    "spanish": "Por favor confirma la inspección.",
+    "example": "Please confirm the inspection.",
+    "exampleSpanish": "Por favor confirma la inspección.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please confirm the inspection."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-006",
+    "english": "I don't understand the work plan.",
+    "spanish": "No entiendo el plan de trabajo.",
+    "example": "I don't understand the work plan.",
+    "exampleSpanish": "No entiendo el plan de trabajo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the work plan."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-007",
+    "english": "I don't understand the safety procedure.",
+    "spanish": "No entiendo el procedimiento de seguridad.",
+    "example": "I don't understand the safety procedure.",
+    "exampleSpanish": "No entiendo el procedimiento de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the safety procedure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-008",
+    "english": "I don't understand the deadline.",
+    "spanish": "No entiendo la fecha límite.",
+    "example": "I don't understand the deadline.",
+    "exampleSpanish": "No entiendo la fecha límite.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the deadline."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-009",
+    "english": "I don't understand the next step.",
+    "spanish": "No entiendo el siguiente paso.",
+    "example": "I don't understand the next step.",
+    "exampleSpanish": "No entiendo el siguiente paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the next step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-010",
+    "english": "I don't understand the inspection.",
+    "spanish": "No entiendo la inspección.",
+    "example": "I don't understand the inspection.",
+    "exampleSpanish": "No entiendo la inspección.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the inspection."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-011",
+    "english": "Can you explain the work plan?",
+    "spanish": "¿Puedes explicar el plan de trabajo?",
+    "example": "Can you explain the work plan?",
+    "exampleSpanish": "¿Puedes explicar el plan de trabajo?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the work plan?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-012",
+    "english": "Can you explain the safety procedure?",
+    "spanish": "¿Puedes explicar el procedimiento de seguridad?",
+    "example": "Can you explain the safety procedure?",
+    "exampleSpanish": "¿Puedes explicar el procedimiento de seguridad?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the safety procedure?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-013",
+    "english": "Can you explain the deadline?",
+    "spanish": "¿Puedes explicar la fecha límite?",
+    "example": "Can you explain the deadline?",
+    "exampleSpanish": "¿Puedes explicar la fecha límite?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the deadline?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-014",
+    "english": "Can you explain the next step?",
+    "spanish": "¿Puedes explicar el siguiente paso?",
+    "example": "Can you explain the next step?",
+    "exampleSpanish": "¿Puedes explicar el siguiente paso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the next step?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-015",
+    "english": "Can you explain the inspection?",
+    "spanish": "¿Puedes explicar la inspección?",
+    "example": "Can you explain the inspection?",
+    "exampleSpanish": "¿Puedes explicar la inspección?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the inspection?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-016",
+    "english": "Let's review the work plan.",
+    "spanish": "Revisemos el plan de trabajo.",
+    "example": "Let's review the work plan.",
+    "exampleSpanish": "Revisemos el plan de trabajo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let's review the work plan."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-017",
+    "english": "Let's review the safety procedure.",
+    "spanish": "Revisemos el procedimiento de seguridad.",
+    "example": "Let's review the safety procedure.",
+    "exampleSpanish": "Revisemos el procedimiento de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let's review the safety procedure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-018",
+    "english": "Let's review the deadline.",
+    "spanish": "Revisemos la fecha límite.",
+    "example": "Let's review the deadline.",
+    "exampleSpanish": "Revisemos la fecha límite.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let's review the deadline."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-019",
+    "english": "Let's review the next step.",
+    "spanish": "Revisemos el siguiente paso.",
+    "example": "Let's review the next step.",
+    "exampleSpanish": "Revisemos el siguiente paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let's review the next step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-020",
+    "english": "Let's review the inspection.",
+    "spanish": "Revisemos la inspección.",
+    "example": "Let's review the inspection.",
+    "exampleSpanish": "Revisemos la inspección.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "Let's review the inspection."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-021",
+    "english": "I have a question about the work plan.",
+    "spanish": "Tengo una pregunta sobre el plan de trabajo.",
+    "example": "I have a question about the work plan.",
+    "exampleSpanish": "Tengo una pregunta sobre el plan de trabajo.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the work plan."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-022",
+    "english": "I have a question about the safety procedure.",
+    "spanish": "Tengo una pregunta sobre el procedimiento de seguridad.",
+    "example": "I have a question about the safety procedure.",
+    "exampleSpanish": "Tengo una pregunta sobre el procedimiento de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the safety procedure."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-023",
+    "english": "I have a question about the deadline.",
+    "spanish": "Tengo una pregunta sobre la fecha límite.",
+    "example": "I have a question about the deadline.",
+    "exampleSpanish": "Tengo una pregunta sobre la fecha límite.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the deadline."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-024",
+    "english": "I have a question about the next step.",
+    "spanish": "Tengo una pregunta sobre el siguiente paso.",
+    "example": "I have a question about the next step.",
+    "exampleSpanish": "Tengo una pregunta sobre el siguiente paso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the next step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-07-025",
+    "english": "I have a question about the inspection.",
+    "spanish": "Tengo una pregunta sobre la inspección.",
+    "example": "I have a question about the inspection.",
+    "exampleSpanish": "Tengo una pregunta sobre la inspección.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 7,
+    "unitTitle": "Supervisor instructions",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📋",
+    "tags": [
+      "supervisor-instructions"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the inspection."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-001",
+    "english": "Meet me at the main gate.",
+    "spanish": "Nos vemos en la entrada principal.",
+    "example": "Meet me at the main gate.",
+    "exampleSpanish": "Nos vemos en la entrada principal.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Meet me at the main gate."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-002",
+    "english": "Meet me at the site office.",
+    "spanish": "Nos vemos en la oficina de obra.",
+    "example": "Meet me at the site office.",
+    "exampleSpanish": "Nos vemos en la oficina de obra.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Meet me at the site office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-003",
+    "english": "Meet me at the assembly point.",
+    "spanish": "Nos vemos en el punto de reunión.",
+    "example": "Meet me at the assembly point.",
+    "exampleSpanish": "Nos vemos en el punto de reunión.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Meet me at the assembly point."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-004",
+    "english": "Meet me at the loading area.",
+    "spanish": "Nos vemos en la zona de carga.",
+    "example": "Meet me at the loading area.",
+    "exampleSpanish": "Nos vemos en la zona de carga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Meet me at the loading area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-005",
+    "english": "Meet me at the break area.",
+    "spanish": "Nos vemos en la zona de descanso.",
+    "example": "Meet me at the break area.",
+    "exampleSpanish": "Nos vemos en la zona de descanso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Meet me at the break area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-006",
+    "english": "Wait at the main gate.",
+    "spanish": "Espera en la entrada principal.",
+    "example": "Wait at the main gate.",
+    "exampleSpanish": "Espera en la entrada principal.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Wait at the main gate."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-007",
+    "english": "Wait at the site office.",
+    "spanish": "Espera en la oficina de obra.",
+    "example": "Wait at the site office.",
+    "exampleSpanish": "Espera en la oficina de obra.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Wait at the site office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-008",
+    "english": "Wait at the assembly point.",
+    "spanish": "Espera en el punto de reunión.",
+    "example": "Wait at the assembly point.",
+    "exampleSpanish": "Espera en el punto de reunión.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Wait at the assembly point."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-009",
+    "english": "Wait at the loading area.",
+    "spanish": "Espera en la zona de carga.",
+    "example": "Wait at the loading area.",
+    "exampleSpanish": "Espera en la zona de carga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Wait at the loading area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-010",
+    "english": "Wait at the break area.",
+    "spanish": "Espera en la zona de descanso.",
+    "example": "Wait at the break area.",
+    "exampleSpanish": "Espera en la zona de descanso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Wait at the break area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-011",
+    "english": "Where is the main gate?",
+    "spanish": "¿Dónde está la entrada principal?",
+    "example": "Where is the main gate?",
+    "exampleSpanish": "¿Dónde está la entrada principal?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Where is the main gate?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-012",
+    "english": "Where is the site office?",
+    "spanish": "¿Dónde está la oficina de obra?",
+    "example": "Where is the site office?",
+    "exampleSpanish": "¿Dónde está la oficina de obra?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Where is the site office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-013",
+    "english": "Where is the assembly point?",
+    "spanish": "¿Dónde está el punto de reunión?",
+    "example": "Where is the assembly point?",
+    "exampleSpanish": "¿Dónde está el punto de reunión?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Where is the assembly point?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-014",
+    "english": "Where is the loading area?",
+    "spanish": "¿Dónde está la zona de carga?",
+    "example": "Where is the loading area?",
+    "exampleSpanish": "¿Dónde está la zona de carga?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Where is the loading area?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-015",
+    "english": "Where is the break area?",
+    "spanish": "¿Dónde está la zona de descanso?",
+    "example": "Where is the break area?",
+    "exampleSpanish": "¿Dónde está la zona de descanso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Where is the break area?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-016",
+    "english": "I'm heading to the main gate.",
+    "spanish": "Voy hacia la entrada principal.",
+    "example": "I'm heading to the main gate.",
+    "exampleSpanish": "Voy hacia la entrada principal.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "I'm heading to the main gate."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-017",
+    "english": "I'm heading to the site office.",
+    "spanish": "Voy hacia la oficina de obra.",
+    "example": "I'm heading to the site office.",
+    "exampleSpanish": "Voy hacia la oficina de obra.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "I'm heading to the site office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-018",
+    "english": "I'm heading to the assembly point.",
+    "spanish": "Voy hacia el punto de reunión.",
+    "example": "I'm heading to the assembly point.",
+    "exampleSpanish": "Voy hacia el punto de reunión.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "I'm heading to the assembly point."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-019",
+    "english": "I'm heading to the loading area.",
+    "spanish": "Voy hacia la zona de carga.",
+    "example": "I'm heading to the loading area.",
+    "exampleSpanish": "Voy hacia la zona de carga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "I'm heading to the loading area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-020",
+    "english": "I'm heading to the break area.",
+    "spanish": "Voy hacia la zona de descanso.",
+    "example": "I'm heading to the break area.",
+    "exampleSpanish": "Voy hacia la zona de descanso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "I'm heading to the break area."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-021",
+    "english": "Keep the path to the main gate clear.",
+    "spanish": "Mantén despejado el camino hacia la entrada principal.",
+    "example": "Keep the path to the main gate clear.",
+    "exampleSpanish": "Mantén despejado el camino hacia la entrada principal.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Keep the path to the main gate clear."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-022",
+    "english": "Keep the path to the site office clear.",
+    "spanish": "Mantén despejado el camino hacia la oficina de obra.",
+    "example": "Keep the path to the site office clear.",
+    "exampleSpanish": "Mantén despejado el camino hacia la oficina de obra.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Keep the path to the site office clear."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-023",
+    "english": "Keep the path to the assembly point clear.",
+    "spanish": "Mantén despejado el camino hacia el punto de reunión.",
+    "example": "Keep the path to the assembly point clear.",
+    "exampleSpanish": "Mantén despejado el camino hacia el punto de reunión.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Keep the path to the assembly point clear."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-024",
+    "english": "Keep the path to the loading area clear.",
+    "spanish": "Mantén despejado el camino hacia la zona de carga.",
+    "example": "Keep the path to the loading area clear.",
+    "exampleSpanish": "Mantén despejado el camino hacia la zona de carga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Keep the path to the loading area clear."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-08-025",
+    "english": "Keep the path to the break area clear.",
+    "spanish": "Mantén despejado el camino hacia la zona de descanso.",
+    "example": "Keep the path to the break area clear.",
+    "exampleSpanish": "Mantén despejado el camino hacia la zona de descanso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 8,
+    "unitTitle": "Job site communication",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🚧",
+    "tags": [
+      "job-site-communication"
+    ],
+    "acceptedAnswers": [
+      "Keep the path to the break area clear."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-001",
+    "english": "Check the wall location on the drawing.",
+    "spanish": "Revisa la ubicación del muro en el plano.",
+    "example": "Check the wall location on the drawing.",
+    "exampleSpanish": "Revisa la ubicación del muro en el plano.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Check the wall location on the drawing."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-002",
+    "english": "Check the dimensions on the drawing.",
+    "spanish": "Revisa las dimensiones en el plano.",
+    "example": "Check the dimensions on the drawing.",
+    "exampleSpanish": "Revisa las dimensiones en el plano.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Check the dimensions on the drawing."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-003",
+    "english": "Check the door opening on the drawing.",
+    "spanish": "Revisa el vano de la puerta en el plano.",
+    "example": "Check the door opening on the drawing.",
+    "exampleSpanish": "Revisa el vano de la puerta en el plano.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Check the door opening on the drawing."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-004",
+    "english": "Check the floor height on the drawing.",
+    "spanish": "Revisa la altura del piso en el plano.",
+    "example": "Check the floor height on the drawing.",
+    "exampleSpanish": "Revisa la altura del piso en el plano.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Check the floor height on the drawing."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-005",
+    "english": "Check the material specification on the drawing.",
+    "spanish": "Revisa la especificación del material en el plano.",
+    "example": "Check the material specification on the drawing.",
+    "exampleSpanish": "Revisa la especificación del material en el plano.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Check the material specification on the drawing."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-006",
+    "english": "Can you confirm the wall location?",
+    "spanish": "¿Puedes confirmar la ubicación del muro?",
+    "example": "Can you confirm the wall location?",
+    "exampleSpanish": "¿Puedes confirmar la ubicación del muro?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Can you confirm the wall location?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-007",
+    "english": "Can you confirm the dimensions?",
+    "spanish": "¿Puedes confirmar las dimensiones?",
+    "example": "Can you confirm the dimensions?",
+    "exampleSpanish": "¿Puedes confirmar las dimensiones?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Can you confirm the dimensions?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-008",
+    "english": "Can you confirm the door opening?",
+    "spanish": "¿Puedes confirmar el vano de la puerta?",
+    "example": "Can you confirm the door opening?",
+    "exampleSpanish": "¿Puedes confirmar el vano de la puerta?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Can you confirm the door opening?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-009",
+    "english": "Can you confirm the floor height?",
+    "spanish": "¿Puedes confirmar la altura del piso?",
+    "example": "Can you confirm the floor height?",
+    "exampleSpanish": "¿Puedes confirmar la altura del piso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Can you confirm the floor height?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-010",
+    "english": "Can you confirm the material specification?",
+    "spanish": "¿Puedes confirmar la especificación del material?",
+    "example": "Can you confirm the material specification?",
+    "exampleSpanish": "¿Puedes confirmar la especificación del material?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Can you confirm the material specification?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-011",
+    "english": "The supervisor needs to approve the wall location.",
+    "spanish": "El supervisor debe aprobar la ubicación del muro.",
+    "example": "The supervisor needs to approve the wall location.",
+    "exampleSpanish": "El supervisor debe aprobar la ubicación del muro.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "The supervisor needs to approve the wall location."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-012",
+    "english": "The supervisor needs to approve the dimensions.",
+    "spanish": "El supervisor debe aprobar las dimensiones.",
+    "example": "The supervisor needs to approve the dimensions.",
+    "exampleSpanish": "El supervisor debe aprobar las dimensiones.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "The supervisor needs to approve the dimensions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-013",
+    "english": "The supervisor needs to approve the door opening.",
+    "spanish": "El supervisor debe aprobar el vano de la puerta.",
+    "example": "The supervisor needs to approve the door opening.",
+    "exampleSpanish": "El supervisor debe aprobar el vano de la puerta.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "The supervisor needs to approve the door opening."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-014",
+    "english": "The supervisor needs to approve the floor height.",
+    "spanish": "El supervisor debe aprobar la altura del piso.",
+    "example": "The supervisor needs to approve the floor height.",
+    "exampleSpanish": "El supervisor debe aprobar la altura del piso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "The supervisor needs to approve the floor height."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-015",
+    "english": "The supervisor needs to approve the material specification.",
+    "spanish": "El supervisor debe aprobar la especificación del material.",
+    "example": "The supervisor needs to approve the material specification.",
+    "exampleSpanish": "El supervisor debe aprobar la especificación del material.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "The supervisor needs to approve the material specification."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-016",
+    "english": "We need to verify the wall location.",
+    "spanish": "Necesitamos verificar la ubicación del muro.",
+    "example": "We need to verify the wall location.",
+    "exampleSpanish": "Necesitamos verificar la ubicación del muro.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "We need to verify the wall location."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-017",
+    "english": "We need to verify the dimensions.",
+    "spanish": "Necesitamos verificar las dimensiones.",
+    "example": "We need to verify the dimensions.",
+    "exampleSpanish": "Necesitamos verificar las dimensiones.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "We need to verify the dimensions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-018",
+    "english": "We need to verify the door opening.",
+    "spanish": "Necesitamos verificar el vano de la puerta.",
+    "example": "We need to verify the door opening.",
+    "exampleSpanish": "Necesitamos verificar el vano de la puerta.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "We need to verify the door opening."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-019",
+    "english": "We need to verify the floor height.",
+    "spanish": "Necesitamos verificar la altura del piso.",
+    "example": "We need to verify the floor height.",
+    "exampleSpanish": "Necesitamos verificar la altura del piso.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "We need to verify the floor height."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-020",
+    "english": "We need to verify the material specification.",
+    "spanish": "Necesitamos verificar la especificación del material.",
+    "example": "We need to verify the material specification.",
+    "exampleSpanish": "Necesitamos verificar la especificación del material.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "We need to verify the material specification."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-021",
+    "english": "Is the wall location correct?",
+    "spanish": "¿Es correcto lo siguiente: la ubicación del muro?",
+    "example": "Is the wall location correct?",
+    "exampleSpanish": "¿Es correcto lo siguiente: la ubicación del muro?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Is the wall location correct?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-022",
+    "english": "Is the dimensions correct?",
+    "spanish": "¿Es correcto lo siguiente: las dimensiones?",
+    "example": "Is the dimensions correct?",
+    "exampleSpanish": "¿Es correcto lo siguiente: las dimensiones?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Is the dimensions correct?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-023",
+    "english": "Is the door opening correct?",
+    "spanish": "¿Es correcto lo siguiente: el vano de la puerta?",
+    "example": "Is the door opening correct?",
+    "exampleSpanish": "¿Es correcto lo siguiente: el vano de la puerta?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Is the door opening correct?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-024",
+    "english": "Is the floor height correct?",
+    "spanish": "¿Es correcto lo siguiente: la altura del piso?",
+    "example": "Is the floor height correct?",
+    "exampleSpanish": "¿Es correcto lo siguiente: la altura del piso?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Is the floor height correct?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-09-025",
+    "english": "Is the material specification correct?",
+    "spanish": "¿Es correcto lo siguiente: la especificación del material?",
+    "example": "Is the material specification correct?",
+    "exampleSpanish": "¿Es correcto lo siguiente: la especificación del material?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 9,
+    "unitTitle": "Plans and specifications",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📐",
+    "tags": [
+      "plans-and-specifications"
+    ],
+    "acceptedAnswers": [
+      "Is the material specification correct?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-001",
+    "english": "I found a leak.",
+    "spanish": "Encontré una fuga.",
+    "example": "I found a leak.",
+    "exampleSpanish": "Encontré una fuga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "I found a leak."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-002",
+    "english": "I found a damaged tool.",
+    "spanish": "Encontré una herramienta dañada.",
+    "example": "I found a damaged tool.",
+    "exampleSpanish": "Encontré una herramienta dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "I found a damaged tool."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-003",
+    "english": "I found a missing part.",
+    "spanish": "Encontré una pieza faltante.",
+    "example": "I found a missing part.",
+    "exampleSpanish": "Encontré una pieza faltante.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "I found a missing part."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-004",
+    "english": "I found a safety hazard.",
+    "spanish": "Encontré un riesgo de seguridad.",
+    "example": "I found a safety hazard.",
+    "exampleSpanish": "Encontré un riesgo de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "I found a safety hazard."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-005",
+    "english": "I found a measurement error.",
+    "spanish": "Encontré un error de medición.",
+    "example": "I found a measurement error.",
+    "exampleSpanish": "Encontré un error de medición.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "I found a measurement error."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-006",
+    "english": "We need to report a leak.",
+    "spanish": "Necesitamos reportar una fuga.",
+    "example": "We need to report a leak.",
+    "exampleSpanish": "Necesitamos reportar una fuga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "We need to report a leak."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-007",
+    "english": "We need to report a damaged tool.",
+    "spanish": "Necesitamos reportar una herramienta dañada.",
+    "example": "We need to report a damaged tool.",
+    "exampleSpanish": "Necesitamos reportar una herramienta dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "We need to report a damaged tool."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-008",
+    "english": "We need to report a missing part.",
+    "spanish": "Necesitamos reportar una pieza faltante.",
+    "example": "We need to report a missing part.",
+    "exampleSpanish": "Necesitamos reportar una pieza faltante.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "We need to report a missing part."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-009",
+    "english": "We need to report a safety hazard.",
+    "spanish": "Necesitamos reportar un riesgo de seguridad.",
+    "example": "We need to report a safety hazard.",
+    "exampleSpanish": "Necesitamos reportar un riesgo de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "We need to report a safety hazard."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-010",
+    "english": "We need to report a measurement error.",
+    "spanish": "Necesitamos reportar un error de medición.",
+    "example": "We need to report a measurement error.",
+    "exampleSpanish": "Necesitamos reportar un error de medición.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "We need to report a measurement error."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-011",
+    "english": "The supervisor knows about a leak.",
+    "spanish": "El supervisor sabe de una fuga.",
+    "example": "The supervisor knows about a leak.",
+    "exampleSpanish": "El supervisor sabe de una fuga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "The supervisor knows about a leak."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-012",
+    "english": "The supervisor knows about a damaged tool.",
+    "spanish": "El supervisor sabe de una herramienta dañada.",
+    "example": "The supervisor knows about a damaged tool.",
+    "exampleSpanish": "El supervisor sabe de una herramienta dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "The supervisor knows about a damaged tool."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-013",
+    "english": "The supervisor knows about a missing part.",
+    "spanish": "El supervisor sabe de una pieza faltante.",
+    "example": "The supervisor knows about a missing part.",
+    "exampleSpanish": "El supervisor sabe de una pieza faltante.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "The supervisor knows about a missing part."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-014",
+    "english": "The supervisor knows about a safety hazard.",
+    "spanish": "El supervisor sabe de un riesgo de seguridad.",
+    "example": "The supervisor knows about a safety hazard.",
+    "exampleSpanish": "El supervisor sabe de un riesgo de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "The supervisor knows about a safety hazard."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-015",
+    "english": "The supervisor knows about a measurement error.",
+    "spanish": "El supervisor sabe de un error de medición.",
+    "example": "The supervisor knows about a measurement error.",
+    "exampleSpanish": "El supervisor sabe de un error de medición.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "The supervisor knows about a measurement error."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "construction-10-016",
+    "english": "Work has stopped because of a leak.",
+    "spanish": "El trabajo se detuvo por una fuga.",
+    "example": "Work has stopped because of a leak.",
+    "exampleSpanish": "El trabajo se detuvo por una fuga.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Work has stopped because of a leak."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-017",
+    "english": "Work has stopped because of a damaged tool.",
+    "spanish": "El trabajo se detuvo por una herramienta dañada.",
+    "example": "Work has stopped because of a damaged tool.",
+    "exampleSpanish": "El trabajo se detuvo por una herramienta dañada.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Work has stopped because of a damaged tool."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-018",
+    "english": "Work has stopped because of a missing part.",
+    "spanish": "El trabajo se detuvo por una pieza faltante.",
+    "example": "Work has stopped because of a missing part.",
+    "exampleSpanish": "El trabajo se detuvo por una pieza faltante.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Work has stopped because of a missing part."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-019",
+    "english": "Work has stopped because of a safety hazard.",
+    "spanish": "El trabajo se detuvo por un riesgo de seguridad.",
+    "example": "Work has stopped because of a safety hazard.",
+    "exampleSpanish": "El trabajo se detuvo por un riesgo de seguridad.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Work has stopped because of a safety hazard."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-020",
+    "english": "Work has stopped because of a measurement error.",
+    "spanish": "El trabajo se detuvo por un error de medición.",
+    "example": "Work has stopped because of a measurement error.",
+    "exampleSpanish": "El trabajo se detuvo por un error de medición.",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Work has stopped because of a measurement error."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "construction-10-021",
+    "english": "Can you document a leak?",
+    "spanish": "¿Puedes documentar una fuga?",
+    "example": "Can you document a leak?",
+    "exampleSpanish": "¿Puedes documentar una fuga?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Can you document a leak?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-022",
+    "english": "Can you document a damaged tool?",
+    "spanish": "¿Puedes documentar una herramienta dañada?",
+    "example": "Can you document a damaged tool?",
+    "exampleSpanish": "¿Puedes documentar una herramienta dañada?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Can you document a damaged tool?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-023",
+    "english": "Can you document a missing part?",
+    "spanish": "¿Puedes documentar una pieza faltante?",
+    "example": "Can you document a missing part?",
+    "exampleSpanish": "¿Puedes documentar una pieza faltante?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Can you document a missing part?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-024",
+    "english": "Can you document a safety hazard?",
+    "spanish": "¿Puedes documentar un riesgo de seguridad?",
+    "example": "Can you document a safety hazard?",
+    "exampleSpanish": "¿Puedes documentar un riesgo de seguridad?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Can you document a safety hazard?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "construction-10-025",
+    "english": "Can you document a measurement error?",
+    "spanish": "¿Puedes documentar un error de medición?",
+    "example": "Can you document a measurement error?",
+    "exampleSpanish": "¿Puedes documentar un error de medición?",
+    "exampleContext": "At the job site",
+    "exampleContextSpanish": "En la obra",
+    "track": "construction",
+    "unit": 10,
+    "unitTitle": "Reporting problems and progress",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📣",
+    "tags": [
+      "reporting-problems-and-progress"
+    ],
+    "acceptedAnswers": [
+      "Can you document a measurement error?"
+    ],
+    "pronunciationFocus": null
+  }
+]
