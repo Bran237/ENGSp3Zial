@@ -1,0 +1,7 @@
+
+> test
+> node tests.mjs
+
+PASS: 1200 unique items, 48 units, all scheduler intervals, lapse, hint, answer matching
+PASS: date, minutes, hours, streak, learned count, accuracy and presence
+PASS: JavaScript syntax checks

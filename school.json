@@ -1,0 +1,6602 @@
+[
+  {
+    "id": "school-01-001",
+    "english": "Where is the main office?",
+    "spanish": "¿Dónde está la oficina principal?",
+    "example": "Where is the main office?",
+    "exampleSpanish": "¿Dónde está la oficina principal?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Where is the main office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-002",
+    "english": "Where is the cafeteria?",
+    "spanish": "¿Dónde está la cafetería?",
+    "example": "Where is the cafeteria?",
+    "exampleSpanish": "¿Dónde está la cafetería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Where is the cafeteria?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-003",
+    "english": "Where is the gym?",
+    "spanish": "¿Dónde está el gimnasio?",
+    "example": "Where is the gym?",
+    "exampleSpanish": "¿Dónde está el gimnasio?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Where is the gym?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-004",
+    "english": "Where is the counselor's office?",
+    "spanish": "¿Dónde está la oficina del consejero?",
+    "example": "Where is the counselor's office?",
+    "exampleSpanish": "¿Dónde está la oficina del consejero?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Where is the counselor's office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-005",
+    "english": "Where is the nurse's office?",
+    "spanish": "¿Dónde está la enfermería?",
+    "example": "Where is the nurse's office?",
+    "exampleSpanish": "¿Dónde está la enfermería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Where is the nurse's office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-006",
+    "english": "I need to go to the main office.",
+    "spanish": "Necesito ir a la oficina principal.",
+    "example": "I need to go to the main office.",
+    "exampleSpanish": "Necesito ir a la oficina principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I need to go to the main office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-007",
+    "english": "I need to go to the cafeteria.",
+    "spanish": "Necesito ir a la cafetería.",
+    "example": "I need to go to the cafeteria.",
+    "exampleSpanish": "Necesito ir a la cafetería.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I need to go to the cafeteria."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-008",
+    "english": "I need to go to the gym.",
+    "spanish": "Necesito ir a el gimnasio.",
+    "example": "I need to go to the gym.",
+    "exampleSpanish": "Necesito ir a el gimnasio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I need to go to the gym."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-009",
+    "english": "I need to go to the counselor's office.",
+    "spanish": "Necesito ir a la oficina del consejero.",
+    "example": "I need to go to the counselor's office.",
+    "exampleSpanish": "Necesito ir a la oficina del consejero.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I need to go to the counselor's office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-010",
+    "english": "I need to go to the nurse's office.",
+    "spanish": "Necesito ir a la enfermería.",
+    "example": "I need to go to the nurse's office.",
+    "exampleSpanish": "Necesito ir a la enfermería.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I need to go to the nurse's office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-011",
+    "english": "Can you take me to the main office?",
+    "spanish": "¿Puedes llevarme a la oficina principal?",
+    "example": "Can you take me to the main office?",
+    "exampleSpanish": "¿Puedes llevarme a la oficina principal?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Can you take me to the main office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-012",
+    "english": "Can you take me to the cafeteria?",
+    "spanish": "¿Puedes llevarme a la cafetería?",
+    "example": "Can you take me to the cafeteria?",
+    "exampleSpanish": "¿Puedes llevarme a la cafetería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Can you take me to the cafeteria?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-013",
+    "english": "Can you take me to the gym?",
+    "spanish": "¿Puedes llevarme a el gimnasio?",
+    "example": "Can you take me to the gym?",
+    "exampleSpanish": "¿Puedes llevarme a el gimnasio?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Can you take me to the gym?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-014",
+    "english": "Can you take me to the counselor's office?",
+    "spanish": "¿Puedes llevarme a la oficina del consejero?",
+    "example": "Can you take me to the counselor's office?",
+    "exampleSpanish": "¿Puedes llevarme a la oficina del consejero?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Can you take me to the counselor's office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-015",
+    "english": "Can you take me to the nurse's office?",
+    "spanish": "¿Puedes llevarme a la enfermería?",
+    "example": "Can you take me to the nurse's office?",
+    "exampleSpanish": "¿Puedes llevarme a la enfermería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Can you take me to the nurse's office?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-016",
+    "english": "Is the main office open?",
+    "spanish": "¿Está abierto este lugar: la oficina principal?",
+    "example": "Is the main office open?",
+    "exampleSpanish": "¿Está abierto este lugar: la oficina principal?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Is the main office open?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-017",
+    "english": "Is the cafeteria open?",
+    "spanish": "¿Está abierto este lugar: la cafetería?",
+    "example": "Is the cafeteria open?",
+    "exampleSpanish": "¿Está abierto este lugar: la cafetería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Is the cafeteria open?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-018",
+    "english": "Is the gym open?",
+    "spanish": "¿Está abierto este lugar: el gimnasio?",
+    "example": "Is the gym open?",
+    "exampleSpanish": "¿Está abierto este lugar: el gimnasio?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Is the gym open?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-019",
+    "english": "Is the counselor's office open?",
+    "spanish": "¿Está abierto este lugar: la oficina del consejero?",
+    "example": "Is the counselor's office open?",
+    "exampleSpanish": "¿Está abierto este lugar: la oficina del consejero?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Is the counselor's office open?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-020",
+    "english": "Is the nurse's office open?",
+    "spanish": "¿Está abierto este lugar: la enfermería?",
+    "example": "Is the nurse's office open?",
+    "exampleSpanish": "¿Está abierto este lugar: la enfermería?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "Is the nurse's office open?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-021",
+    "english": "I'm looking for the main office.",
+    "spanish": "Estoy buscando la oficina principal.",
+    "example": "I'm looking for the main office.",
+    "exampleSpanish": "Estoy buscando la oficina principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I'm looking for the main office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-022",
+    "english": "I'm looking for the cafeteria.",
+    "spanish": "Estoy buscando la cafetería.",
+    "example": "I'm looking for the cafeteria.",
+    "exampleSpanish": "Estoy buscando la cafetería.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I'm looking for the cafeteria."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-023",
+    "english": "I'm looking for the gym.",
+    "spanish": "Estoy buscando el gimnasio.",
+    "example": "I'm looking for the gym.",
+    "exampleSpanish": "Estoy buscando el gimnasio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I'm looking for the gym."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-024",
+    "english": "I'm looking for the counselor's office.",
+    "spanish": "Estoy buscando la oficina del consejero.",
+    "example": "I'm looking for the counselor's office.",
+    "exampleSpanish": "Estoy buscando la oficina del consejero.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I'm looking for the counselor's office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-01-025",
+    "english": "I'm looking for the nurse's office.",
+    "spanish": "Estoy buscando la enfermería.",
+    "example": "I'm looking for the nurse's office.",
+    "exampleSpanish": "Estoy buscando la enfermería.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 1,
+    "unitTitle": "School orientation",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🏫",
+    "tags": [
+      "school-orientation"
+    ],
+    "acceptedAnswers": [
+      "I'm looking for the nurse's office."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-02-001",
+    "english": "Raise your hand.",
+    "spanish": "Levanta la mano.",
+    "example": "Raise your hand.",
+    "exampleSpanish": "Levanta la mano.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Raise your hand."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-002",
+    "english": "Work in pairs.",
+    "spanish": "Trabajen en parejas.",
+    "example": "Work in pairs.",
+    "exampleSpanish": "Trabajen en parejas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Work in pairs."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-02-003",
+    "english": "Turn to page ten.",
+    "spanish": "Abre el libro en la página diez.",
+    "example": "Turn to page ten.",
+    "exampleSpanish": "Abre el libro en la página diez.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Turn to page ten."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-004",
+    "english": "Take notes.",
+    "spanish": "Toma apuntes.",
+    "example": "Take notes.",
+    "exampleSpanish": "Toma apuntes.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Take notes."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-005",
+    "english": "Read the directions.",
+    "spanish": "Lee las instrucciones.",
+    "example": "Read the directions.",
+    "exampleSpanish": "Lee las instrucciones.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Read the directions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-02-006",
+    "english": "Close your notebook.",
+    "spanish": "Cierra tu cuaderno.",
+    "example": "Close your notebook.",
+    "exampleSpanish": "Cierra tu cuaderno.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Close your notebook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-007",
+    "english": "Close your textbook.",
+    "spanish": "Cierra tu libro de texto.",
+    "example": "Close your textbook.",
+    "exampleSpanish": "Cierra tu libro de texto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Close your textbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-008",
+    "english": "Close your folder.",
+    "spanish": "Cierra tu carpeta.",
+    "example": "Close your folder.",
+    "exampleSpanish": "Cierra tu carpeta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Close your folder."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-009",
+    "english": "Close your workbook.",
+    "spanish": "Cierra tu libro de ejercicios.",
+    "example": "Close your workbook.",
+    "exampleSpanish": "Cierra tu libro de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Close your workbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-010",
+    "english": "Close your laptop.",
+    "spanish": "Cierra tu computadora portátil.",
+    "example": "Close your laptop.",
+    "exampleSpanish": "Cierra tu computadora portátil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Close your laptop."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-011",
+    "english": "Look at your notebook.",
+    "spanish": "Mira tu cuaderno.",
+    "example": "Look at your notebook.",
+    "exampleSpanish": "Mira tu cuaderno.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Look at your notebook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-012",
+    "english": "Look at your textbook.",
+    "spanish": "Mira tu libro de texto.",
+    "example": "Look at your textbook.",
+    "exampleSpanish": "Mira tu libro de texto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Look at your textbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-013",
+    "english": "Look at your folder.",
+    "spanish": "Mira tu carpeta.",
+    "example": "Look at your folder.",
+    "exampleSpanish": "Mira tu carpeta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Look at your folder."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-014",
+    "english": "Look at your workbook.",
+    "spanish": "Mira tu libro de ejercicios.",
+    "example": "Look at your workbook.",
+    "exampleSpanish": "Mira tu libro de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Look at your workbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-015",
+    "english": "Look at your laptop.",
+    "spanish": "Mira tu computadora portátil.",
+    "example": "Look at your laptop.",
+    "exampleSpanish": "Mira tu computadora portátil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Look at your laptop."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-016",
+    "english": "Please bring your notebook.",
+    "spanish": "Por favor trae tu cuaderno.",
+    "example": "Please bring your notebook.",
+    "exampleSpanish": "Por favor trae tu cuaderno.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please bring your notebook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-017",
+    "english": "Please bring your textbook.",
+    "spanish": "Por favor trae tu libro de texto.",
+    "example": "Please bring your textbook.",
+    "exampleSpanish": "Por favor trae tu libro de texto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please bring your textbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-018",
+    "english": "Please bring your folder.",
+    "spanish": "Por favor trae tu carpeta.",
+    "example": "Please bring your folder.",
+    "exampleSpanish": "Por favor trae tu carpeta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please bring your folder."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-019",
+    "english": "Please bring your workbook.",
+    "spanish": "Por favor trae tu libro de ejercicios.",
+    "example": "Please bring your workbook.",
+    "exampleSpanish": "Por favor trae tu libro de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please bring your workbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-020",
+    "english": "Please bring your laptop.",
+    "spanish": "Por favor trae tu computadora portátil.",
+    "example": "Please bring your laptop.",
+    "exampleSpanish": "Por favor trae tu computadora portátil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Please bring your laptop."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-021",
+    "english": "Put away your notebook.",
+    "spanish": "Guarda tu cuaderno.",
+    "example": "Put away your notebook.",
+    "exampleSpanish": "Guarda tu cuaderno.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Put away your notebook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-022",
+    "english": "Put away your textbook.",
+    "spanish": "Guarda tu libro de texto.",
+    "example": "Put away your textbook.",
+    "exampleSpanish": "Guarda tu libro de texto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Put away your textbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-023",
+    "english": "Put away your folder.",
+    "spanish": "Guarda tu carpeta.",
+    "example": "Put away your folder.",
+    "exampleSpanish": "Guarda tu carpeta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Put away your folder."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-024",
+    "english": "Put away your workbook.",
+    "spanish": "Guarda tu libro de ejercicios.",
+    "example": "Put away your workbook.",
+    "exampleSpanish": "Guarda tu libro de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Put away your workbook."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-02-025",
+    "english": "Put away your laptop.",
+    "spanish": "Guarda tu computadora portátil.",
+    "example": "Put away your laptop.",
+    "exampleSpanish": "Guarda tu computadora portátil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 2,
+    "unitTitle": "Classroom instructions",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📖",
+    "tags": [
+      "classroom-instructions"
+    ],
+    "acceptedAnswers": [
+      "Put away your laptop."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-001",
+    "english": "I have math class today.",
+    "spanish": "Hoy tengo la clase de matemáticas.",
+    "example": "I have math class today.",
+    "exampleSpanish": "Hoy tengo la clase de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I have math class today."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-002",
+    "english": "I have English class today.",
+    "spanish": "Hoy tengo la clase de inglés.",
+    "example": "I have English class today.",
+    "exampleSpanish": "Hoy tengo la clase de inglés.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I have English class today."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-003",
+    "english": "I have biology class today.",
+    "spanish": "Hoy tengo la clase de biología.",
+    "example": "I have biology class today.",
+    "exampleSpanish": "Hoy tengo la clase de biología.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I have biology class today."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-004",
+    "english": "I have history class today.",
+    "spanish": "Hoy tengo la clase de historia.",
+    "example": "I have history class today.",
+    "exampleSpanish": "Hoy tengo la clase de historia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I have history class today."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-005",
+    "english": "I have physical education today.",
+    "spanish": "Hoy tengo educación física.",
+    "example": "I have physical education today.",
+    "exampleSpanish": "Hoy tengo educación física.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I have physical education today."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-006",
+    "english": "When is math class?",
+    "spanish": "¿Cuándo es la clase de matemáticas?",
+    "example": "When is math class?",
+    "exampleSpanish": "¿Cuándo es la clase de matemáticas?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "When is math class?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-007",
+    "english": "When is English class?",
+    "spanish": "¿Cuándo es la clase de inglés?",
+    "example": "When is English class?",
+    "exampleSpanish": "¿Cuándo es la clase de inglés?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "When is English class?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-008",
+    "english": "When is biology class?",
+    "spanish": "¿Cuándo es la clase de biología?",
+    "example": "When is biology class?",
+    "exampleSpanish": "¿Cuándo es la clase de biología?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "When is biology class?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-009",
+    "english": "When is history class?",
+    "spanish": "¿Cuándo es la clase de historia?",
+    "example": "When is history class?",
+    "exampleSpanish": "¿Cuándo es la clase de historia?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "When is history class?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-010",
+    "english": "When is physical education?",
+    "spanish": "¿Cuándo es educación física?",
+    "example": "When is physical education?",
+    "exampleSpanish": "¿Cuándo es educación física?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "When is physical education?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-011",
+    "english": "I'm late for math class.",
+    "spanish": "Voy tarde a la clase de matemáticas.",
+    "example": "I'm late for math class.",
+    "exampleSpanish": "Voy tarde a la clase de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I'm late for math class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-012",
+    "english": "I'm late for English class.",
+    "spanish": "Voy tarde a la clase de inglés.",
+    "example": "I'm late for English class.",
+    "exampleSpanish": "Voy tarde a la clase de inglés.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I'm late for English class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-013",
+    "english": "I'm late for biology class.",
+    "spanish": "Voy tarde a la clase de biología.",
+    "example": "I'm late for biology class.",
+    "exampleSpanish": "Voy tarde a la clase de biología.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I'm late for biology class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-014",
+    "english": "I'm late for history class.",
+    "spanish": "Voy tarde a la clase de historia.",
+    "example": "I'm late for history class.",
+    "exampleSpanish": "Voy tarde a la clase de historia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I'm late for history class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-015",
+    "english": "I'm late for physical education.",
+    "spanish": "Voy tarde a educación física.",
+    "example": "I'm late for physical education.",
+    "exampleSpanish": "Voy tarde a educación física.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I'm late for physical education."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-016",
+    "english": "I need help with math class.",
+    "spanish": "Necesito ayuda con la clase de matemáticas.",
+    "example": "I need help with math class.",
+    "exampleSpanish": "Necesito ayuda con la clase de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I need help with math class."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-03-017",
+    "english": "I need help with English class.",
+    "spanish": "Necesito ayuda con la clase de inglés.",
+    "example": "I need help with English class.",
+    "exampleSpanish": "Necesito ayuda con la clase de inglés.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I need help with English class."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-03-018",
+    "english": "I need help with biology class.",
+    "spanish": "Necesito ayuda con la clase de biología.",
+    "example": "I need help with biology class.",
+    "exampleSpanish": "Necesito ayuda con la clase de biología.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I need help with biology class."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-03-019",
+    "english": "I need help with history class.",
+    "spanish": "Necesito ayuda con la clase de historia.",
+    "example": "I need help with history class.",
+    "exampleSpanish": "Necesito ayuda con la clase de historia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I need help with history class."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-03-020",
+    "english": "I need help with physical education.",
+    "spanish": "Necesito ayuda con educación física.",
+    "example": "I need help with physical education.",
+    "exampleSpanish": "Necesito ayuda con educación física.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I need help with physical education."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-03-021",
+    "english": "I enjoy math class.",
+    "spanish": "Me gusta la clase de matemáticas.",
+    "example": "I enjoy math class.",
+    "exampleSpanish": "Me gusta la clase de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I enjoy math class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-022",
+    "english": "I enjoy English class.",
+    "spanish": "Me gusta la clase de inglés.",
+    "example": "I enjoy English class.",
+    "exampleSpanish": "Me gusta la clase de inglés.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I enjoy English class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-023",
+    "english": "I enjoy biology class.",
+    "spanish": "Me gusta la clase de biología.",
+    "example": "I enjoy biology class.",
+    "exampleSpanish": "Me gusta la clase de biología.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I enjoy biology class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-024",
+    "english": "I enjoy history class.",
+    "spanish": "Me gusta la clase de historia.",
+    "example": "I enjoy history class.",
+    "exampleSpanish": "Me gusta la clase de historia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I enjoy history class."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-03-025",
+    "english": "I enjoy physical education.",
+    "spanish": "Me gusta educación física.",
+    "example": "I enjoy physical education.",
+    "exampleSpanish": "Me gusta educación física.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 3,
+    "unitTitle": "Subjects and schedules",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "📅",
+    "tags": [
+      "subjects-and-schedules"
+    ],
+    "acceptedAnswers": [
+      "I enjoy physical education."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-001",
+    "english": "Can I borrow a pencil?",
+    "spanish": "¿Me prestas un lápiz?",
+    "example": "Can I borrow a pencil?",
+    "exampleSpanish": "¿Me prestas un lápiz?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Can I borrow a pencil?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-002",
+    "english": "Can I borrow an eraser?",
+    "spanish": "¿Me prestas una goma?",
+    "example": "Can I borrow an eraser?",
+    "exampleSpanish": "¿Me prestas una goma?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Can I borrow an eraser?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-003",
+    "english": "Can I borrow a ruler?",
+    "spanish": "¿Me prestas una regla?",
+    "example": "Can I borrow a ruler?",
+    "exampleSpanish": "¿Me prestas una regla?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Can I borrow a ruler?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-004",
+    "english": "Can I borrow a calculator?",
+    "spanish": "¿Me prestas una calculadora?",
+    "example": "Can I borrow a calculator?",
+    "exampleSpanish": "¿Me prestas una calculadora?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "cognate",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Can I borrow a calculator?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-005",
+    "english": "Can I borrow a sheet of paper?",
+    "spanish": "¿Me prestas una hoja de papel?",
+    "example": "Can I borrow a sheet of paper?",
+    "exampleSpanish": "¿Me prestas una hoja de papel?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Can I borrow a sheet of paper?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-006",
+    "english": "I forgot a pencil.",
+    "spanish": "Olvidé un lápiz.",
+    "example": "I forgot a pencil.",
+    "exampleSpanish": "Olvidé un lápiz.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I forgot a pencil."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-007",
+    "english": "I forgot an eraser.",
+    "spanish": "Olvidé una goma.",
+    "example": "I forgot an eraser.",
+    "exampleSpanish": "Olvidé una goma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I forgot an eraser."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-008",
+    "english": "I forgot a ruler.",
+    "spanish": "Olvidé una regla.",
+    "example": "I forgot a ruler.",
+    "exampleSpanish": "Olvidé una regla.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I forgot a ruler."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-009",
+    "english": "I forgot a calculator.",
+    "spanish": "Olvidé una calculadora.",
+    "example": "I forgot a calculator.",
+    "exampleSpanish": "Olvidé una calculadora.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "cognate",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I forgot a calculator."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-010",
+    "english": "I forgot a sheet of paper.",
+    "spanish": "Olvidé una hoja de papel.",
+    "example": "I forgot a sheet of paper.",
+    "exampleSpanish": "Olvidé una hoja de papel.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I forgot a sheet of paper."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-011",
+    "english": "Do you have a pencil?",
+    "spanish": "¿Tienes un lápiz?",
+    "example": "Do you have a pencil?",
+    "exampleSpanish": "¿Tienes un lápiz?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Do you have a pencil?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-012",
+    "english": "Do you have an eraser?",
+    "spanish": "¿Tienes una goma?",
+    "example": "Do you have an eraser?",
+    "exampleSpanish": "¿Tienes una goma?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Do you have an eraser?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-013",
+    "english": "Do you have a ruler?",
+    "spanish": "¿Tienes una regla?",
+    "example": "Do you have a ruler?",
+    "exampleSpanish": "¿Tienes una regla?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Do you have a ruler?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-014",
+    "english": "Do you have a calculator?",
+    "spanish": "¿Tienes una calculadora?",
+    "example": "Do you have a calculator?",
+    "exampleSpanish": "¿Tienes una calculadora?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "cognate",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Do you have a calculator?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-015",
+    "english": "Do you have a sheet of paper?",
+    "spanish": "¿Tienes una hoja de papel?",
+    "example": "Do you have a sheet of paper?",
+    "exampleSpanish": "¿Tienes una hoja de papel?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Do you have a sheet of paper?"
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-016",
+    "english": "I need a pencil.",
+    "spanish": "Necesito un lápiz.",
+    "example": "I need a pencil.",
+    "exampleSpanish": "Necesito un lápiz.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I need a pencil."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-04-017",
+    "english": "I need an eraser.",
+    "spanish": "Necesito una goma.",
+    "example": "I need an eraser.",
+    "exampleSpanish": "Necesito una goma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I need an eraser."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-04-018",
+    "english": "I need a ruler.",
+    "spanish": "Necesito una regla.",
+    "example": "I need a ruler.",
+    "exampleSpanish": "Necesito una regla.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I need a ruler."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-04-019",
+    "english": "I need a calculator.",
+    "spanish": "Necesito una calculadora.",
+    "example": "I need a calculator.",
+    "exampleSpanish": "Necesito una calculadora.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "cognate",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I need a calculator."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-04-020",
+    "english": "I need a sheet of paper.",
+    "spanish": "Necesito una hoja de papel.",
+    "example": "I need a sheet of paper.",
+    "exampleSpanish": "Necesito una hoja de papel.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "I need a sheet of paper."
+    ],
+    "pronunciationFocus": "final-consonant"
+  },
+  {
+    "id": "school-04-021",
+    "english": "Please pass me a pencil.",
+    "spanish": "Por favor pásame un lápiz.",
+    "example": "Please pass me a pencil.",
+    "exampleSpanish": "Por favor pásame un lápiz.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Please pass me a pencil."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-022",
+    "english": "Please pass me an eraser.",
+    "spanish": "Por favor pásame una goma.",
+    "example": "Please pass me an eraser.",
+    "exampleSpanish": "Por favor pásame una goma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Please pass me an eraser."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-023",
+    "english": "Please pass me a ruler.",
+    "spanish": "Por favor pásame una regla.",
+    "example": "Please pass me a ruler.",
+    "exampleSpanish": "Por favor pásame una regla.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Please pass me a ruler."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-024",
+    "english": "Please pass me a calculator.",
+    "spanish": "Por favor pásame una calculadora.",
+    "example": "Please pass me a calculator.",
+    "exampleSpanish": "Por favor pásame una calculadora.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "cognate",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Please pass me a calculator."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-04-025",
+    "english": "Please pass me a sheet of paper.",
+    "spanish": "Por favor pásame una hoja de papel.",
+    "example": "Please pass me a sheet of paper.",
+    "exampleSpanish": "Por favor pásame una hoja de papel.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 4,
+    "unitTitle": "School supplies",
+    "difficulty": "Pre-A1",
+    "cognateFlag": "none",
+    "emoji": "✏️",
+    "tags": [
+      "school-supplies"
+    ],
+    "acceptedAnswers": [
+      "Please pass me a sheet of paper."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-05-001",
+    "english": "Can you explain the instructions?",
+    "spanish": "¿Puede explicar las instrucciones?",
+    "example": "Can you explain the instructions?",
+    "exampleSpanish": "¿Puede explicar las instrucciones?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the instructions?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-002",
+    "english": "Can you explain the example?",
+    "spanish": "¿Puede explicar el ejemplo?",
+    "example": "Can you explain the example?",
+    "exampleSpanish": "¿Puede explicar el ejemplo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the example?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-003",
+    "english": "Can you explain the question?",
+    "spanish": "¿Puede explicar la pregunta?",
+    "example": "Can you explain the question?",
+    "exampleSpanish": "¿Puede explicar la pregunta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the question?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-004",
+    "english": "Can you explain the last step?",
+    "spanish": "¿Puede explicar el último paso?",
+    "example": "Can you explain the last step?",
+    "exampleSpanish": "¿Puede explicar el último paso?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the last step?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-005",
+    "english": "Can you explain the lesson?",
+    "spanish": "¿Puede explicar la lección?",
+    "example": "Can you explain the lesson?",
+    "exampleSpanish": "¿Puede explicar la lección?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Can you explain the lesson?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-006",
+    "english": "I don't understand the instructions.",
+    "spanish": "No entiendo las instrucciones.",
+    "example": "I don't understand the instructions.",
+    "exampleSpanish": "No entiendo las instrucciones.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the instructions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-007",
+    "english": "I don't understand the example.",
+    "spanish": "No entiendo el ejemplo.",
+    "example": "I don't understand the example.",
+    "exampleSpanish": "No entiendo el ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-008",
+    "english": "I don't understand the question.",
+    "spanish": "No entiendo la pregunta.",
+    "example": "I don't understand the question.",
+    "exampleSpanish": "No entiendo la pregunta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the question."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-009",
+    "english": "I don't understand the last step.",
+    "spanish": "No entiendo el último paso.",
+    "example": "I don't understand the last step.",
+    "exampleSpanish": "No entiendo el último paso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the last step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-010",
+    "english": "I don't understand the lesson.",
+    "spanish": "No entiendo la lección.",
+    "example": "I don't understand the lesson.",
+    "exampleSpanish": "No entiendo la lección.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I don't understand the lesson."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-011",
+    "english": "Could you repeat the instructions?",
+    "spanish": "¿Podría repetir las instrucciones?",
+    "example": "Could you repeat the instructions?",
+    "exampleSpanish": "¿Podría repetir las instrucciones?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could you repeat the instructions?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-012",
+    "english": "Could you repeat the example?",
+    "spanish": "¿Podría repetir el ejemplo?",
+    "example": "Could you repeat the example?",
+    "exampleSpanish": "¿Podría repetir el ejemplo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could you repeat the example?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-013",
+    "english": "Could you repeat the question?",
+    "spanish": "¿Podría repetir la pregunta?",
+    "example": "Could you repeat the question?",
+    "exampleSpanish": "¿Podría repetir la pregunta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could you repeat the question?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-014",
+    "english": "Could you repeat the last step?",
+    "spanish": "¿Podría repetir el último paso?",
+    "example": "Could you repeat the last step?",
+    "exampleSpanish": "¿Podría repetir el último paso?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could you repeat the last step?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-015",
+    "english": "Could you repeat the lesson?",
+    "spanish": "¿Podría repetir la lección?",
+    "example": "Could you repeat the lesson?",
+    "exampleSpanish": "¿Podría repetir la lección?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could you repeat the lesson?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-016",
+    "english": "I have a question about the instructions.",
+    "spanish": "Tengo una pregunta sobre las instrucciones.",
+    "example": "I have a question about the instructions.",
+    "exampleSpanish": "Tengo una pregunta sobre las instrucciones.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the instructions."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-017",
+    "english": "I have a question about the example.",
+    "spanish": "Tengo una pregunta sobre el ejemplo.",
+    "example": "I have a question about the example.",
+    "exampleSpanish": "Tengo una pregunta sobre el ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-018",
+    "english": "I have a question about the question.",
+    "spanish": "Tengo una pregunta sobre la pregunta.",
+    "example": "I have a question about the question.",
+    "exampleSpanish": "Tengo una pregunta sobre la pregunta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the question."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-019",
+    "english": "I have a question about the last step.",
+    "spanish": "Tengo una pregunta sobre el último paso.",
+    "example": "I have a question about the last step.",
+    "exampleSpanish": "Tengo una pregunta sobre el último paso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the last step."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-020",
+    "english": "I have a question about the lesson.",
+    "spanish": "Tengo una pregunta sobre la lección.",
+    "example": "I have a question about the lesson.",
+    "exampleSpanish": "Tengo una pregunta sobre la lección.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "I have a question about the lesson."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-021",
+    "english": "Could we review the instructions?",
+    "spanish": "¿Podríamos repasar las instrucciones?",
+    "example": "Could we review the instructions?",
+    "exampleSpanish": "¿Podríamos repasar las instrucciones?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could we review the instructions?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-022",
+    "english": "Could we review the example?",
+    "spanish": "¿Podríamos repasar el ejemplo?",
+    "example": "Could we review the example?",
+    "exampleSpanish": "¿Podríamos repasar el ejemplo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "cognate",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could we review the example?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-023",
+    "english": "Could we review the question?",
+    "spanish": "¿Podríamos repasar la pregunta?",
+    "example": "Could we review the question?",
+    "exampleSpanish": "¿Podríamos repasar la pregunta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could we review the question?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-024",
+    "english": "Could we review the last step?",
+    "spanish": "¿Podríamos repasar el último paso?",
+    "example": "Could we review the last step?",
+    "exampleSpanish": "¿Podríamos repasar el último paso?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could we review the last step?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-05-025",
+    "english": "Could we review the lesson?",
+    "spanish": "¿Podríamos repasar la lección?",
+    "example": "Could we review the lesson?",
+    "exampleSpanish": "¿Podríamos repasar la lección?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 5,
+    "unitTitle": "Asking teachers for help",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🙋",
+    "tags": [
+      "asking-teachers-for-help"
+    ],
+    "acceptedAnswers": [
+      "Could we review the lesson?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-001",
+    "english": "When is the homework due?",
+    "spanish": "¿Cuándo se entrega la tarea?",
+    "example": "When is the homework due?",
+    "exampleSpanish": "¿Cuándo se entrega la tarea?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "When is the homework due?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-002",
+    "english": "When is the essay due?",
+    "spanish": "¿Cuándo se entrega el ensayo?",
+    "example": "When is the essay due?",
+    "exampleSpanish": "¿Cuándo se entrega el ensayo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "When is the essay due?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-003",
+    "english": "When is the project due?",
+    "spanish": "¿Cuándo se entrega el proyecto?",
+    "example": "When is the project due?",
+    "exampleSpanish": "¿Cuándo se entrega el proyecto?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "When is the project due?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-004",
+    "english": "When is the worksheet due?",
+    "spanish": "¿Cuándo se entrega la hoja de ejercicios?",
+    "example": "When is the worksheet due?",
+    "exampleSpanish": "¿Cuándo se entrega la hoja de ejercicios?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "When is the worksheet due?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-005",
+    "english": "When is the assignment due?",
+    "spanish": "¿Cuándo se entrega la actividad asignada?",
+    "example": "When is the assignment due?",
+    "exampleSpanish": "¿Cuándo se entrega la actividad asignada?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "When is the assignment due?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-006",
+    "english": "I finished the homework.",
+    "spanish": "Terminé la tarea.",
+    "example": "I finished the homework.",
+    "exampleSpanish": "Terminé la tarea.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I finished the homework."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-007",
+    "english": "I finished the essay.",
+    "spanish": "Terminé el ensayo.",
+    "example": "I finished the essay.",
+    "exampleSpanish": "Terminé el ensayo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I finished the essay."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-008",
+    "english": "I finished the project.",
+    "spanish": "Terminé el proyecto.",
+    "example": "I finished the project.",
+    "exampleSpanish": "Terminé el proyecto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I finished the project."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-009",
+    "english": "I finished the worksheet.",
+    "spanish": "Terminé la hoja de ejercicios.",
+    "example": "I finished the worksheet.",
+    "exampleSpanish": "Terminé la hoja de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I finished the worksheet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-010",
+    "english": "I finished the assignment.",
+    "spanish": "Terminé la actividad asignada.",
+    "example": "I finished the assignment.",
+    "exampleSpanish": "Terminé la actividad asignada.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I finished the assignment."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-011",
+    "english": "I need more time for the homework.",
+    "spanish": "Necesito más tiempo para la tarea.",
+    "example": "I need more time for the homework.",
+    "exampleSpanish": "Necesito más tiempo para la tarea.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I need more time for the homework."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-012",
+    "english": "I need more time for the essay.",
+    "spanish": "Necesito más tiempo para el ensayo.",
+    "example": "I need more time for the essay.",
+    "exampleSpanish": "Necesito más tiempo para el ensayo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I need more time for the essay."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-013",
+    "english": "I need more time for the project.",
+    "spanish": "Necesito más tiempo para el proyecto.",
+    "example": "I need more time for the project.",
+    "exampleSpanish": "Necesito más tiempo para el proyecto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I need more time for the project."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-014",
+    "english": "I need more time for the worksheet.",
+    "spanish": "Necesito más tiempo para la hoja de ejercicios.",
+    "example": "I need more time for the worksheet.",
+    "exampleSpanish": "Necesito más tiempo para la hoja de ejercicios.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I need more time for the worksheet."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-015",
+    "english": "I need more time for the assignment.",
+    "spanish": "Necesito más tiempo para la actividad asignada.",
+    "example": "I need more time for the assignment.",
+    "exampleSpanish": "Necesito más tiempo para la actividad asignada.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "I need more time for the assignment."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-016",
+    "english": "Where do I submit the homework?",
+    "spanish": "¿Dónde entrego la tarea?",
+    "example": "Where do I submit the homework?",
+    "exampleSpanish": "¿Dónde entrego la tarea?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Where do I submit the homework?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-017",
+    "english": "Where do I submit the essay?",
+    "spanish": "¿Dónde entrego el ensayo?",
+    "example": "Where do I submit the essay?",
+    "exampleSpanish": "¿Dónde entrego el ensayo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Where do I submit the essay?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-018",
+    "english": "Where do I submit the project?",
+    "spanish": "¿Dónde entrego el proyecto?",
+    "example": "Where do I submit the project?",
+    "exampleSpanish": "¿Dónde entrego el proyecto?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Where do I submit the project?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-019",
+    "english": "Where do I submit the worksheet?",
+    "spanish": "¿Dónde entrego la hoja de ejercicios?",
+    "example": "Where do I submit the worksheet?",
+    "exampleSpanish": "¿Dónde entrego la hoja de ejercicios?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Where do I submit the worksheet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-020",
+    "english": "Where do I submit the assignment?",
+    "spanish": "¿Dónde entrego la actividad asignada?",
+    "example": "Where do I submit the assignment?",
+    "exampleSpanish": "¿Dónde entrego la actividad asignada?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Where do I submit the assignment?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-021",
+    "english": "Can I get help with the homework?",
+    "spanish": "¿Puedo recibir ayuda con la tarea?",
+    "example": "Can I get help with the homework?",
+    "exampleSpanish": "¿Puedo recibir ayuda con la tarea?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Can I get help with the homework?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-022",
+    "english": "Can I get help with the essay?",
+    "spanish": "¿Puedo recibir ayuda con el ensayo?",
+    "example": "Can I get help with the essay?",
+    "exampleSpanish": "¿Puedo recibir ayuda con el ensayo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Can I get help with the essay?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-023",
+    "english": "Can I get help with the project?",
+    "spanish": "¿Puedo recibir ayuda con el proyecto?",
+    "example": "Can I get help with the project?",
+    "exampleSpanish": "¿Puedo recibir ayuda con el proyecto?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Can I get help with the project?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-024",
+    "english": "Can I get help with the worksheet?",
+    "spanish": "¿Puedo recibir ayuda con la hoja de ejercicios?",
+    "example": "Can I get help with the worksheet?",
+    "exampleSpanish": "¿Puedo recibir ayuda con la hoja de ejercicios?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Can I get help with the worksheet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-06-025",
+    "english": "Can I get help with the assignment?",
+    "spanish": "¿Puedo recibir ayuda con la actividad asignada?",
+    "example": "Can I get help with the assignment?",
+    "exampleSpanish": "¿Puedo recibir ayuda con la actividad asignada?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 6,
+    "unitTitle": "Homework and assignments",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📝",
+    "tags": [
+      "homework-and-assignments"
+    ],
+    "acceptedAnswers": [
+      "Can I get help with the assignment?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-001",
+    "english": "I'm studying for the quiz.",
+    "spanish": "Estoy estudiando para la prueba corta.",
+    "example": "I'm studying for the quiz.",
+    "exampleSpanish": "Estoy estudiando para la prueba corta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I'm studying for the quiz."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-002",
+    "english": "I'm studying for the final exam.",
+    "spanish": "Estoy estudiando para el examen final.",
+    "example": "I'm studying for the final exam.",
+    "exampleSpanish": "Estoy estudiando para el examen final.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I'm studying for the final exam."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-003",
+    "english": "I'm studying for the midterm.",
+    "spanish": "Estoy estudiando para el examen parcial.",
+    "example": "I'm studying for the midterm.",
+    "exampleSpanish": "Estoy estudiando para el examen parcial.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I'm studying for the midterm."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-004",
+    "english": "I'm studying for the math test.",
+    "spanish": "Estoy estudiando para el examen de matemáticas.",
+    "example": "I'm studying for the math test.",
+    "exampleSpanish": "Estoy estudiando para el examen de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I'm studying for the math test."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-005",
+    "english": "I'm studying for the oral exam.",
+    "spanish": "Estoy estudiando para el examen oral.",
+    "example": "I'm studying for the oral exam.",
+    "exampleSpanish": "Estoy estudiando para el examen oral.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I'm studying for the oral exam."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-006",
+    "english": "When is the quiz?",
+    "spanish": "¿Cuándo es la prueba corta?",
+    "example": "When is the quiz?",
+    "exampleSpanish": "¿Cuándo es la prueba corta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "When is the quiz?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-007",
+    "english": "When is the final exam?",
+    "spanish": "¿Cuándo es el examen final?",
+    "example": "When is the final exam?",
+    "exampleSpanish": "¿Cuándo es el examen final?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "When is the final exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-008",
+    "english": "When is the midterm?",
+    "spanish": "¿Cuándo es el examen parcial?",
+    "example": "When is the midterm?",
+    "exampleSpanish": "¿Cuándo es el examen parcial?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "When is the midterm?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-009",
+    "english": "When is the math test?",
+    "spanish": "¿Cuándo es el examen de matemáticas?",
+    "example": "When is the math test?",
+    "exampleSpanish": "¿Cuándo es el examen de matemáticas?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "When is the math test?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-010",
+    "english": "When is the oral exam?",
+    "spanish": "¿Cuándo es el examen oral?",
+    "example": "When is the oral exam?",
+    "exampleSpanish": "¿Cuándo es el examen oral?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "When is the oral exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-011",
+    "english": "I missed the quiz.",
+    "spanish": "Me perdí la prueba corta.",
+    "example": "I missed the quiz.",
+    "exampleSpanish": "Me perdí la prueba corta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I missed the quiz."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-012",
+    "english": "I missed the final exam.",
+    "spanish": "Me perdí el examen final.",
+    "example": "I missed the final exam.",
+    "exampleSpanish": "Me perdí el examen final.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I missed the final exam."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-013",
+    "english": "I missed the midterm.",
+    "spanish": "Me perdí el examen parcial.",
+    "example": "I missed the midterm.",
+    "exampleSpanish": "Me perdí el examen parcial.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I missed the midterm."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-014",
+    "english": "I missed the math test.",
+    "spanish": "Me perdí el examen de matemáticas.",
+    "example": "I missed the math test.",
+    "exampleSpanish": "Me perdí el examen de matemáticas.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I missed the math test."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-015",
+    "english": "I missed the oral exam.",
+    "spanish": "Me perdí el examen oral.",
+    "example": "I missed the oral exam.",
+    "exampleSpanish": "Me perdí el examen oral.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "I missed the oral exam."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-016",
+    "english": "Can I make up the quiz?",
+    "spanish": "¿Puedo recuperar la prueba corta?",
+    "example": "Can I make up the quiz?",
+    "exampleSpanish": "¿Puedo recuperar la prueba corta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "Can I make up the quiz?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-017",
+    "english": "Can I make up the final exam?",
+    "spanish": "¿Puedo recuperar el examen final?",
+    "example": "Can I make up the final exam?",
+    "exampleSpanish": "¿Puedo recuperar el examen final?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "Can I make up the final exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-018",
+    "english": "Can I make up the midterm?",
+    "spanish": "¿Puedo recuperar el examen parcial?",
+    "example": "Can I make up the midterm?",
+    "exampleSpanish": "¿Puedo recuperar el examen parcial?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "Can I make up the midterm?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-019",
+    "english": "Can I make up the math test?",
+    "spanish": "¿Puedo recuperar el examen de matemáticas?",
+    "example": "Can I make up the math test?",
+    "exampleSpanish": "¿Puedo recuperar el examen de matemáticas?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "Can I make up the math test?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-020",
+    "english": "Can I make up the oral exam?",
+    "spanish": "¿Puedo recuperar el examen oral?",
+    "example": "Can I make up the oral exam?",
+    "exampleSpanish": "¿Puedo recuperar el examen oral?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "Can I make up the oral exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-021",
+    "english": "How did I do on the quiz?",
+    "spanish": "¿Cómo me fue en la prueba corta?",
+    "example": "How did I do on the quiz?",
+    "exampleSpanish": "¿Cómo me fue en la prueba corta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "How did I do on the quiz?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-022",
+    "english": "How did I do on the final exam?",
+    "spanish": "¿Cómo me fue en el examen final?",
+    "example": "How did I do on the final exam?",
+    "exampleSpanish": "¿Cómo me fue en el examen final?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "How did I do on the final exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-023",
+    "english": "How did I do on the midterm?",
+    "spanish": "¿Cómo me fue en el examen parcial?",
+    "example": "How did I do on the midterm?",
+    "exampleSpanish": "¿Cómo me fue en el examen parcial?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "How did I do on the midterm?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-024",
+    "english": "How did I do on the math test?",
+    "spanish": "¿Cómo me fue en el examen de matemáticas?",
+    "example": "How did I do on the math test?",
+    "exampleSpanish": "¿Cómo me fue en el examen de matemáticas?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "How did I do on the math test?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-07-025",
+    "english": "How did I do on the oral exam?",
+    "spanish": "¿Cómo me fue en el examen oral?",
+    "example": "How did I do on the oral exam?",
+    "exampleSpanish": "¿Cómo me fue en el examen oral?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 7,
+    "unitTitle": "Tests and grades",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "📊",
+    "tags": [
+      "tests-and-grades"
+    ],
+    "acceptedAnswers": [
+      "How did I do on the oral exam?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-001",
+    "english": "Compare and contrast.",
+    "spanish": "Compara y contrasta.",
+    "example": "Compare and contrast.",
+    "exampleSpanish": "Compara y contrasta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Compare and contrast."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-08-002",
+    "english": "Support your answer with evidence.",
+    "spanish": "Respalda tu respuesta con evidencia.",
+    "example": "Support your answer with evidence.",
+    "exampleSpanish": "Respalda tu respuesta con evidencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Support your answer with evidence."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-08-003",
+    "english": "Give an example.",
+    "spanish": "Da un ejemplo.",
+    "example": "Give an example.",
+    "exampleSpanish": "Da un ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Give an example."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-08-004",
+    "english": "Define the term.",
+    "spanish": "Define el término.",
+    "example": "Define the term.",
+    "exampleSpanish": "Define el término.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Define the term."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-005",
+    "english": "Draw a conclusion.",
+    "spanish": "Saca una conclusión.",
+    "example": "Draw a conclusion.",
+    "exampleSpanish": "Saca una conclusión.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Draw a conclusion."
+    ],
+    "pronunciationFocus": null
+  },
+  {
+    "id": "school-08-006",
+    "english": "Describe the results.",
+    "spanish": "Describe los resultados.",
+    "example": "Describe the results.",
+    "exampleSpanish": "Describe los resultados.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Describe the results."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-007",
+    "english": "Describe the main idea.",
+    "spanish": "Describe la idea principal.",
+    "example": "Describe the main idea.",
+    "exampleSpanish": "Describe la idea principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Describe the main idea."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-008",
+    "english": "Describe the evidence.",
+    "spanish": "Describe la evidencia.",
+    "example": "Describe the evidence.",
+    "exampleSpanish": "Describe la evidencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Describe the evidence."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-009",
+    "english": "Describe the argument.",
+    "spanish": "Describe el argumento.",
+    "example": "Describe the argument.",
+    "exampleSpanish": "Describe el argumento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Describe the argument."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-010",
+    "english": "Describe the process.",
+    "spanish": "Describe el proceso.",
+    "example": "Describe the process.",
+    "exampleSpanish": "Describe el proceso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Describe the process."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-011",
+    "english": "Summarize the results.",
+    "spanish": "Resume los resultados.",
+    "example": "Summarize the results.",
+    "exampleSpanish": "Resume los resultados.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Summarize the results."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-012",
+    "english": "Summarize the main idea.",
+    "spanish": "Resume la idea principal.",
+    "example": "Summarize the main idea.",
+    "exampleSpanish": "Resume la idea principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Summarize the main idea."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-013",
+    "english": "Summarize the evidence.",
+    "spanish": "Resume la evidencia.",
+    "example": "Summarize the evidence.",
+    "exampleSpanish": "Resume la evidencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Summarize the evidence."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-014",
+    "english": "Summarize the argument.",
+    "spanish": "Resume el argumento.",
+    "example": "Summarize the argument.",
+    "exampleSpanish": "Resume el argumento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Summarize the argument."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-015",
+    "english": "Summarize the process.",
+    "spanish": "Resume el proceso.",
+    "example": "Summarize the process.",
+    "exampleSpanish": "Resume el proceso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Summarize the process."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-016",
+    "english": "Analyze the results.",
+    "spanish": "Analiza los resultados.",
+    "example": "Analyze the results.",
+    "exampleSpanish": "Analiza los resultados.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Analyze the results."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-017",
+    "english": "Analyze the main idea.",
+    "spanish": "Analiza la idea principal.",
+    "example": "Analyze the main idea.",
+    "exampleSpanish": "Analiza la idea principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Analyze the main idea."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-018",
+    "english": "Analyze the evidence.",
+    "spanish": "Analiza la evidencia.",
+    "example": "Analyze the evidence.",
+    "exampleSpanish": "Analiza la evidencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Analyze the evidence."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-019",
+    "english": "Analyze the argument.",
+    "spanish": "Analiza el argumento.",
+    "example": "Analyze the argument.",
+    "exampleSpanish": "Analiza el argumento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Analyze the argument."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-020",
+    "english": "Analyze the process.",
+    "spanish": "Analiza el proceso.",
+    "example": "Analyze the process.",
+    "exampleSpanish": "Analiza el proceso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Analyze the process."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-021",
+    "english": "Discuss the results.",
+    "spanish": "Comenta los resultados.",
+    "example": "Discuss the results.",
+    "exampleSpanish": "Comenta los resultados.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Discuss the results."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-022",
+    "english": "Discuss the main idea.",
+    "spanish": "Comenta la idea principal.",
+    "example": "Discuss the main idea.",
+    "exampleSpanish": "Comenta la idea principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Discuss the main idea."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-023",
+    "english": "Discuss the evidence.",
+    "spanish": "Comenta la evidencia.",
+    "example": "Discuss the evidence.",
+    "exampleSpanish": "Comenta la evidencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Discuss the evidence."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-024",
+    "english": "Discuss the argument.",
+    "spanish": "Comenta el argumento.",
+    "example": "Discuss the argument.",
+    "exampleSpanish": "Comenta el argumento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Discuss the argument."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-08-025",
+    "english": "Discuss the process.",
+    "spanish": "Comenta el proceso.",
+    "example": "Discuss the process.",
+    "exampleSpanish": "Comenta el proceso.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 8,
+    "unitTitle": "Academic action verbs",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📚",
+    "tags": [
+      "academic-action-verbs"
+    ],
+    "acceptedAnswers": [
+      "Discuss the process."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-001",
+    "english": "Find the sum.",
+    "spanish": "Encuentra la suma.",
+    "example": "Find the sum.",
+    "exampleSpanish": "Encuentra la suma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Find the sum."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-002",
+    "english": "Find the difference.",
+    "spanish": "Encuentra la diferencia.",
+    "example": "Find the difference.",
+    "exampleSpanish": "Encuentra la diferencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Find the difference."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-003",
+    "english": "Find the product.",
+    "spanish": "Encuentra el producto.",
+    "example": "Find the product.",
+    "exampleSpanish": "Encuentra el producto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Find the product."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-004",
+    "english": "Find the quotient.",
+    "spanish": "Encuentra el cociente.",
+    "example": "Find the quotient.",
+    "exampleSpanish": "Encuentra el cociente.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Find the quotient."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-005",
+    "english": "Find the average.",
+    "spanish": "Encuentra el promedio.",
+    "example": "Find the average.",
+    "exampleSpanish": "Encuentra el promedio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Find the average."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-006",
+    "english": "Calculate the sum.",
+    "spanish": "Calcula la suma.",
+    "example": "Calculate the sum.",
+    "exampleSpanish": "Calcula la suma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Calculate the sum."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-007",
+    "english": "Calculate the difference.",
+    "spanish": "Calcula la diferencia.",
+    "example": "Calculate the difference.",
+    "exampleSpanish": "Calcula la diferencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Calculate the difference."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-008",
+    "english": "Calculate the product.",
+    "spanish": "Calcula el producto.",
+    "example": "Calculate the product.",
+    "exampleSpanish": "Calcula el producto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Calculate the product."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-009",
+    "english": "Calculate the quotient.",
+    "spanish": "Calcula el cociente.",
+    "example": "Calculate the quotient.",
+    "exampleSpanish": "Calcula el cociente.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Calculate the quotient."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-010",
+    "english": "Calculate the average.",
+    "spanish": "Calcula el promedio.",
+    "example": "Calculate the average.",
+    "exampleSpanish": "Calcula el promedio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Calculate the average."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-011",
+    "english": "Check the sum.",
+    "spanish": "Verifica la suma.",
+    "example": "Check the sum.",
+    "exampleSpanish": "Verifica la suma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Check the sum."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-012",
+    "english": "Check the difference.",
+    "spanish": "Verifica la diferencia.",
+    "example": "Check the difference.",
+    "exampleSpanish": "Verifica la diferencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Check the difference."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-013",
+    "english": "Check the product.",
+    "spanish": "Verifica el producto.",
+    "example": "Check the product.",
+    "exampleSpanish": "Verifica el producto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Check the product."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-014",
+    "english": "Check the quotient.",
+    "spanish": "Verifica el cociente.",
+    "example": "Check the quotient.",
+    "exampleSpanish": "Verifica el cociente.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Check the quotient."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-015",
+    "english": "Check the average.",
+    "spanish": "Verifica el promedio.",
+    "example": "Check the average.",
+    "exampleSpanish": "Verifica el promedio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Check the average."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-016",
+    "english": "Write down the sum.",
+    "spanish": "Anota la suma.",
+    "example": "Write down the sum.",
+    "exampleSpanish": "Anota la suma.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Write down the sum."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-017",
+    "english": "Write down the difference.",
+    "spanish": "Anota la diferencia.",
+    "example": "Write down the difference.",
+    "exampleSpanish": "Anota la diferencia.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Write down the difference."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-018",
+    "english": "Write down the product.",
+    "spanish": "Anota el producto.",
+    "example": "Write down the product.",
+    "exampleSpanish": "Anota el producto.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Write down the product."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-019",
+    "english": "Write down the quotient.",
+    "spanish": "Anota el cociente.",
+    "example": "Write down the quotient.",
+    "exampleSpanish": "Anota el cociente.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Write down the quotient."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-020",
+    "english": "Write down the average.",
+    "spanish": "Anota el promedio.",
+    "example": "Write down the average.",
+    "exampleSpanish": "Anota el promedio.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Write down the average."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-021",
+    "english": "How did you find the sum?",
+    "spanish": "¿Cómo encontraste la suma?",
+    "example": "How did you find the sum?",
+    "exampleSpanish": "¿Cómo encontraste la suma?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "How did you find the sum?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-022",
+    "english": "How did you find the difference?",
+    "spanish": "¿Cómo encontraste la diferencia?",
+    "example": "How did you find the difference?",
+    "exampleSpanish": "¿Cómo encontraste la diferencia?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "How did you find the difference?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-023",
+    "english": "How did you find the product?",
+    "spanish": "¿Cómo encontraste el producto?",
+    "example": "How did you find the product?",
+    "exampleSpanish": "¿Cómo encontraste el producto?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "cognate",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "How did you find the product?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-024",
+    "english": "How did you find the quotient?",
+    "spanish": "¿Cómo encontraste el cociente?",
+    "example": "How did you find the quotient?",
+    "exampleSpanish": "¿Cómo encontraste el cociente?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "How did you find the quotient?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-09-025",
+    "english": "How did you find the average?",
+    "spanish": "¿Cómo encontraste el promedio?",
+    "example": "How did you find the average?",
+    "exampleSpanish": "¿Cómo encontraste el promedio?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 9,
+    "unitTitle": "Mathematics vocabulary",
+    "difficulty": "A2",
+    "cognateFlag": "none",
+    "emoji": "➗",
+    "tags": [
+      "mathematics-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "How did you find the average?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-001",
+    "english": "Observe the cell.",
+    "spanish": "Observa la célula.",
+    "example": "Observe the cell.",
+    "exampleSpanish": "Observa la célula.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Observe the cell."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-002",
+    "english": "Observe the plant.",
+    "spanish": "Observa la planta.",
+    "example": "Observe the plant.",
+    "exampleSpanish": "Observa la planta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Observe the plant."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-003",
+    "english": "Observe the circuit.",
+    "spanish": "Observa el circuito.",
+    "example": "Observe the circuit.",
+    "exampleSpanish": "Observa el circuito.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Observe the circuit."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-004",
+    "english": "Observe the sample.",
+    "spanish": "Observa la muestra.",
+    "example": "Observe the sample.",
+    "exampleSpanish": "Observa la muestra.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Observe the sample."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-005",
+    "english": "Observe the organism.",
+    "spanish": "Observa el organismo.",
+    "example": "Observe the organism.",
+    "exampleSpanish": "Observa el organismo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Observe the organism."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-006",
+    "english": "Describe the cell.",
+    "spanish": "Describe la célula.",
+    "example": "Describe the cell.",
+    "exampleSpanish": "Describe la célula.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Describe the cell."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-007",
+    "english": "Describe the plant.",
+    "spanish": "Describe la planta.",
+    "example": "Describe the plant.",
+    "exampleSpanish": "Describe la planta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Describe the plant."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-008",
+    "english": "Describe the circuit.",
+    "spanish": "Describe el circuito.",
+    "example": "Describe the circuit.",
+    "exampleSpanish": "Describe el circuito.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Describe the circuit."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-009",
+    "english": "Describe the sample.",
+    "spanish": "Describe la muestra.",
+    "example": "Describe the sample.",
+    "exampleSpanish": "Describe la muestra.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Describe the sample."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-010",
+    "english": "Describe the organism.",
+    "spanish": "Describe el organismo.",
+    "example": "Describe the organism.",
+    "exampleSpanish": "Describe el organismo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Describe the organism."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-011",
+    "english": "Record information about the cell.",
+    "spanish": "Registra información sobre la célula.",
+    "example": "Record information about the cell.",
+    "exampleSpanish": "Registra información sobre la célula.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Record information about the cell."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-012",
+    "english": "Record information about the plant.",
+    "spanish": "Registra información sobre la planta.",
+    "example": "Record information about the plant.",
+    "exampleSpanish": "Registra información sobre la planta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Record information about the plant."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-013",
+    "english": "Record information about the circuit.",
+    "spanish": "Registra información sobre el circuito.",
+    "example": "Record information about the circuit.",
+    "exampleSpanish": "Registra información sobre el circuito.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Record information about the circuit."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-014",
+    "english": "Record information about the sample.",
+    "spanish": "Registra información sobre la muestra.",
+    "example": "Record information about the sample.",
+    "exampleSpanish": "Registra información sobre la muestra.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Record information about the sample."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-015",
+    "english": "Record information about the organism.",
+    "spanish": "Registra información sobre el organismo.",
+    "example": "Record information about the organism.",
+    "exampleSpanish": "Registra información sobre el organismo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Record information about the organism."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-016",
+    "english": "What do you notice about the cell?",
+    "spanish": "¿Qué observas sobre la célula?",
+    "example": "What do you notice about the cell?",
+    "exampleSpanish": "¿Qué observas sobre la célula?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "What do you notice about the cell?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-017",
+    "english": "What do you notice about the plant?",
+    "spanish": "¿Qué observas sobre la planta?",
+    "example": "What do you notice about the plant?",
+    "exampleSpanish": "¿Qué observas sobre la planta?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "What do you notice about the plant?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-018",
+    "english": "What do you notice about the circuit?",
+    "spanish": "¿Qué observas sobre el circuito?",
+    "example": "What do you notice about the circuit?",
+    "exampleSpanish": "¿Qué observas sobre el circuito?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "What do you notice about the circuit?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-019",
+    "english": "What do you notice about the sample?",
+    "spanish": "¿Qué observas sobre la muestra?",
+    "example": "What do you notice about the sample?",
+    "exampleSpanish": "¿Qué observas sobre la muestra?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "What do you notice about the sample?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-020",
+    "english": "What do you notice about the organism?",
+    "spanish": "¿Qué observas sobre el organismo?",
+    "example": "What do you notice about the organism?",
+    "exampleSpanish": "¿Qué observas sobre el organismo?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "What do you notice about the organism?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-021",
+    "english": "Draw a diagram of the cell.",
+    "spanish": "Dibuja un diagrama de la célula.",
+    "example": "Draw a diagram of the cell.",
+    "exampleSpanish": "Dibuja un diagrama de la célula.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Draw a diagram of the cell."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-022",
+    "english": "Draw a diagram of the plant.",
+    "spanish": "Dibuja un diagrama de la planta.",
+    "example": "Draw a diagram of the plant.",
+    "exampleSpanish": "Dibuja un diagrama de la planta.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Draw a diagram of the plant."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-023",
+    "english": "Draw a diagram of the circuit.",
+    "spanish": "Dibuja un diagrama de el circuito.",
+    "example": "Draw a diagram of the circuit.",
+    "exampleSpanish": "Dibuja un diagrama de el circuito.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Draw a diagram of the circuit."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-024",
+    "english": "Draw a diagram of the sample.",
+    "spanish": "Dibuja un diagrama de la muestra.",
+    "example": "Draw a diagram of the sample.",
+    "exampleSpanish": "Dibuja un diagrama de la muestra.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Draw a diagram of the sample."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-10-025",
+    "english": "Draw a diagram of the organism.",
+    "spanish": "Dibuja un diagrama de el organismo.",
+    "example": "Draw a diagram of the organism.",
+    "exampleSpanish": "Dibuja un diagrama de el organismo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 10,
+    "unitTitle": "Science vocabulary",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "🔬",
+    "tags": [
+      "science-vocabulary"
+    ],
+    "acceptedAnswers": [
+      "Draw a diagram of the organism."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-001",
+    "english": "Identify the author's point of view.",
+    "spanish": "Identifica el punto de vista del autor.",
+    "example": "Identify the author's point of view.",
+    "exampleSpanish": "Identifica el punto de vista del autor.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Identify the author's point of view."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-002",
+    "english": "Identify the main conflict.",
+    "spanish": "Identifica el conflicto principal.",
+    "example": "Identify the main conflict.",
+    "exampleSpanish": "Identifica el conflicto principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Identify the main conflict."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-003",
+    "english": "Identify the cause of the event.",
+    "spanish": "Identifica la causa del acontecimiento.",
+    "example": "Identify the cause of the event.",
+    "exampleSpanish": "Identifica la causa del acontecimiento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Identify the cause of the event."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-004",
+    "english": "Identify the central theme.",
+    "spanish": "Identifica el tema central.",
+    "example": "Identify the central theme.",
+    "exampleSpanish": "Identifica el tema central.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Identify the central theme."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-005",
+    "english": "Identify the historical context.",
+    "spanish": "Identifica el contexto histórico.",
+    "example": "Identify the historical context.",
+    "exampleSpanish": "Identifica el contexto histórico.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Identify the historical context."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-006",
+    "english": "Explain the author's point of view.",
+    "spanish": "Explica el punto de vista del autor.",
+    "example": "Explain the author's point of view.",
+    "exampleSpanish": "Explica el punto de vista del autor.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Explain the author's point of view."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-007",
+    "english": "Explain the main conflict.",
+    "spanish": "Explica el conflicto principal.",
+    "example": "Explain the main conflict.",
+    "exampleSpanish": "Explica el conflicto principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Explain the main conflict."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-008",
+    "english": "Explain the cause of the event.",
+    "spanish": "Explica la causa del acontecimiento.",
+    "example": "Explain the cause of the event.",
+    "exampleSpanish": "Explica la causa del acontecimiento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Explain the cause of the event."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-009",
+    "english": "Explain the central theme.",
+    "spanish": "Explica el tema central.",
+    "example": "Explain the central theme.",
+    "exampleSpanish": "Explica el tema central.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Explain the central theme."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-010",
+    "english": "Explain the historical context.",
+    "spanish": "Explica el contexto histórico.",
+    "example": "Explain the historical context.",
+    "exampleSpanish": "Explica el contexto histórico.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Explain the historical context."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-011",
+    "english": "Find evidence for the author's point of view.",
+    "spanish": "Busca evidencia de el punto de vista del autor.",
+    "example": "Find evidence for the author's point of view.",
+    "exampleSpanish": "Busca evidencia de el punto de vista del autor.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Find evidence for the author's point of view."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-012",
+    "english": "Find evidence for the main conflict.",
+    "spanish": "Busca evidencia de el conflicto principal.",
+    "example": "Find evidence for the main conflict.",
+    "exampleSpanish": "Busca evidencia de el conflicto principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Find evidence for the main conflict."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-013",
+    "english": "Find evidence for the cause of the event.",
+    "spanish": "Busca evidencia de la causa del acontecimiento.",
+    "example": "Find evidence for the cause of the event.",
+    "exampleSpanish": "Busca evidencia de la causa del acontecimiento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Find evidence for the cause of the event."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-014",
+    "english": "Find evidence for the central theme.",
+    "spanish": "Busca evidencia de el tema central.",
+    "example": "Find evidence for the central theme.",
+    "exampleSpanish": "Busca evidencia de el tema central.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Find evidence for the central theme."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-015",
+    "english": "Find evidence for the historical context.",
+    "spanish": "Busca evidencia de el contexto histórico.",
+    "example": "Find evidence for the historical context.",
+    "exampleSpanish": "Busca evidencia de el contexto histórico.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Find evidence for the historical context."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-016",
+    "english": "Write a paragraph about the author's point of view.",
+    "spanish": "Escribe un párrafo sobre el punto de vista del autor.",
+    "example": "Write a paragraph about the author's point of view.",
+    "exampleSpanish": "Escribe un párrafo sobre el punto de vista del autor.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Write a paragraph about the author's point of view."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-017",
+    "english": "Write a paragraph about the main conflict.",
+    "spanish": "Escribe un párrafo sobre el conflicto principal.",
+    "example": "Write a paragraph about the main conflict.",
+    "exampleSpanish": "Escribe un párrafo sobre el conflicto principal.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Write a paragraph about the main conflict."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-018",
+    "english": "Write a paragraph about the cause of the event.",
+    "spanish": "Escribe un párrafo sobre la causa del acontecimiento.",
+    "example": "Write a paragraph about the cause of the event.",
+    "exampleSpanish": "Escribe un párrafo sobre la causa del acontecimiento.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Write a paragraph about the cause of the event."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-019",
+    "english": "Write a paragraph about the central theme.",
+    "spanish": "Escribe un párrafo sobre el tema central.",
+    "example": "Write a paragraph about the central theme.",
+    "exampleSpanish": "Escribe un párrafo sobre el tema central.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "none",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Write a paragraph about the central theme."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-020",
+    "english": "Write a paragraph about the historical context.",
+    "spanish": "Escribe un párrafo sobre el contexto histórico.",
+    "example": "Write a paragraph about the historical context.",
+    "exampleSpanish": "Escribe un párrafo sobre el contexto histórico.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Write a paragraph about the historical context."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-021",
+    "english": "Compare the author's point of view with another example.",
+    "spanish": "Compara el punto de vista del autor con otro ejemplo.",
+    "example": "Compare the author's point of view with another example.",
+    "exampleSpanish": "Compara el punto de vista del autor con otro ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Compare the author's point of view with another example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-022",
+    "english": "Compare the main conflict with another example.",
+    "spanish": "Compara el conflicto principal con otro ejemplo.",
+    "example": "Compare the main conflict with another example.",
+    "exampleSpanish": "Compara el conflicto principal con otro ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Compare the main conflict with another example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-023",
+    "english": "Compare the cause of the event with another example.",
+    "spanish": "Compara la causa del acontecimiento con otro ejemplo.",
+    "example": "Compare the cause of the event with another example.",
+    "exampleSpanish": "Compara la causa del acontecimiento con otro ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Compare the cause of the event with another example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-024",
+    "english": "Compare the central theme with another example.",
+    "spanish": "Compara el tema central con otro ejemplo.",
+    "example": "Compare the central theme with another example.",
+    "exampleSpanish": "Compara el tema central con otro ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Compare the central theme with another example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-11-025",
+    "english": "Compare the historical context with another example.",
+    "spanish": "Compara el contexto histórico con otro ejemplo.",
+    "example": "Compare the historical context with another example.",
+    "exampleSpanish": "Compara el contexto histórico con otro ejemplo.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 11,
+    "unitTitle": "History and English class",
+    "difficulty": "B1",
+    "cognateFlag": "cognate",
+    "emoji": "📜",
+    "tags": [
+      "history-and-english-class"
+    ],
+    "acceptedAnswers": [
+      "Compare the historical context with another example."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-001",
+    "english": "Do you want to join the soccer team?",
+    "spanish": "¿Quieres unirte a el equipo de fútbol?",
+    "example": "Do you want to join the soccer team?",
+    "exampleSpanish": "¿Quieres unirte a el equipo de fútbol?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Do you want to join the soccer team?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-002",
+    "english": "Do you want to join the art club?",
+    "spanish": "¿Quieres unirte a el club de arte?",
+    "example": "Do you want to join the art club?",
+    "exampleSpanish": "¿Quieres unirte a el club de arte?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Do you want to join the art club?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-003",
+    "english": "Do you want to join the school band?",
+    "spanish": "¿Quieres unirte a la banda escolar?",
+    "example": "Do you want to join the school band?",
+    "exampleSpanish": "¿Quieres unirte a la banda escolar?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Do you want to join the school band?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "school-12-004",
+    "english": "Do you want to join the chess club?",
+    "spanish": "¿Quieres unirte a el club de ajedrez?",
+    "example": "Do you want to join the chess club?",
+    "exampleSpanish": "¿Quieres unirte a el club de ajedrez?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Do you want to join the chess club?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-005",
+    "english": "Do you want to join the student council?",
+    "spanish": "¿Quieres unirte a el consejo estudiantil?",
+    "example": "Do you want to join the student council?",
+    "exampleSpanish": "¿Quieres unirte a el consejo estudiantil?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Do you want to join the student council?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-006",
+    "english": "I'm interested in the soccer team.",
+    "spanish": "Me interesa el equipo de fútbol.",
+    "example": "I'm interested in the soccer team.",
+    "exampleSpanish": "Me interesa el equipo de fútbol.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "I'm interested in the soccer team."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-007",
+    "english": "I'm interested in the art club.",
+    "spanish": "Me interesa el club de arte.",
+    "example": "I'm interested in the art club.",
+    "exampleSpanish": "Me interesa el club de arte.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "I'm interested in the art club."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-008",
+    "english": "I'm interested in the school band.",
+    "spanish": "Me interesa la banda escolar.",
+    "example": "I'm interested in the school band.",
+    "exampleSpanish": "Me interesa la banda escolar.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "I'm interested in the school band."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "school-12-009",
+    "english": "I'm interested in the chess club.",
+    "spanish": "Me interesa el club de ajedrez.",
+    "example": "I'm interested in the chess club.",
+    "exampleSpanish": "Me interesa el club de ajedrez.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "I'm interested in the chess club."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-010",
+    "english": "I'm interested in the student council.",
+    "spanish": "Me interesa el consejo estudiantil.",
+    "example": "I'm interested in the student council.",
+    "exampleSpanish": "Me interesa el consejo estudiantil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "I'm interested in the student council."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-011",
+    "english": "When does the soccer team meet?",
+    "spanish": "¿Cuándo se reúne el equipo de fútbol?",
+    "example": "When does the soccer team meet?",
+    "exampleSpanish": "¿Cuándo se reúne el equipo de fútbol?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "When does the soccer team meet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-012",
+    "english": "When does the art club meet?",
+    "spanish": "¿Cuándo se reúne el club de arte?",
+    "example": "When does the art club meet?",
+    "exampleSpanish": "¿Cuándo se reúne el club de arte?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "When does the art club meet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-013",
+    "english": "When does the school band meet?",
+    "spanish": "¿Cuándo se reúne la banda escolar?",
+    "example": "When does the school band meet?",
+    "exampleSpanish": "¿Cuándo se reúne la banda escolar?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "When does the school band meet?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "school-12-014",
+    "english": "When does the chess club meet?",
+    "spanish": "¿Cuándo se reúne el club de ajedrez?",
+    "example": "When does the chess club meet?",
+    "exampleSpanish": "¿Cuándo se reúne el club de ajedrez?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "When does the chess club meet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-015",
+    "english": "When does the student council meet?",
+    "spanish": "¿Cuándo se reúne el consejo estudiantil?",
+    "example": "When does the student council meet?",
+    "exampleSpanish": "¿Cuándo se reúne el consejo estudiantil?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "When does the student council meet?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-016",
+    "english": "My friend joined the soccer team.",
+    "spanish": "Mi amigo se unió a el equipo de fútbol.",
+    "example": "My friend joined the soccer team.",
+    "exampleSpanish": "Mi amigo se unió a el equipo de fútbol.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "My friend joined the soccer team."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-017",
+    "english": "My friend joined the art club.",
+    "spanish": "Mi amigo se unió a el club de arte.",
+    "example": "My friend joined the art club.",
+    "exampleSpanish": "Mi amigo se unió a el club de arte.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "My friend joined the art club."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-018",
+    "english": "My friend joined the school band.",
+    "spanish": "Mi amigo se unió a la banda escolar.",
+    "example": "My friend joined the school band.",
+    "exampleSpanish": "Mi amigo se unió a la banda escolar.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "My friend joined the school band."
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "school-12-019",
+    "english": "My friend joined the chess club.",
+    "spanish": "Mi amigo se unió a el club de ajedrez.",
+    "example": "My friend joined the chess club.",
+    "exampleSpanish": "Mi amigo se unió a el club de ajedrez.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "My friend joined the chess club."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-020",
+    "english": "My friend joined the student council.",
+    "spanish": "Mi amigo se unió a el consejo estudiantil.",
+    "example": "My friend joined the student council.",
+    "exampleSpanish": "Mi amigo se unió a el consejo estudiantil.",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "My friend joined the student council."
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-021",
+    "english": "Can I learn more about the soccer team?",
+    "spanish": "¿Puedo saber más sobre el equipo de fútbol?",
+    "example": "Can I learn more about the soccer team?",
+    "exampleSpanish": "¿Puedo saber más sobre el equipo de fútbol?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Can I learn more about the soccer team?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-022",
+    "english": "Can I learn more about the art club?",
+    "spanish": "¿Puedo saber más sobre el club de arte?",
+    "example": "Can I learn more about the art club?",
+    "exampleSpanish": "¿Puedo saber más sobre el club de arte?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Can I learn more about the art club?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-023",
+    "english": "Can I learn more about the school band?",
+    "spanish": "¿Puedo saber más sobre la banda escolar?",
+    "example": "Can I learn more about the school band?",
+    "exampleSpanish": "¿Puedo saber más sobre la banda escolar?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Can I learn more about the school band?"
+    ],
+    "pronunciationFocus": "initial-s-cluster"
+  },
+  {
+    "id": "school-12-024",
+    "english": "Can I learn more about the chess club?",
+    "spanish": "¿Puedo saber más sobre el club de ajedrez?",
+    "example": "Can I learn more about the chess club?",
+    "exampleSpanish": "¿Puedo saber más sobre el club de ajedrez?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Can I learn more about the chess club?"
+    ],
+    "pronunciationFocus": "th"
+  },
+  {
+    "id": "school-12-025",
+    "english": "Can I learn more about the student council?",
+    "spanish": "¿Puedo saber más sobre el consejo estudiantil?",
+    "example": "Can I learn more about the student council?",
+    "exampleSpanish": "¿Puedo saber más sobre el consejo estudiantil?",
+    "exampleContext": "At school",
+    "exampleContextSpanish": "En la escuela",
+    "track": "school",
+    "unit": 12,
+    "unitTitle": "Socializing and school activities",
+    "difficulty": "A1",
+    "cognateFlag": "none",
+    "emoji": "🎨",
+    "tags": [
+      "socializing-and-school-activities"
+    ],
+    "acceptedAnswers": [
+      "Can I learn more about the student council?"
+    ],
+    "pronunciationFocus": "th"
+  }
+]
